@@ -1,4 +1,5 @@
 image,release,package_name,package_version,type,vulnerability_id,severity,url,target,patched_version,mirrored,status,justification
+rancher/k3s:v1.37.2-k3s1,k3s/v1.37.2,github.com/pion/dtls/v3,v3.1.2,gobinary,CVE-2026-135388,CRITICAL,https://avd.aquasec.com/nvd/cve-2026-135388,bin/k3s,3.1.13,false,affected,
 rancher/k3s:v1.37.2-k3s1,k3s/v1.37.2,github.com/docker/docker,v25.0.15-0.20260325154711-d2dbc0547253+incompatible,gobinary,CVE-2026-33997,HIGH,https://avd.aquasec.com/nvd/cve-2026-33997,bin/k3s,29.3.1,false,affected,severity_changed_due_to_suse_cvss_score
 rancher/k3s:v1.37.2-k3s1,k3s/v1.37.2,github.com/docker/docker,v25.0.15-0.20260325154711-d2dbc0547253+incompatible,gobinary,CVE-2026-41567,HIGH,https://avd.aquasec.com/nvd/cve-2026-41567,bin/k3s,,false,not_affected,vulnerable_code_not_present
 rancher/k3s:v1.37.2-k3s1,k3s/v1.37.2,github.com/docker/docker,v25.0.15-0.20260325154711-d2dbc0547253+incompatible,gobinary,CVE-2026-41568,MEDIUM,https://avd.aquasec.com/nvd/cve-2026-41568,bin/k3s,,false,not_affected,vulnerable_code_not_present
@@ -80,6 +81,7 @@ rancher/mirrored-library-traefik:3.7.15,k3s/v1.37.2,libcrypto3,3.5.8-r0,alpine,C
 rancher/mirrored-library-traefik:3.7.15,k3s/v1.37.2,libssl3,3.5.8-r0,alpine,CVE-2026-95691,MEDIUM,https://avd.aquasec.com/nvd/cve-2026-95691,rancher/mirrored-library-traefik:3.7.15 (alpine 3.24.2),3.5.9-r1,true,not_affected,vulnerable_code_not_in_execute_path
 rancher/mirrored-library-traefik:3.7.15,k3s/v1.37.2,libcrypto3,3.5.8-r0,alpine,CVE-2026-95692,MEDIUM,https://avd.aquasec.com/nvd/cve-2026-95692,rancher/mirrored-library-traefik:3.7.15 (alpine 3.24.2),3.5.9-r1,true,not_affected,vulnerable_code_not_in_execute_path
 rancher/mirrored-library-traefik:3.7.15,k3s/v1.37.2,libssl3,3.5.8-r0,alpine,CVE-2026-95692,MEDIUM,https://avd.aquasec.com/nvd/cve-2026-95692,rancher/mirrored-library-traefik:3.7.15 (alpine 3.24.2),3.5.9-r1,true,not_affected,vulnerable_code_not_in_execute_path
+rancher/mirrored-library-traefik:3.7.15,k3s/v1.37.2,github.com/traefik/traefik/v3,v3.7.15,gobinary,GHSA-hrpp-p4fc-wwf8,HIGH,https://github.com/advisories/GHSA-hrpp-p4fc-wwf8,usr/local/bin/traefik,3.7.16,true,affected,
 rancher/mirrored-metrics-server:v0.9.0,k3s/v1.37.2,stdlib,v1.26.4,gobinary,CVE-2026-111943,HIGH,https://avd.aquasec.com/nvd/cve-2026-111943,metrics-server,"1.26.10, 1.27.3",true,affected,
 rancher/mirrored-metrics-server:v0.9.0,k3s/v1.37.2,stdlib,v1.26.4,gobinary,CVE-2026-33818,HIGH,https://avd.aquasec.com/nvd/cve-2026-33818,metrics-server,"1.25.13, 1.26.6, 1.27.0-rc.3",true,affected,
 rancher/mirrored-metrics-server:v0.9.0,k3s/v1.37.2,golang.org/x/net,v0.56.0,gobinary,CVE-2026-39821,HIGH,https://avd.aquasec.com/nvd/cve-2026-39821,metrics-server,0.57.0,true,affected,
