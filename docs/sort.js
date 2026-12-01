@@ -1,25 +1,27 @@
-let lastColumn = -1
-let ascending = true
+// Each table keeps its own sorting state, so the tables of a release page
+// split per component (see cve_portal.go) sort independently.
+const sortState = new WeakMap()
 
-function sort(col) {
-    const table = document.getElementById("cves_table")
+function sort(table, col) {
+    let state = sortState.get(table) || { lastColumn: -1, ascending: true }
     let rows = Array.from(table.getElementsByClassName("issue"))
-    if (col === lastColumn) {
-        ascending = !ascending
+    if (col === state.lastColumn) {
+        state.ascending = !state.ascending
         rows.reverse()
     } else {
-        lastColumn = col
-        ascending = true
+        state.lastColumn = col
+        state.ascending = true
         // Array.sort is stable, so the rows with equal keys keep their order.
         const keys = new Map(rows.map(tr => [tr, cellKey(tr, col)]))
         rows.sort((a, b) => compareKeys(keys.get(a), keys.get(b)))
     }
+    sortState.set(table, state)
     rows.forEach(tr => table.appendChild(tr))
 
     // The arrow of the header shows the column and the direction of the sorting.
     Array.from(table.rows[0].cells).forEach((th, i) => {
         if (i === col) {
-            th.setAttribute("aria-sort", ascending ? "ascending" : "descending")
+            th.setAttribute("aria-sort", state.ascending ? "ascending" : "descending")
         } else {
             th.removeAttribute("aria-sort")
         }
@@ -41,10 +43,9 @@ function compareKeys(a, b) {
     return a < b ? -1 : a > b ? 1 : 0
 }
 
-// The headers sort the table by their column.
+// The headers of each CVE table sort it by their column.
 (function () {
-    const table = document.getElementById("cves_table")
-    if (table) {
-        Array.from(table.rows[0].cells).forEach((th, i) => th.addEventListener("click", () => sort(i)))
-    }
+    document.querySelectorAll(".cves_table").forEach(table => {
+        Array.from(table.rows[0].cells).forEach((th, i) => th.addEventListener("click", () => sort(table, i)))
+    })
 })()

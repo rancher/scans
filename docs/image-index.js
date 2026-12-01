@@ -1,19 +1,19 @@
 // Builds a compact "images in this report" index at the top of a per-release
-// page. It is purely additive UI over the existing flat table -- it reads the
-// rendered rows, assigns a jump anchor to the first row of each image, and
-// renders a summary card with per-image counts and jump links so users can
-// quickly find an individual image without scrolling the big table.
+// page, or of each of its component sections when it's split per source
+// chart (see cve_portal.go). It is purely additive UI over the existing flat
+// table -- it reads the rendered rows, assigns a jump anchor to the first row
+// of each image, and renders a summary card with per-image counts and jump
+// links so users can quickly find an individual image without scrolling the
+// big table.
 (function () {
   function slug(s) {
     return "img-" + s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
   }
 
-  document.addEventListener("DOMContentLoaded", function () {
-    var table = document.getElementById("cves_table");
-    var mount = document.getElementById("image-index");
-    if (!table || !mount) return;
-
+  function buildIndex(table, mount) {
     var rows = table.rows;
+    if (!rows.length) return;
+
     // Column layout differs between Rancher (has "Mirrored") and K3s. Detect the
     // severity/status columns from the header instead of hard-coding indexes.
     var head = rows[0].cells;
@@ -41,6 +41,15 @@
         var sev = cells[sevCol].textContent.trim().toUpperCase();
         if (sev.indexOf("CRITICAL") === 0) rec.critical++;
         else if (sev.indexOf("HIGH") === 0) rec.high++;
+      }
+    }
+
+    // Images of the component that have no findings at all are listed as 0 VEXed.
+    var known = (mount.getAttribute("data-images") || "").split(" ");
+    for (var n = 0; n < known.length; n++) {
+      if (known[n] && !byImage[known[n]]) {
+        byImage[known[n]] = { image: known[n], critical: 0, high: 0, vexed: 0, clean: true };
+        order.push(known[n]);
       }
     }
 
@@ -73,24 +82,26 @@
     listDiv.className = "image-index-list";
     for (var k = 0; k < order.length; k++) {
       var r = byImage[order[k]];
-      var item = document.createElement("a");
+      var item = document.createElement(r.clean ? "span" : "a");
       item.className = "image-index-item";
-      item.href = "#" + r.anchor; // anchor is already sanitized by slug()
+      if (!r.clean) item.href = "#" + r.anchor; // anchor is already sanitized by slug()
       var badgesSpan = document.createElement("span");
       badgesSpan.className = "image-index-badges";
-      if (r.critical) {
+      // Images with no critical or high findings get explicit 0 badges.
+      var none = !r.critical && !r.high;
+      if (r.critical || none) {
         var crit = document.createElement("span");
-        crit.className = "sev sev-CRITICAL";
+        crit.className = "sev " + (r.critical ? "sev-CRITICAL" : "sev-NONE");
         crit.textContent = r.critical + " C";
         badgesSpan.appendChild(crit);
       }
-      if (r.high) {
+      if (r.high || none) {
         var high = document.createElement("span");
-        high.className = "sev sev-HIGH";
+        high.className = "sev " + (r.high ? "sev-HIGH" : "sev-NONE");
         high.textContent = r.high + " H";
         badgesSpan.appendChild(high);
       }
-      if (r.vexed) {
+      if (r.vexed || r.clean) {
         var vex = document.createElement("span");
         vex.className = "status status-clear";
         vex.textContent = r.vexed + " VEXed";
@@ -104,5 +115,15 @@
     }
     details.appendChild(listDiv);
     mount.appendChild(details);
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll(".cves_table").forEach(function (table) {
+      // Each table is preceded, in the same section, by its own mount point.
+      var mount = table.previousElementSibling;
+      if (mount && mount.classList.contains("image-index")) {
+        buildIndex(table, mount);
+      }
+    });
   });
 })();

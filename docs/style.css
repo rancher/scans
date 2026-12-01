@@ -206,7 +206,7 @@ html, body {
 body.index .page-content { max-width: 980px; }
 
 /* ---- Release pages: wider table layout ---- */
-body:not(.index) #cves_table {
+body:not(.index) .cves_table {
   width: 90vw;
   max-width: none;
   margin-left: calc((100% - 90vw) / 2);
@@ -323,10 +323,10 @@ td {
 }
 tbody tr:last-child td, tr:last-child td { border-bottom: none; }
 tr:hover { background: var(--table-hover-bg); }
-#cves_table th { cursor: pointer; position: sticky; top: var(--header-height); z-index: 10; }
-#cves_table th:hover { color: var(--link); }
+.cves_table th { cursor: pointer; position: sticky; top: var(--header-height); z-index: 10; }
+.cves_table th:hover { color: var(--link); }
 /* Stacked up and down arrows: the sorted one gets the accent color. */
-#cves_table th::after {
+.cves_table th::after {
   content: "\25B2\A\25BC";
   white-space: pre;
   display: inline-block;
@@ -342,10 +342,10 @@ tr:hover { background: var(--table-hover-bg); }
   color: transparent;
   opacity: .5;
 }
-#cves_table th[aria-sort] { color: var(--link); }
-#cves_table th[aria-sort]::after { opacity: 1; }
-#cves_table th[aria-sort="ascending"]::after { --up: var(--link); }
-#cves_table th[aria-sort="descending"]::after { --down: var(--link); }
+.cves_table th[aria-sort] { color: var(--link); }
+.cves_table th[aria-sort]::after { opacity: 1; }
+.cves_table th[aria-sort="ascending"]::after { --up: var(--link); }
+.cves_table th[aria-sort="descending"]::after { --down: var(--link); }
 .cve-stats table { width: auto; min-width: 460px; margin-left: auto; margin-right: auto; }
 .cve-stats td { vertical-align: middle; }
 .trend { width: 140px; height: 28px; }
@@ -356,10 +356,10 @@ tr:hover { background: var(--table-hover-bg); }
 .not_affected a { color: var(--muted); }
 
 /* ---- Column width adjustments ---- */
-#cves_table th:nth-child(1),
-#cves_table td:nth-child(1) { width: 20%; min-width: 180px; }
-#cves_table th:nth-child(9),
-#cves_table td:nth-child(9) { width: 12%; max-width: 200px; }
+.cves_table th:nth-child(1),
+.cves_table td:nth-child(1) { width: 20%; min-width: 180px; }
+.cves_table th:nth-child(9),
+.cves_table td:nth-child(9) { width: 12%; max-width: 200px; }
 
 
 /* ---- Severity badges ---- */
@@ -494,7 +494,7 @@ footer a { color: var(--link); }
 .vexed-toggle input:focus-visible ~ .vexed-switch { outline: 2px solid var(--link); outline-offset: 2px; }
 
 /* ---- image index card ---- */
-#image-index { margin: 4px 0 18px; }
+.image-index { margin: 4px 0 18px; }
 .image-index-card {
   border: 1px solid var(--border);
   border-radius: 8px;
@@ -559,4 +559,52 @@ footer a { color: var(--link); }
 .image-index-badges .sev, .image-index-badges .status { font-size: 10px; padding: 1px 6px; }
 
 /* Give anchored rows a little breathing room below the sticky header on jump. */
-#cves_table tr[id] { scroll-margin-top: calc(var(--header-height) + 15px); }
+.cves_table tr[id] { scroll-margin-top: calc(var(--header-height) + 15px); }
+
+/* ---- component sections (release pages, broken down per source chart) ---- */
+.component-section {
+  width: 90vw;
+  box-sizing: border-box;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--box-bg);
+  margin: 0 calc((100% - 90vw) / 2) 14px;
+  overflow: hidden;
+}
+.component-section > summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--body-text);
+}
+.component-section > summary::-webkit-details-marker { display: none; }
+.component-section > summary::before {
+  content: "\25be";
+  display: inline-block;
+  transition: transform .15s ease;
+}
+.component-section:not([open]) > summary::before { transform: rotate(-90deg); }
+.component-count {
+  background: var(--link);
+  color: #fff;
+  border-radius: 999px;
+  font-size: 11px;
+  padding: 1px 9px;
+}
+.component-critical { background: var(--sev-critical-bg); color: var(--sev-critical-text); }
+.component-high { background: var(--sev-high-bg); color: var(--sev-high-text); }
+.component-vexed { background: var(--sev-none-bg); color: var(--sev-none-text); }
+.component-section .cves_table { width: 100%; margin-left: 0; margin-right: 0; }
+.charts-section .component-section { width: auto; margin: 0 0 14px; }
+.component-body {
+  overflow-x: auto;
+  border-top: 1px solid var(--border);
+  padding: 12px 16px 16px;
+}
+

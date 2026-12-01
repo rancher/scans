@@ -28,11 +28,7 @@ function search() {
         url.searchParams.delete("q");
     }
     history.replaceState(null, "", url);
-    const tr = document.getElementById("cves_table").rows;
-
-    // The status column is found by its header. It is matched with startsWith()
-    // in order for `affected` to not match `not affected` entries.
-    const statusCol = Array.from(tr[0].cells).findIndex(c => c.textContent.trim().toUpperCase() === "STATUS");
+    const tables = document.querySelectorAll(".cves_table");
 
     // The "hide VEXed" toggle only affects what is displayed; it never changes
     // the underlying rows/data. VEXed CVEs are the "not affected" rows.
@@ -40,23 +36,33 @@ function search() {
     let hideVexed = hideVexedEl ? hideVexedEl.checked : false;
 
     let found = 0;
-    for (var i = 1; i < tr.length; i++) {
-        let matches = Array.from(tr[i].cells).some((c, col) => {
-            const text = c.textContent.toUpperCase();
-            return col === statusCol ? text.startsWith(query) : text.includes(query);
-        });
+    tables.forEach(function (table) {
+        const tr = table.rows;
+        if (!tr.length) return;
 
-        if (hideVexed && tr[i].classList.contains("not_affected")) {
-            matches = false;
-        }
+        // The status column is found by its header. It is matched with
+        // startsWith() in order for `affected` to not match `not affected`
+        // entries.
+        const statusCol = Array.from(tr[0].cells).findIndex(c => c.textContent.trim().toUpperCase() === "STATUS");
 
-        if (matches) {
-            tr[i].style.display = "";
-            found++;
-        } else {
-            tr[i].style.display = "none";
+        for (var i = 1; i < tr.length; i++) {
+            let matches = Array.from(tr[i].cells).some((c, col) => {
+                const text = c.textContent.toUpperCase();
+                return col === statusCol ? text.startsWith(query) : text.includes(query);
+            });
+
+            if (hideVexed && tr[i].classList.contains("not_affected")) {
+                matches = false;
+            }
+
+            if (matches) {
+                tr[i].style.display = "";
+                found++;
+            } else {
+                tr[i].style.display = "none";
+            }
         }
-    }
+    });
 
     const searchCount = document.getElementById("search_count");
     searchCount.style.display = "";
