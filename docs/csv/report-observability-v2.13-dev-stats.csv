@@ -1,7 +1,7 @@
 image,critical,high,total
-quay.io/stackstate/clickhouse-backup:2.7.2-so46,0,0,0
-quay.io/stackstate/clickhouse:26.8.48.11-so1,0,0,0
-quay.io/stackstate/container-tools:1.8.6-so65,0,0,0
+quay.io/stackstate/clickhouse-backup:2.7.2-so48,0,0,0
+quay.io/stackstate/clickhouse:26.8.51.4-so1,0,0,0
+quay.io/stackstate/container-tools:1.8.6-so66,0,0,0
 quay.io/stackstate/core-stackpacks:20261120143952-main-9033cdd,0,0,0
 quay.io/stackstate/elasticsearch-exporter:1.11.0-so8,0,0,0
 quay.io/stackstate/elasticsearch:8.19.26-so4,0,0,0
@@ -12,7 +12,7 @@ quay.io/stackstate/hbase-regionserver:2.5-8.4.0,0,0,0
 quay.io/stackstate/jmx-exporter:0.20.0-so31,0,0,0
 quay.io/stackstate/kafka:3.9.2-so43,0,0,0
 quay.io/stackstate/kafkaup-operator:0.0.18,0,0,0
-quay.io/stackstate/kubernetes-rbac-agent:b6e52129-1150-release,0,0,0
+quay.io/stackstate/kubernetes-rbac-agent:e0cdba62-1153-release,0,0,0
 quay.io/stackstate/nginx-prometheus-exporter:1.5.3-so13,0,0,0
 quay.io/stackstate/s3proxy:3.2.0-so39,0,0,0
 quay.io/stackstate/spotlight:5.2.0-snapshot.247.rebuild.99,0,0,0
@@ -24,8 +24,9 @@ quay.io/stackstate/stackstate-kafka-to-es:7.0.0-snapshot.20261204055913-master-6
 quay.io/stackstate/stackstate-receiver:7.0.0-snapshot.20261204055913-master-6cdd363,0,0,0
 quay.io/stackstate/stackstate-server:7.0.0-snapshot.20261204055913-master-6cdd363-2.5,0,0,0
 quay.io/stackstate/stackstate-ui:7.0.0-snapshot.20261204055913-master-6cdd363,0,0,0
-quay.io/stackstate/suse-observability-borg:20261204034118-94586084,0,0,0
-quay.io/stackstate/suse-observability-mcp:20261204032839-0b0b4902,0,0,0
+quay.io/stackstate/sts-opentelemetry-collector:v0.0.81,0,2,2
+quay.io/stackstate/suse-observability-borg:20261207034238-e53448d2,0,0,0
+quay.io/stackstate/suse-observability-mcp:20261207032956-316e76ac,0,0,0
 quay.io/stackstate/suse-stackpacks:platform-20261130090721-main-8856bdc,0,0,0
 quay.io/stackstate/tephra-server:2.5-8.4.0,0,0,0
 quay.io/stackstate/victoria-metrics:1.155.0-so6,0,0,0
@@ -33,6 +34,5 @@ quay.io/stackstate/vmagent:1.155.0-so7,0,0,0
 quay.io/stackstate/vmbackup:1.155.0-so15,0,0,0
 quay.io/stackstate/vmrestore:1.155.0-so7,0,0,0
 quay.io/stackstate/wait:1.0.12-so27,0,0,0
-quay.io/stackstate/workload-observer:313d0e3c-1136-release,0,0,0
+quay.io/stackstate/workload-observer:119c9229-1139-release,0,0,0
 quay.io/stackstate/zookeeper:3.9.7-so8,0,0,0
-registry.rancher.com/suse-observability/sts-opentelemetry-collector:v0.0.80,0,0,0
