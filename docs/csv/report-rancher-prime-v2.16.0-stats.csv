@@ -16,8 +16,8 @@ rancher/eks-operator:v1.16.0,0,0,0
 rancher/elemental-operator:1.9.3,0,0,0
 rancher/fleet-agent:v0.17.0,0,0,0
 rancher/fleet:v0.17.0,0,0,0
-rancher/fluent-bit:v3.1.8_rancher.1_debug,0,0,0
-rancher/fluentd:v1.16-4.10_rancher.1,3,40,43
+rancher/fluent-bit:v3.1.8_rancher.1_debug,0,11,11
+rancher/fluentd:v1.16-4.10_rancher.1,3,52,55
 rancher/gke-operator:v1.16.0,0,0,0
 rancher/hardened-addon-resizer:1.8.24-build20261021,0,0,0
 rancher/hardened-calico:v3.32.2-build20261022,0,1,1
@@ -39,7 +39,7 @@ rancher/hardened-snapshot-controller:v8.7.0-build20261021,0,0,0
 rancher/hardened-traefik:v3.7.16-build20261028,0,0,0
 rancher/hardened-whereabouts:v0.9.4-build20261022,0,0,0
 rancher/harvester-cloud-provider:v0.2.10,0,1,1
-rancher/harvester-csi-driver:v0.2.11,0,3,3
+rancher/harvester-csi-driver:v0.2.11,0,6,6
 rancher/helm-controller:v0.17.10,0,0,0
 rancher/k3s-upgrade:v1.35.10-k3s1,0,0,0
 rancher/k3s-upgrade:v1.36.6-k3s1,0,0,0
@@ -56,7 +56,7 @@ rancher/kubeadm-control-plane-controller:v1.14.4,0,12,12
 rancher/kuberlr-kubectl:v9.0.5,0,0,0
 rancher/kuberlr-kubectl:v9.0.6,0,0,0
 rancher/local-path-provisioner:v0.0.37,0,16,16
-rancher/machine:v0.15.0-rancher146,0,0,0
+rancher/machine:v0.15.0-rancher146,0,1,1
 rancher/mirrored-bci-micro:16.0-23.2,0,0,0
 rancher/mirrored-calico-apiserver:v3.32.2,0,5,5
 rancher/mirrored-calico-cni:v3.32.2,0,8,8
@@ -75,8 +75,8 @@ rancher/mirrored-calico-typha:v3.32.2,0,5,5
 rancher/mirrored-calico-whisker-backend:v3.32.2,0,5,5
 rancher/mirrored-calico-whisker:v3.32.2,0,0,0
 rancher/mirrored-cilium-certgen:v0.4.13,0,0,0
-rancher/mirrored-cilium-cilium-envoy:v1.39.5-1792733054-8c73b2816bc8239e27f1fd53b271884688137459,0,0,0
-rancher/mirrored-cilium-cilium:v1.20.4,0,0,0
+rancher/mirrored-cilium-cilium-envoy:v1.39.5-1792733054-8c73b2816bc8239e27f1fd53b271884688137459,0,2,2
+rancher/mirrored-cilium-cilium:v1.20.4,0,3,3
 rancher/mirrored-cilium-clustermesh-apiserver:v1.20.4,0,0,0
 rancher/mirrored-cilium-hubble-relay:v1.20.4,0,0,0
 rancher/mirrored-cilium-hubble-ui-backend:v0.13.6,0,11,11
@@ -94,7 +94,7 @@ rancher/mirrored-library-busybox:1.37.0,0,0,0
 rancher/mirrored-library-busybox:1.38.0,0,0,0
 rancher/mirrored-library-nginx:1.31.9-alpine3.24-slim,0,0,0
 rancher/mirrored-library-traefik:3.7.15,0,3,3
-rancher/mirrored-longhornio-backing-image-manager:v1.12.2,0,1,1
+rancher/mirrored-longhornio-backing-image-manager:v1.12.2,0,2,2
 rancher/mirrored-longhornio-csi-attacher:v4.11.0-20260428,0,21,21
 rancher/mirrored-longhornio-csi-attacher:v4.13.0-20261028,0,0,0
 rancher/mirrored-longhornio-csi-node-driver-registrar:v2.16.0-20260428,0,19,19
@@ -106,11 +106,11 @@ rancher/mirrored-longhornio-csi-resizer:v2.3.0-20261028,0,0,0
 rancher/mirrored-longhornio-csi-snapshotter:v8.5.0-20260428,0,21,21
 rancher/mirrored-longhornio-csi-snapshotter:v8.7.0-20261028,0,0,0
 rancher/mirrored-longhornio-livenessprobe:v2.20.0-20261028,0,0,0
-rancher/mirrored-longhornio-longhorn-engine:v1.12.2,0,1,1
-rancher/mirrored-longhornio-longhorn-instance-manager:v1.12.2,0,1,1
-rancher/mirrored-longhornio-longhorn-manager:v1.12.2,0,1,1
-rancher/mirrored-longhornio-longhorn-share-manager:v1.12.2,0,0,0
-rancher/mirrored-longhornio-longhorn-ui:v1.12.2,0,1,1
+rancher/mirrored-longhornio-longhorn-engine:v1.12.2,0,2,2
+rancher/mirrored-longhornio-longhorn-instance-manager:v1.12.2,0,2,2
+rancher/mirrored-longhornio-longhorn-manager:v1.12.2,0,2,2
+rancher/mirrored-longhornio-longhorn-share-manager:v1.12.2,0,1,1
+rancher/mirrored-longhornio-longhorn-ui:v1.12.2,0,2,2
 rancher/mirrored-longhornio-support-bundle-kit:v1.0.5,0,1,1
 rancher/mirrored-metrics-server:v0.9.0,0,24,24
 rancher/mirrored-pause:3.10.2,0,0,0
@@ -120,7 +120,7 @@ rancher/mirrored-sig-storage-csi-node-driver-registrar:v2.14.0,0,30,30
 rancher/mirrored-sig-storage-csi-provisioner:v4.0.1,0,34,34
 rancher/mirrored-sig-storage-csi-resizer:v2.0.0,0,45,45
 rancher/mirrored-sig-storage-livenessprobe:v2.17.0,0,28,28
-rancher/nginx-ingress-controller:v1.14.5-hardened2,0,71,71
+rancher/nginx-ingress-controller:v1.14.5-hardened2,0,73,73
 rancher/prometheus-federator:v8.0.0,0,0,0
 rancher/rancher-agent:v2.16.0,0,0,0
 rancher/rancher-assets:v2.16-20261126T1714Z,0,0,0
@@ -136,9 +136,9 @@ rancher/rke2-upgrade:v1.35.10-rke2r1,2,14,16
 rancher/rke2-upgrade:v1.36.6-rke2r1,2,14,16
 rancher/rke2-upgrade:v1.37.2-rke2r1,2,12,14
 rancher/scc-operator:v0.5.4,0,0,0
-rancher/security-scan:v0.11.0,0,0,0
+rancher/security-scan:v0.11.0,0,1,1
 rancher/seedimage-builder:1.9.3,0,0,0
-rancher/shell:v0.9.1,0,1,1
+rancher/shell:v0.9.1,0,4,4
 rancher/system-agent-installer-k3s:v1.35.10-k3s1,0,0,0
 rancher/system-agent-installer-k3s:v1.36.6-k3s1,0,0,0
 rancher/system-agent-installer-k3s:v1.37.2-k3s1,0,0,0
@@ -148,4 +148,4 @@ rancher/system-agent-installer-rke2:v1.37.2-rke2r1,0,0,0
 rancher/system-agent:v0.16.0-suc,0,0,0
 rancher/system-upgrade-controller:v0.21.1,0,0,0
 rancher/turtles:v0.28.0,0,0,0
-rancher/ui-plugin-catalog:4.61.0,0,0,0
+rancher/ui-plugin-catalog:4.61.0,0,1,1
