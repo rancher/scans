@@ -600,6 +600,8 @@ footer a { color: var(--link); }
 .component-critical { background: var(--sev-critical-bg); color: var(--sev-critical-text); }
 .component-high { background: var(--sev-high-bg); color: var(--sev-high-text); }
 .component-vexed { background: var(--sev-none-bg); color: var(--sev-none-text); }
+.index-counts { white-space: nowrap; min-width: 190px; }
+.index-counts .component-count { background: var(--border); color: var(--body-text); }
 .component-section .cves_table { width: 100%; margin-left: 0; margin-right: 0; }
 .charts-section .component-section { width: auto; margin: 0 0 14px; }
 .component-body {
