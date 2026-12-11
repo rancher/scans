@@ -17,7 +17,7 @@ Images CVE Scans
 <button type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="theme-icon-light" aria-hidden="true">&#127769;</span><span class="theme-icon-dark" aria-hidden="true">&#9728;</span></button>
 </header>
 <main class="page-content">
-<h1>SUSE Cloud Native - RKE2 v1.34 pre-release version - CVE Scans - 2026-12-10</h1>
+<h1>SUSE Cloud Native - RKE2 v1.34 pre-release version - CVE Scans - 2026-12-11</h1>
 
 <section class="callout callout-collapsible">
 <h3>How to use this page</h3>
@@ -73,6 +73,45 @@ severities).</li>
 <th>Status</th>
 <th>Justification (for status not affected)</th>
 <th>Type (language or OS)</th>
+</tr>
+<tr class="issue">
+<td>rancher/hardened-coredns:v1.14.7-build20261110</td>
+<td>false</td>
+<td>RKE2 v1.34 pre-release</td>
+<td>coredns</td>
+<td>github.com/klauspost/compress@v1.19.1</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/hardened-dns-node-cache:1.27.2-r1-build20261110</td>
+<td>false</td>
+<td>RKE2 v1.34 pre-release</td>
+<td>node-cache</td>
+<td>github.com/klauspost/compress@v1.19.1</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/hardened-etcd:v3.6.14-k3s3-build20261119</td>
+<td>false</td>
+<td>RKE2 v1.34 pre-release</td>
+<td>usr/local/bin/etcd</td>
+<td>github.com/klauspost/compress@v1.18.7</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
 </tr>
 <tr class="issue">
 <td>rancher/harvester-cloud-provider:v0.2.10</td>
@@ -147,6 +186,19 @@ severities).</li>
 <td>google.golang.org/grpc@v1.82.1</td>
 <td>1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e</td>
 <td><a href="cve-CVE-2026-84445.html">CVE-2026-84445</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/mirrored-calico-cni:v3.32.2</td>
+<td>true</td>
+<td>RKE2 v1.34 pre-release</td>
+<td>opt/cni/bin/calico</td>
+<td>github.com/klauspost/compress@v1.18.0</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -667,6 +719,19 @@ severities).</li>
 <td>github.com/go-jose/go-jose/v4@v4.1.4</td>
 <td>4.1.6</td>
 <td><a href="cve-CVE-2026-116587.html">CVE-2026-116587</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/mirrored-calico-envoy-gateway:v3.32.2</td>
+<td>true</td>
+<td>RKE2 v1.34 pre-release</td>
+<td>usr/local/bin/envoy-gateway</td>
+<td>github.com/klauspost/compress@v1.19.0</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -3891,6 +3956,19 @@ severities).</li>
 <td>google.golang.org/grpc@v1.79.3</td>
 <td>1.82.1</td>
 <td><a href="cve-GHSA-hrxh-6v49-42gf.html">GHSA-hrxh-6v49-42gf</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/rke2-cloud-provider:v1.34-r2-build20261116</td>
+<td>false</td>
+<td>RKE2 v1.34 pre-release</td>
+<td>usr/local/bin/rke2-cloud-provider</td>
+<td>github.com/klauspost/compress@v1.20.0</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>

@@ -17,7 +17,7 @@ Images CVE Scans
 <button type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="theme-icon-light" aria-hidden="true">&#127769;</span><span class="theme-icon-dark" aria-hidden="true">&#9728;</span></button>
 </header>
 <main class="page-content">
-<h1>SUSE Cloud Native - Harvester master-head version - CVE Scans - 2026-12-10</h1>
+<h1>SUSE Cloud Native - Harvester master-head version - CVE Scans - 2026-12-11</h1>
 
 <section class="callout callout-collapsible">
 <h3>How to use this page</h3>
@@ -112,19 +112,6 @@ severities).</li>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>ubuntu</td>
-</tr>
-<tr class="issue">
-<td>longhornio/backing-image-manager:master-head</td>
-<td>false</td>
-<td>Harvester master-head</td>
-<td>libexpat1</td>
-<td>libexpat1@2.8.5-150700.3.15.1</td>
-<td>2.10.0-150700.3.21.1</td>
-<td><a href="cve-SUSE-SU-2026_5641-1.html">SUSE-SU-2026:5641-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
 </tr>
 <tr class="issue">
 <td>longhornio/csi-attacher:v4.13.0</td>
@@ -1128,19 +1115,6 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>longhornio/longhorn-instance-manager:master-head</td>
-<td>false</td>
-<td>Harvester master-head</td>
-<td>libexpat1</td>
-<td>libexpat1@2.8.5-150700.3.15.1</td>
-<td>2.10.0-150700.3.21.1</td>
-<td><a href="cve-SUSE-SU-2026_5641-1.html">SUSE-SU-2026:5641-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
 <td>longhornio/longhorn-share-manager:master-head</td>
 <td>false</td>
 <td>Harvester master-head</td>
@@ -1230,19 +1204,6 @@ severities).</li>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>gobinary</td>
-</tr>
-<tr class="issue">
-<td>longhornio/longhorn-share-manager:master-head</td>
-<td>false</td>
-<td>Harvester master-head</td>
-<td>libexpat1</td>
-<td>libexpat1@2.8.5-150700.3.15.1</td>
-<td>2.10.0-150700.3.21.1</td>
-<td><a href="cve-SUSE-SU-2026_5641-1.html">SUSE-SU-2026:5641-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
 </tr>
 <tr class="issue">
 <td>longhornio/support-bundle-kit:v1.0.2</td>
@@ -1557,6 +1518,45 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
+<td>rancher/fleet-agent:v0.16.3</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/bin/fleetagent</td>
+<td>github.com/klauspost/compress@v1.18.7</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/fleet:v0.16.3</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/bin/fleet</td>
+<td>github.com/klauspost/compress@v1.18.7</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/fleet:v0.16.3</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/bin/fleetcontroller</td>
+<td>github.com/klauspost/compress@v1.18.7</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
 <td>rancher/hardened-calico:v3.33.1-build20261120</td>
 <td>false</td>
 <td>Harvester master-head</td>
@@ -1674,6 +1674,58 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
+<td>rancher/hardened-coredns:v1.14.7-build20261020</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>coredns</td>
+<td>github.com/klauspost/compress@v1.19.1</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/hardened-dns-node-cache:1.27.2-r1-build20261022</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>node-cache</td>
+<td>github.com/klauspost/compress@v1.19.1</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/hardened-traefik:v3.7.16-build20261028</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>traefik</td>
+<td>github.com/klauspost/compress@v1.19.2</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/harvester-pcidevices:master-head</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/bin/pcidevices</td>
+<td>github.com/klauspost/compress@v1.18.7</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
 <td>rancher/harvester-upgrade:master-head</td>
 <td>false</td>
 <td>Harvester master-head</td>
@@ -1694,6 +1746,45 @@ severities).</li>
 <td>stdlib@v1.26.4</td>
 <td>1.26.10, 1.27.3</td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/harvester-upgrade:master-head</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/local/bin/elemental</td>
+<td>github.com/klauspost/compress@v1.17.6</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/harvester-upgrade:master-head</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/bin/wharfie</td>
+<td>github.com/klauspost/compress@v1.18.0</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/harvester-upgrade:master-head</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/local/bin/harvester-installer</td>
+<td>github.com/klauspost/compress@v1.18.7</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -1898,19 +1989,6 @@ severities).</li>
 <td>rancher/harvester-upgrade:master-head</td>
 <td>false</td>
 <td>Harvester master-head</td>
-<td>usr/bin/yq</td>
-<td>golang.org/x/net@v0.59.0</td>
-<td>0.60.0</td>
-<td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
-<td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>gobinary</td>
-</tr>
-<tr class="issue">
-<td>rancher/harvester-upgrade:master-head</td>
-<td>false</td>
-<td>Harvester master-head</td>
 <td>usr/bin/wharfie</td>
 <td>stdlib@v1.24.13</td>
 <td>1.26.9, 1.27.2</td>
@@ -1952,19 +2030,6 @@ severities).</li>
 <td>Harvester master-head</td>
 <td>usr/bin/wharfie</td>
 <td>golang.org/x/net@v0.44.0</td>
-<td>0.60.0</td>
-<td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
-<td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>gobinary</td>
-</tr>
-<tr class="issue">
-<td>rancher/harvester-upgrade:master-head</td>
-<td>false</td>
-<td>Harvester master-head</td>
-<td>usr/bin/yq</td>
-<td>golang.org/x/net@v0.59.0</td>
 <td>0.60.0</td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
@@ -2043,19 +2108,6 @@ severities).</li>
 <td>Harvester master-head</td>
 <td>usr/bin/wharfie</td>
 <td>golang.org/x/net@v0.44.0</td>
-<td>0.60.0</td>
-<td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>gobinary</td>
-</tr>
-<tr class="issue">
-<td>rancher/harvester-upgrade:master-head</td>
-<td>false</td>
-<td>Harvester master-head</td>
-<td>usr/bin/yq</td>
-<td>golang.org/x/net@v0.59.0</td>
 <td>0.60.0</td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
@@ -2172,6 +2224,19 @@ severities).</li>
 <td>false</td>
 <td>Harvester master-head</td>
 <td>usr/bin/harvester-webhook</td>
+<td>github.com/klauspost/compress@v1.18.7</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/harvester-webhook:master-head</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/bin/harvester-webhook</td>
 <td>github.com/docker/docker@v25.0.6+incompatible</td>
 <td>25.0.19-0.20260930191804-250d0dd1b699</td>
 <td><a href="cve-CVE-2026-92542.html">CVE-2026-92542</a></td>
@@ -2240,6 +2305,45 @@ severities).</li>
 <td>github.com/go-jose/go-jose/v4@v4.1.4</td>
 <td>4.1.6</td>
 <td><a href="cve-CVE-2026-116587.html">CVE-2026-116587</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/harvester:master-head</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/local/bin/kopia</td>
+<td>github.com/klauspost/compress@v1.18.6</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/harvester:master-head</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/local/bin/restic</td>
+<td>github.com/klauspost/compress@v1.18.6</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/harvester:master-head</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/bin/harvester</td>
+<td>github.com/klauspost/compress@v1.18.7</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -5383,6 +5487,19 @@ severities).</li>
 <td>true</td>
 <td>Harvester master-head</td>
 <td>manager</td>
+<td>github.com/klauspost/compress@v1.17.9</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/mirrored-kube-logging-logging-operator:4.10.0</td>
+<td>true</td>
+<td>Harvester master-head</td>
+<td>manager</td>
 <td>stdlib@v1.23.1</td>
 <td>1.25.9, 1.26.2</td>
 <td><a href="cve-CVE-2026-32280.html">CVE-2026-32280</a></td>
@@ -5886,6 +6003,45 @@ severities).</li>
 <td>alpine</td>
 </tr>
 <tr class="issue">
+<td>rancher/rke2-cloud-provider:v1.37.2-0.20261016152943-06368081f0b2-build20261021</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/local/bin/rke2-cloud-provider</td>
+<td>github.com/klauspost/compress@v1.20.0</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/rke2-runtime:v1.37.2-rke2r1</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>bin/containerd</td>
+<td>github.com/klauspost/compress@v1.19.0</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/rke2-runtime:v1.37.2-rke2r1</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>bin/ctr</td>
+<td>github.com/klauspost/compress@v1.19.0</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
 <td>rancher/rke2-runtime:v1.37.2-rke2r1</td>
 <td>false</td>
 <td>Harvester master-head</td>
@@ -5932,6 +6088,19 @@ severities).</li>
 <td>github.com/containerd/containerd/v2@v2.3.7-k3s1+dirty</td>
 <td>2.2.10, 2.3.7, 2.4.2</td>
 <td><a href="cve-CVE-2026-95839.html">CVE-2026-95839</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/shell:v0.9.1-rc.2</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/bin/k9s</td>
+<td>github.com/klauspost/compress@v1.18.7</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -6001,6 +6170,19 @@ severities).</li>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/system-agent:v0.15.3-suc</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>opt/rancher-system-agent-suc/rancher-system-agent</td>
+<td>github.com/klauspost/compress@v1.18.7</td>
+<td>1.20.2</td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
 </tr>
 <tr class="issue">
 <td>rancher/system-agent:v0.15.3-suc</td>
