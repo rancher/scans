@@ -55,6 +55,7 @@ severities).</li>
 <div class="search-box">
 <p><b>Search:</b> <input type="text" id="searchBar" maxlength="64" placeholder="Search for any table field"></p>
 <label class="vexed-toggle"><input type="checkbox" id="toggleVexed"><span class="vexed-switch"></span><span class="vexed-text">Hide VEXed (not affected) CVEs</span></label>
+<label class="vexed-toggle"><input type="checkbox" id="toggleFixed"><span class="vexed-switch"></span><span class="vexed-text">Only CVEs with a fixed image</span></label>
 <p style="display:none;" id="search_count"></p>
 </div>
 
@@ -67,11 +68,11 @@ severities).</li>
 <th>Release</th>
 <th>Binary/Package</th>
 <th>Dependency</th>
-<th>Patched version</th>
+<th>Fixed in newer release</th>
 <th>Vulnerability ID (CVE)</th>
 <th>Severity</th>
 <th>Status</th>
-<th>Justification (for status not affected)</th>
+<th class="col-justification">Justification (for status not affected)</th>
 <th>Type (language or OS)</th>
 </tr>
 <tr class="issue">
@@ -80,7 +81,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>stdlib@v1.26.8</td>
-<td>1.26.10, 1.27.3</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-attacher-4-13-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-external-attacher:4.13.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -93,7 +94,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.57.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-attacher-4-13-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-external-attacher:4.13.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -106,7 +107,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>golang.org/x/text@v0.39.0</td>
-<td>0.41.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-attacher-4-13-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-external-attacher:4.13.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -119,7 +120,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>stdlib@v1.26.8</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-attacher-4-13-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-external-attacher:4.13.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-56866.html">CVE-2026-56866</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -132,7 +133,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -145,7 +146,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>stdlib@v1.26.8</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-attacher-4-13-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-external-attacher:4.13.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -158,7 +159,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -171,7 +172,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>stdlib@v1.26.8</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-attacher-4-13-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-external-attacher:4.13.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -184,7 +185,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>stdlib@v1.26.8</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-attacher-4-13-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-external-attacher:4.13.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -197,7 +198,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -210,7 +211,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>stdlib@v1.26.8</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-attacher-4-13-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-external-attacher:4.13.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -223,7 +224,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>google.golang.org/grpc@v1.82.1</td>
-<td>1.83.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-attacher-4-13-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-external-attacher:4.13.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-84304.html">CVE-2026-84304</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -236,7 +237,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>github.com/go-openapi/swag/yamlutils@v0.26.0</td>
-<td>0.27.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-attacher-4-13-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-external-attacher:4.13.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-85280.html">CVE-2026-85280</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -249,7 +250,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>stdlib@v1.26.8</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-attacher-4-13-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-external-attacher:4.13.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-94440.html">CVE-2026-94440</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -262,7 +263,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>stdlib@v1.26.8</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-attacher-4-13-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-external-attacher:4.13.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-97031.html">CVE-2026-97031</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -275,8 +276,21 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>glibc</td>
 <td>glibc@2.38-150600.14.58.1</td>
-<td>2.38-150600.14.61.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-attacher-4-13-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-external-attacher:4.13.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-SUSE-SU-2026_4656-1.html">SUSE-SU-2026:4656-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>dp.apps.rancher.io/containers/kubernetes-csi-external-attacher:4.12.0-19.1</td>
+<td>false</td>
+<td>SUSE Storage v1.11.3</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.58.1</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_5830-1.html">SUSE-SU-2026:5830-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -288,7 +302,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-provisioner</td>
 <td>stdlib@v1.27.2</td>
-<td>1.26.10, 1.27.3</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -301,7 +315,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-provisioner</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.57.0</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -314,7 +328,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-provisioner</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -327,7 +341,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-provisioner</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -340,7 +354,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-provisioner</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -353,7 +367,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-provisioner</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.83.1</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-84304.html">CVE-2026-84304</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -366,7 +380,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-provisioner</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-84445.html">CVE-2026-84445</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -379,7 +393,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-provisioner</td>
 <td>github.com/go-openapi/swag/yamlutils@v0.26.0</td>
-<td>0.27.1</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-85280.html">CVE-2026-85280</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -392,7 +406,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-provisioner</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.82.1</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-GHSA-hrxh-6v49-42gf.html">GHSA-hrxh-6v49-42gf</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -405,8 +419,21 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>glibc</td>
 <td>glibc@2.38-150600.14.58.1</td>
-<td>2.38-150600.14.61.1</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-SUSE-SU-2026_4656-1.html">SUSE-SU-2026:4656-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>dp.apps.rancher.io/containers/kubernetes-csi-external-provisioner:6.3.0-12.3</td>
+<td>false</td>
+<td>SUSE Storage v1.11.3</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.58.1</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_5830-1.html">SUSE-SU-2026:5830-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -418,7 +445,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-resizer</td>
 <td>stdlib@v1.27.1</td>
-<td>1.26.10, 1.27.3</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-resizer-2-3-0-15-1">dp.apps.rancher.io/containers/kubernetes-csi-external-resizer:2.3.0-15.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -431,7 +458,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-resizer</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.57.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-resizer-2-3-0-15-1">dp.apps.rancher.io/containers/kubernetes-csi-external-resizer:2.3.0-15.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -444,7 +471,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-resizer</td>
 <td>golang.org/x/text@v0.39.0</td>
-<td>0.41.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-resizer-2-3-0-15-1">dp.apps.rancher.io/containers/kubernetes-csi-external-resizer:2.3.0-15.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -457,7 +484,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-resizer</td>
 <td>stdlib@v1.27.1</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-resizer-2-3-0-15-1">dp.apps.rancher.io/containers/kubernetes-csi-external-resizer:2.3.0-15.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-56866.html">CVE-2026-56866</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -470,7 +497,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-resizer</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -483,7 +510,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-resizer</td>
 <td>stdlib@v1.27.1</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-resizer-2-3-0-15-1">dp.apps.rancher.io/containers/kubernetes-csi-external-resizer:2.3.0-15.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -496,7 +523,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-resizer</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -509,7 +536,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-resizer</td>
 <td>stdlib@v1.27.1</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-resizer-2-3-0-15-1">dp.apps.rancher.io/containers/kubernetes-csi-external-resizer:2.3.0-15.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -522,7 +549,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-resizer</td>
 <td>stdlib@v1.27.1</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-resizer-2-3-0-15-1">dp.apps.rancher.io/containers/kubernetes-csi-external-resizer:2.3.0-15.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -535,7 +562,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-resizer</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -548,7 +575,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-resizer</td>
 <td>stdlib@v1.27.1</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-resizer-2-3-0-15-1">dp.apps.rancher.io/containers/kubernetes-csi-external-resizer:2.3.0-15.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -561,7 +588,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-resizer</td>
 <td>google.golang.org/grpc@v1.82.1</td>
-<td>1.83.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-resizer-2-3-0-15-1">dp.apps.rancher.io/containers/kubernetes-csi-external-resizer:2.3.0-15.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-84304.html">CVE-2026-84304</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -574,7 +601,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-resizer</td>
 <td>github.com/go-openapi/swag/yamlutils@v0.25.4</td>
-<td>0.27.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-resizer-2-3-0-15-1">dp.apps.rancher.io/containers/kubernetes-csi-external-resizer:2.3.0-15.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-85280.html">CVE-2026-85280</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -587,7 +614,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-resizer</td>
 <td>stdlib@v1.27.1</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-resizer-2-3-0-15-1">dp.apps.rancher.io/containers/kubernetes-csi-external-resizer:2.3.0-15.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-94440.html">CVE-2026-94440</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -600,7 +627,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-resizer</td>
 <td>stdlib@v1.27.1</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-resizer-2-3-0-15-1">dp.apps.rancher.io/containers/kubernetes-csi-external-resizer:2.3.0-15.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-97031.html">CVE-2026-97031</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -613,8 +640,21 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>glibc</td>
 <td>glibc@2.38-150600.14.58.1</td>
-<td>2.38-150600.14.61.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-resizer-2-3-0-15-1">dp.apps.rancher.io/containers/kubernetes-csi-external-resizer:2.3.0-15.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-SUSE-SU-2026_4656-1.html">SUSE-SU-2026:4656-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>dp.apps.rancher.io/containers/kubernetes-csi-external-resizer:2.2.1-12.1</td>
+<td>false</td>
+<td>SUSE Storage v1.11.3</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.58.1</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_5830-1.html">SUSE-SU-2026:5830-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -626,7 +666,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-snapshotter</td>
 <td>stdlib@v1.26.9</td>
-<td>1.26.10, 1.27.3</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-snapshotter-8-7-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-external-snapshotter:8.7.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -639,7 +679,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-snapshotter</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.57.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-snapshotter-8-7-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-external-snapshotter:8.7.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -652,7 +692,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-snapshotter</td>
 <td>golang.org/x/text@v0.39.0</td>
-<td>0.41.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-snapshotter-8-7-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-external-snapshotter:8.7.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -665,7 +705,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-snapshotter</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-snapshotter-8-7-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-external-snapshotter:8.7.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -678,7 +718,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-snapshotter</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-snapshotter-8-7-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-external-snapshotter:8.7.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -691,7 +731,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-snapshotter</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-snapshotter-8-7-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-external-snapshotter:8.7.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -704,7 +744,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-snapshotter</td>
 <td>google.golang.org/grpc@v1.82.1</td>
-<td>1.83.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-snapshotter-8-7-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-external-snapshotter:8.7.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-84304.html">CVE-2026-84304</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -717,7 +757,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-snapshotter</td>
 <td>github.com/go-openapi/swag/yamlutils@v0.26.0</td>
-<td>0.27.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-external-snapshotter-8-7-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-external-snapshotter:8.7.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-85280.html">CVE-2026-85280</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -725,12 +765,25 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
+<td>dp.apps.rancher.io/containers/kubernetes-csi-external-snapshotter:8.6.0-20.1</td>
+<td>false</td>
+<td>SUSE Storage v1.11.3</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.61.1</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_5830-1.html">SUSE-SU-2026:5830-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
 <td>dp.apps.rancher.io/containers/kubernetes-csi-livenessprobe:2.19.0-19.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/livenessprobe</td>
 <td>stdlib@v1.26.8</td>
-<td>1.26.10, 1.27.3</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-livenessprobe-2-20-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-livenessprobe:2.20.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -743,7 +796,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/livenessprobe</td>
 <td>stdlib@v1.26.8</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-livenessprobe-2-20-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-livenessprobe:2.20.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-56866.html">CVE-2026-56866</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -756,7 +809,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/livenessprobe</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -769,7 +822,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/livenessprobe</td>
 <td>stdlib@v1.26.8</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-livenessprobe-2-20-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-livenessprobe:2.20.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -782,7 +835,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/livenessprobe</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -795,7 +848,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/livenessprobe</td>
 <td>stdlib@v1.26.8</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-livenessprobe-2-20-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-livenessprobe:2.20.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -808,7 +861,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/livenessprobe</td>
 <td>stdlib@v1.26.8</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-livenessprobe-2-20-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-livenessprobe:2.20.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -821,7 +874,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/livenessprobe</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -834,7 +887,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/livenessprobe</td>
 <td>stdlib@v1.26.8</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-livenessprobe-2-20-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-livenessprobe:2.20.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -847,7 +900,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/livenessprobe</td>
 <td>google.golang.org/grpc@v1.82.1</td>
-<td>1.83.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-livenessprobe-2-20-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-livenessprobe:2.20.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-84304.html">CVE-2026-84304</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -860,7 +913,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/livenessprobe</td>
 <td>stdlib@v1.26.8</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-livenessprobe-2-20-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-livenessprobe:2.20.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-94440.html">CVE-2026-94440</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -873,7 +926,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/livenessprobe</td>
 <td>stdlib@v1.26.8</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-livenessprobe-2-20-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-livenessprobe:2.20.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-97031.html">CVE-2026-97031</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -886,8 +939,21 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>glibc</td>
 <td>glibc@2.38-150600.14.58.1</td>
-<td>2.38-150600.14.61.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-livenessprobe-2-20-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-livenessprobe:2.20.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-SUSE-SU-2026_4656-1.html">SUSE-SU-2026:4656-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>dp.apps.rancher.io/containers/kubernetes-csi-livenessprobe:2.19.0-19.1</td>
+<td>false</td>
+<td>SUSE Storage v1.11.3</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.58.1</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_5830-1.html">SUSE-SU-2026:5830-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -899,7 +965,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-node-driver-registrar</td>
 <td>stdlib@v1.26.8</td>
-<td>1.26.10, 1.27.3</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-node-driver-registrar-2-18-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-node-driver-registrar:2.18.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -912,7 +978,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-node-driver-registrar</td>
 <td>stdlib@v1.26.8</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-node-driver-registrar-2-18-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-node-driver-registrar:2.18.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-56866.html">CVE-2026-56866</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -925,7 +991,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-node-driver-registrar</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -938,7 +1004,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-node-driver-registrar</td>
 <td>stdlib@v1.26.8</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-node-driver-registrar-2-18-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-node-driver-registrar:2.18.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -951,7 +1017,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-node-driver-registrar</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -964,7 +1030,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-node-driver-registrar</td>
 <td>stdlib@v1.26.8</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-node-driver-registrar-2-18-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-node-driver-registrar:2.18.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -977,7 +1043,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-node-driver-registrar</td>
 <td>stdlib@v1.26.8</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-node-driver-registrar-2-18-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-node-driver-registrar:2.18.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -990,7 +1056,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-node-driver-registrar</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1003,7 +1069,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-node-driver-registrar</td>
 <td>stdlib@v1.26.8</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-node-driver-registrar-2-18-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-node-driver-registrar:2.18.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1016,7 +1082,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-node-driver-registrar</td>
 <td>google.golang.org/grpc@v1.82.1</td>
-<td>1.83.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-node-driver-registrar-2-18-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-node-driver-registrar:2.18.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-84304.html">CVE-2026-84304</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1029,7 +1095,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-node-driver-registrar</td>
 <td>google.golang.org/grpc@v1.82.1</td>
-<td>1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-node-driver-registrar-2-18-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-node-driver-registrar:2.18.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-84445.html">CVE-2026-84445</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1042,7 +1108,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-node-driver-registrar</td>
 <td>stdlib@v1.26.8</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-node-driver-registrar-2-18-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-node-driver-registrar:2.18.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-94440.html">CVE-2026-94440</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1055,7 +1121,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-node-driver-registrar</td>
 <td>stdlib@v1.26.8</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-node-driver-registrar-2-18-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-node-driver-registrar:2.18.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-97031.html">CVE-2026-97031</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1068,7 +1134,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>glibc</td>
 <td>glibc@2.38-150600.14.58.1</td>
-<td>2.38-150600.14.61.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-kubernetes-csi-node-driver-registrar-2-18-0-22-1">dp.apps.rancher.io/containers/kubernetes-csi-node-driver-registrar:2.18.0-22.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-SUSE-SU-2026_4656-1.html">SUSE-SU-2026:4656-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1076,12 +1142,25 @@ severities).</li>
 <td>sles</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-backing-image-manager:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/kubernetes-csi-node-driver-registrar:2.17.0-19.1</td>
+<td>false</td>
+<td>SUSE Storage v1.11.3</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.58.1</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_5830-1.html">SUSE-SU-2026:5830-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>dp.apps.rancher.io/containers/longhorn-backing-image-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/backing-image-manager</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.57.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-backing-image-manager-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-backing-image-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1089,12 +1168,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-backing-image-manager:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-backing-image-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/backing-image-manager</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-backing-image-manager-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-backing-image-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1102,12 +1181,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-backing-image-manager:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-backing-image-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/backing-image-manager</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-backing-image-manager-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-backing-image-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1115,12 +1194,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-backing-image-manager:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-backing-image-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/backing-image-manager</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-backing-image-manager-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-backing-image-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1128,12 +1207,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-backing-image-manager:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-backing-image-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/backing-image-manager</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.83.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-backing-image-manager-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-backing-image-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-84304.html">CVE-2026-84304</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1141,12 +1220,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-backing-image-manager:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-backing-image-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/backing-image-manager</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-backing-image-manager-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-backing-image-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-84445.html">CVE-2026-84445</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1154,12 +1233,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-backing-image-manager:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-backing-image-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/backing-image-manager</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.82.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-backing-image-manager-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-backing-image-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-GHSA-hrxh-6v49-42gf.html">GHSA-hrxh-6v49-42gf</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1167,12 +1246,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.57.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-engine-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-engine:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1180,12 +1259,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-instance-manager</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.57.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-engine-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-engine:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1193,12 +1272,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-engine-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-engine:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1206,12 +1285,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-instance-manager</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-engine-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-engine:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1219,12 +1298,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-engine-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-engine:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1232,12 +1311,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-instance-manager</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-engine-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-engine:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1245,12 +1324,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-engine-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-engine:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1258,12 +1337,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-instance-manager</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-engine-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-engine:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1271,12 +1350,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.83.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-engine-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-engine:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-84304.html">CVE-2026-84304</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1284,12 +1363,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-instance-manager</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.83.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-engine-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-engine:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-84304.html">CVE-2026-84304</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1297,12 +1376,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-engine-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-engine:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-84445.html">CVE-2026-84445</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1310,12 +1389,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-instance-manager</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-engine-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-engine:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-84445.html">CVE-2026-84445</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1323,12 +1402,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.82.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-engine-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-engine:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-GHSA-hrxh-6v49-42gf.html">GHSA-hrxh-6v49-42gf</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1336,12 +1415,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-instance-manager</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.82.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-engine-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-engine:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-GHSA-hrxh-6v49-42gf.html">GHSA-hrxh-6v49-42gf</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1349,12 +1428,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-instance-manager:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-instance-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-instance-manager</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.57.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-instance-manager-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-instance-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1362,12 +1441,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-instance-manager:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-instance-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-instance-manager</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-instance-manager-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-instance-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1375,12 +1454,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-instance-manager:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-instance-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-instance-manager</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-instance-manager-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-instance-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1388,12 +1467,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-instance-manager:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-instance-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-instance-manager</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-instance-manager-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-instance-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1401,12 +1480,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-instance-manager:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-instance-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-instance-manager</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.83.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-instance-manager-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-instance-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-84304.html">CVE-2026-84304</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1414,12 +1493,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-instance-manager:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-instance-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-instance-manager</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-instance-manager-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-instance-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-84445.html">CVE-2026-84445</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1427,12 +1506,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-instance-manager:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-instance-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-instance-manager</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.82.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-instance-manager-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-instance-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-GHSA-hrxh-6v49-42gf.html">GHSA-hrxh-6v49-42gf</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1440,12 +1519,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-13.1</td>
+<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-manager</td>
 <td>github.com/klauspost/compress@v1.18.1</td>
-<td>1.20.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1453,12 +1532,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-13.1</td>
+<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-manager</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.57.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-manager-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1466,12 +1545,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-13.1</td>
+<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-manager</td>
 <td>github.com/klauspost/compress@v1.18.1</td>
-<td>1.18.7</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-manager-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-63209.html">CVE-2026-63209</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1479,12 +1558,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-13.1</td>
+<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-manager</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-manager-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1492,12 +1571,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-13.1</td>
+<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-manager</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-manager-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1505,12 +1584,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-13.1</td>
+<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-manager</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-manager-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1518,12 +1597,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-13.1</td>
+<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-manager</td>
 <td>google.golang.org/grpc@v1.79.3</td>
-<td>1.83.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-manager-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-84304.html">CVE-2026-84304</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1531,12 +1610,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-13.1</td>
+<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-manager</td>
 <td>google.golang.org/grpc@v1.79.3</td>
-<td>1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-manager-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-84445.html">CVE-2026-84445</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1544,12 +1623,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-13.1</td>
+<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-manager</td>
 <td>google.golang.org/grpc@v1.79.3</td>
-<td>1.82.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-longhorn-manager-1-12-2-10-1">dp.apps.rancher.io/containers/longhorn-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-GHSA-hrxh-6v49-42gf.html">GHSA-hrxh-6v49-42gf</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1557,12 +1636,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-share-manager:1.11.3-13.1</td>
+<td>dp.apps.rancher.io/containers/longhorn-share-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-share-manager</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.57.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html">dp.apps.rancher.io/containers/longhorn-share-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1570,12 +1649,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-share-manager:1.11.3-13.1</td>
+<td>dp.apps.rancher.io/containers/longhorn-share-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-share-manager</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html">dp.apps.rancher.io/containers/longhorn-share-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1583,12 +1662,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-share-manager:1.11.3-13.1</td>
+<td>dp.apps.rancher.io/containers/longhorn-share-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-share-manager</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html">dp.apps.rancher.io/containers/longhorn-share-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1596,12 +1675,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-share-manager:1.11.3-13.1</td>
+<td>dp.apps.rancher.io/containers/longhorn-share-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-share-manager</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html">dp.apps.rancher.io/containers/longhorn-share-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1609,12 +1688,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-share-manager:1.11.3-13.1</td>
+<td>dp.apps.rancher.io/containers/longhorn-share-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-share-manager</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.83.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html">dp.apps.rancher.io/containers/longhorn-share-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-84304.html">CVE-2026-84304</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1622,12 +1701,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-share-manager:1.11.3-13.1</td>
+<td>dp.apps.rancher.io/containers/longhorn-share-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-share-manager</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html">dp.apps.rancher.io/containers/longhorn-share-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-84445.html">CVE-2026-84445</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1635,12 +1714,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>dp.apps.rancher.io/containers/longhorn-share-manager:1.11.3-13.1</td>
+<td>dp.apps.rancher.io/containers/longhorn-share-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-share-manager</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.82.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html">dp.apps.rancher.io/containers/longhorn-share-manager:1.12.2-10.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-GHSA-hrxh-6v49-42gf.html">GHSA-hrxh-6v49-42gf</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1653,7 +1732,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>stdlib@v1.26.5</td>
-<td>1.26.10, 1.27.3</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1666,7 +1745,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>stdlib@v1.26.5</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-33818.html">CVE-2026-33818</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1679,7 +1758,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.57.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1692,7 +1771,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>stdlib@v1.26.5</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1705,7 +1784,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>stdlib@v1.26.5</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-56853.html">CVE-2026-56853</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1718,7 +1797,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>stdlib@v1.26.5</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-56862.html">CVE-2026-56862</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1731,7 +1810,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>stdlib@v1.26.5</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-56866.html">CVE-2026-56866</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1744,7 +1823,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1757,7 +1836,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>stdlib@v1.26.5</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1770,7 +1849,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1783,7 +1862,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>stdlib@v1.26.5</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1796,7 +1875,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>stdlib@v1.26.5</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1809,7 +1888,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1822,7 +1901,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>stdlib@v1.26.5</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1835,7 +1914,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>google.golang.org/grpc@v1.79.3</td>
-<td>1.83.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-84304.html">CVE-2026-84304</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1848,7 +1927,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>google.golang.org/grpc@v1.79.3</td>
-<td>1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-84445.html">CVE-2026-84445</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1861,7 +1940,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>stdlib@v1.26.5</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-94440.html">CVE-2026-94440</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1874,7 +1953,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>stdlib@v1.26.5</td>
-<td>1.26.9, 1.27.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-97031.html">CVE-2026-97031</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1887,7 +1966,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>google.golang.org/grpc@v1.79.3</td>
-<td>1.82.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-GHSA-hrxh-6v49-42gf.html">GHSA-hrxh-6v49-42gf</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1900,7 +1979,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>yq</td>
 <td>yq@4.53.2-150500.3.9.1</td>
-<td>4.53.3-150500.3.12.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-SUSE-SU-2026_3327-1.html">SUSE-SU-2026:3327-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1913,7 +1992,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libopenssl3</td>
 <td>libopenssl3@3.2.3-150700.5.36.1</td>
-<td>3.5.0-150700.5.45.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-SUSE-SU-2026_3835-1.html">SUSE-SU-2026:3835-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1926,7 +2005,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libopenssl3</td>
 <td>libopenssl3@3.2.3-150700.5.36.1</td>
-<td>3.5.0-150700.5.50.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-SUSE-SU-2026_4039-1.html">SUSE-SU-2026:4039-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1939,7 +2018,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libacl1</td>
 <td>libacl1@2.2.52-4.3.1</td>
-<td>2.4.0-150000.4.6.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-SUSE-SU-2026_4176-1.html">SUSE-SU-2026:4176-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1952,7 +2031,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libattr1</td>
 <td>libattr1@2.4.47-2.19</td>
-<td>2.6.0-150000.4.3.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-SUSE-SU-2026_4176-1.html">SUSE-SU-2026:4176-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1965,7 +2044,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libpcre2-8-0</td>
 <td>libpcre2-8-0@10.42-150600.1.26</td>
-<td>10.42-150600.3.3.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-SUSE-SU-2026_4241-1.html">SUSE-SU-2026:4241-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1978,7 +2057,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libopenssl3</td>
 <td>libopenssl3@3.2.3-150700.5.36.1</td>
-<td>3.5.0-150700.5.53.2</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-SUSE-SU-2026_4414-1.html">SUSE-SU-2026:4414-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1991,7 +2070,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>glibc</td>
 <td>glibc@2.38-150600.14.49.1</td>
-<td>2.38-150600.14.61.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-SUSE-SU-2026_4656-1.html">SUSE-SU-2026:4656-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -2004,7 +2083,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libsasl2-3</td>
 <td>libsasl2-3@2.1.28-150600.7.14.1</td>
-<td>2.1.28-150600.7.17.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-SUSE-SU-2026_4836-1.html">SUSE-SU-2026:4836-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -2017,7 +2096,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libbrotlicommon1</td>
 <td>libbrotlicommon1@1.0.7-150200.3.5.1</td>
-<td>1.0.7-150200.3.8.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-SUSE-SU-2026_4945-1.html">SUSE-SU-2026:4945-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -2030,7 +2109,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libbrotlidec1</td>
 <td>libbrotlidec1@1.0.7-150200.3.5.1</td>
-<td>1.0.7-150200.3.8.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-SUSE-SU-2026_4945-1.html">SUSE-SU-2026:4945-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -2043,7 +2122,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>curl</td>
 <td>curl@8.14.1-150700.7.20.1</td>
-<td>8.22.0-150700.7.33.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-SUSE-SU-2026_5068-1.html">SUSE-SU-2026:5068-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -2056,8 +2135,21 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libcurl4</td>
 <td>libcurl4@8.14.1-150700.7.20.1</td>
-<td>8.22.0-150700.7.33.1</td>
+<td><div class="fix fix-available"><strong>SUSE Storage <a href="./suse-storage-v1.12.2.html">v1.12.2</a>:</strong> <a href="./suse-storage-v1.12.2.html#img-dp-apps-rancher-io-containers-rancher-support-bundle-kit-1-0-5-3-3">dp.apps.rancher.io/containers/rancher-support-bundle-kit:1.0.5-3.3</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-SUSE-SU-2026_5068-1.html">SUSE-SU-2026:5068-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>dp.apps.rancher.io/containers/rancher-support-bundle-kit:0.0.88-10.8</td>
+<td>false</td>
+<td>SUSE Storage v1.11.3</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.49.1</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_5830-1.html">SUSE-SU-2026:5830-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -2069,7 +2161,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>golang.org/x/crypto@v0.51.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-39828.html">CVE-2026-39828</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2082,7 +2174,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>golang.org/x/crypto@v0.51.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-39829.html">CVE-2026-39829</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2095,7 +2187,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>golang.org/x/crypto@v0.51.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-39830.html">CVE-2026-39830</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2108,7 +2200,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>golang.org/x/crypto@v0.51.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-39831.html">CVE-2026-39831</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2121,7 +2213,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>golang.org/x/crypto@v0.51.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-39832.html">CVE-2026-39832</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2134,7 +2226,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>golang.org/x/crypto@v0.51.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-39835.html">CVE-2026-39835</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2147,7 +2239,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>golang.org/x/crypto@v0.51.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-42508.html">CVE-2026-42508</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2160,7 +2252,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>golang.org/x/crypto@v0.51.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-46595.html">CVE-2026-46595</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2173,7 +2265,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>golang.org/x/crypto@v0.51.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-46597.html">CVE-2026-46597</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2186,7 +2278,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>golang.org/x/crypto@v0.51.0</td>
-<td>0.55.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56854.html">CVE-2026-56854</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2199,7 +2291,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-attacher</td>
 <td>google.golang.org/grpc@v1.82.1</td>
-<td>1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e</td>
+<td></td>
 <td><a href="cve-CVE-2026-84445.html">CVE-2026-84445</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2212,7 +2304,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libpcre2-8-0</td>
 <td>libpcre2-8-0@10.42-150600.3.3.1</td>
-<td>10.42-150600.3.6.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5493-1.html">SUSE-SU-2026:5493-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2225,7 +2317,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libgcc_s1</td>
 <td>libgcc_s1@15.3.0+git11272-150000.1.12.1</td>
-<td>16.2.0+git9497-150000.1.6.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5694-1.html">SUSE-SU-2026:5694-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2238,7 +2330,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libstdc++6</td>
 <td>libstdc++6@15.3.0+git11272-150000.1.12.1</td>
-<td>16.2.0+git9497-150000.1.6.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5694-1.html">SUSE-SU-2026:5694-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2251,7 +2343,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-provisioner</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.56.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-46600.html">CVE-2026-46600</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2264,7 +2356,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-provisioner</td>
 <td>golang.org/x/text@v0.37.0</td>
-<td>0.41.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2277,7 +2369,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-provisioner</td>
 <td>golang.org/x/crypto@v0.52.0</td>
-<td>0.55.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56854.html">CVE-2026-56854</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2290,7 +2382,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libpcre2-8-0</td>
 <td>libpcre2-8-0@10.42-150600.3.3.1</td>
-<td>10.42-150600.3.6.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5493-1.html">SUSE-SU-2026:5493-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2303,7 +2395,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libgcc_s1</td>
 <td>libgcc_s1@15.3.0+git11272-150000.1.12.1</td>
-<td>16.2.0+git9497-150000.1.6.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5694-1.html">SUSE-SU-2026:5694-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2316,7 +2408,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libstdc++6</td>
 <td>libstdc++6@15.3.0+git11272-150000.1.12.1</td>
-<td>16.2.0+git9497-150000.1.6.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5694-1.html">SUSE-SU-2026:5694-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2329,7 +2421,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-resizer</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.56.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-46600.html">CVE-2026-46600</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2342,7 +2434,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-resizer</td>
 <td>golang.org/x/crypto@v0.53.0</td>
-<td>0.55.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56854.html">CVE-2026-56854</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2355,7 +2447,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-resizer</td>
 <td>google.golang.org/grpc@v1.82.1</td>
-<td>1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e</td>
+<td></td>
 <td><a href="cve-CVE-2026-84445.html">CVE-2026-84445</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2368,7 +2460,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libpcre2-8-0</td>
 <td>libpcre2-8-0@10.42-150600.3.3.1</td>
-<td>10.42-150600.3.6.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5493-1.html">SUSE-SU-2026:5493-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2381,7 +2473,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libgcc_s1</td>
 <td>libgcc_s1@15.3.0+git11272-150000.1.12.1</td>
-<td>16.2.0+git9497-150000.1.6.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5694-1.html">SUSE-SU-2026:5694-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2394,7 +2486,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libstdc++6</td>
 <td>libstdc++6@15.3.0+git11272-150000.1.12.1</td>
-<td>16.2.0+git9497-150000.1.6.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5694-1.html">SUSE-SU-2026:5694-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2407,7 +2499,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-snapshotter</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.56.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-46600.html">CVE-2026-46600</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2420,7 +2512,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-snapshotter</td>
 <td>golang.org/x/crypto@v0.52.0</td>
-<td>0.55.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56854.html">CVE-2026-56854</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2433,7 +2525,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-snapshotter</td>
 <td>google.golang.org/grpc@v1.82.1</td>
-<td>1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e</td>
+<td></td>
 <td><a href="cve-CVE-2026-84445.html">CVE-2026-84445</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2446,7 +2538,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libpcre2-8-0</td>
 <td>libpcre2-8-0@10.42-150600.3.3.1</td>
-<td>10.42-150600.3.6.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5493-1.html">SUSE-SU-2026:5493-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2459,7 +2551,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libgcc_s1</td>
 <td>libgcc_s1@15.3.0+git11272-150000.1.12.1</td>
-<td>16.2.0+git9497-150000.1.6.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5694-1.html">SUSE-SU-2026:5694-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2472,7 +2564,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libstdc++6</td>
 <td>libstdc++6@15.3.0+git11272-150000.1.12.1</td>
-<td>16.2.0+git9497-150000.1.6.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5694-1.html">SUSE-SU-2026:5694-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2485,7 +2577,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/livenessprobe</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.55.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-25681.html">CVE-2026-25681</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2498,7 +2590,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/livenessprobe</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.55.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-27136.html">CVE-2026-27136</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2511,7 +2603,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/livenessprobe</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.57.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2524,7 +2616,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/livenessprobe</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.56.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-46600.html">CVE-2026-46600</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2537,7 +2629,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/livenessprobe</td>
 <td>golang.org/x/text@v0.37.0</td>
-<td>0.41.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2550,7 +2642,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/livenessprobe</td>
 <td>golang.org/x/text@v0.37.0</td>
-<td>0.39.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56852.html">CVE-2026-56852</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2563,7 +2655,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/livenessprobe</td>
 <td>google.golang.org/grpc@v1.82.1</td>
-<td>1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e</td>
+<td></td>
 <td><a href="cve-CVE-2026-84445.html">CVE-2026-84445</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2576,7 +2668,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libpcre2-8-0</td>
 <td>libpcre2-8-0@10.42-150600.3.3.1</td>
-<td>10.42-150600.3.6.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5493-1.html">SUSE-SU-2026:5493-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2589,7 +2681,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libgcc_s1</td>
 <td>libgcc_s1@15.3.0+git11272-150000.1.12.1</td>
-<td>16.2.0+git9497-150000.1.6.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5694-1.html">SUSE-SU-2026:5694-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2602,7 +2694,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libstdc++6</td>
 <td>libstdc++6@15.3.0+git11272-150000.1.12.1</td>
-<td>16.2.0+git9497-150000.1.6.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5694-1.html">SUSE-SU-2026:5694-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2615,7 +2707,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-node-driver-registrar</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.55.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-25681.html">CVE-2026-25681</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2628,7 +2720,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-node-driver-registrar</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.55.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-27136.html">CVE-2026-27136</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2641,7 +2733,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-node-driver-registrar</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.57.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2654,7 +2746,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-node-driver-registrar</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.56.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-46600.html">CVE-2026-46600</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2667,7 +2759,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-node-driver-registrar</td>
 <td>golang.org/x/text@v0.37.0</td>
-<td>0.41.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2680,7 +2772,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/csi-node-driver-registrar</td>
 <td>golang.org/x/text@v0.37.0</td>
-<td>0.39.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56852.html">CVE-2026-56852</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2693,7 +2785,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libpcre2-8-0</td>
 <td>libpcre2-8-0@10.42-150600.3.3.1</td>
-<td>10.42-150600.3.6.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5493-1.html">SUSE-SU-2026:5493-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2706,7 +2798,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libgcc_s1</td>
 <td>libgcc_s1@15.3.0+git11272-150000.1.12.1</td>
-<td>16.2.0+git9497-150000.1.6.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5694-1.html">SUSE-SU-2026:5694-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2719,7 +2811,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libstdc++6</td>
 <td>libstdc++6@15.3.0+git11272-150000.1.12.1</td>
-<td>16.2.0+git9497-150000.1.6.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5694-1.html">SUSE-SU-2026:5694-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2727,12 +2819,12 @@ severities).</li>
 <td>sles</td>
 </tr>
 <tr class="issue not_affected">
-<td>dp.apps.rancher.io/containers/longhorn-backing-image-manager:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-backing-image-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/backing-image-manager</td>
 <td>golang.org/x/text@v0.38.0</td>
-<td>0.41.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2740,12 +2832,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn</td>
 <td>golang.org/x/text@v0.38.0</td>
-<td>0.41.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2753,12 +2845,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-engine:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-instance-manager</td>
 <td>golang.org/x/text@v0.38.0</td>
-<td>0.41.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2766,12 +2858,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>dp.apps.rancher.io/containers/longhorn-instance-manager:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-instance-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/go-spdk-helper</td>
 <td>golang.org/x/text@v0.31.0</td>
-<td>0.41.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2779,12 +2871,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>dp.apps.rancher.io/containers/longhorn-instance-manager:1.11.3-13.2</td>
+<td>dp.apps.rancher.io/containers/longhorn-instance-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-instance-manager</td>
 <td>golang.org/x/text@v0.38.0</td>
-<td>0.41.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2792,12 +2884,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-13.1</td>
+<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-manager</td>
 <td>golang.org/x/text@v0.38.0</td>
-<td>0.41.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2805,12 +2897,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-13.1</td>
+<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-manager</td>
 <td>golang.org/x/crypto@v0.53.0</td>
-<td>0.55.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56854.html">CVE-2026-56854</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2818,12 +2910,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-13.1</td>
+<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-manager</td>
 <td>golang.org/x/mod@v0.36.0</td>
-<td>0.40.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56864.html">CVE-2026-56864</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2831,12 +2923,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-13.1</td>
+<td>dp.apps.rancher.io/containers/longhorn-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-manager</td>
 <td>golang.org/x/mod@v0.36.0</td>
-<td>0.40.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56865.html">CVE-2026-56865</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2844,12 +2936,12 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>dp.apps.rancher.io/containers/longhorn-share-manager:1.11.3-13.1</td>
+<td>dp.apps.rancher.io/containers/longhorn-share-manager:1.11.3-15.1</td>
 <td>false</td>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/longhorn-share-manager</td>
 <td>golang.org/x/text@v0.38.0</td>
-<td>0.41.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2862,7 +2954,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>stdlib@v1.26.5</td>
-<td>1.26.6, 1.27.0-rc.3</td>
+<td></td>
 <td><a href="cve-CVE-2026-46600.html">CVE-2026-46600</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2875,7 +2967,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>golang.org/x/text@v0.38.0</td>
-<td>0.41.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2888,7 +2980,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>golang.org/x/crypto@v0.53.0</td>
-<td>0.55.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56854.html">CVE-2026-56854</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2901,7 +2993,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>stdlib@v1.26.5</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td></td>
 <td><a href="cve-CVE-2026-56859.html">CVE-2026-56859</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2914,7 +3006,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libpcre2-8-0</td>
 <td>libpcre2-8-0@10.42-150600.1.26</td>
-<td>10.42-150600.3.6.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5493-1.html">SUSE-SU-2026:5493-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2927,7 +3019,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libblkid1</td>
 <td>libblkid1@2.40.4-150700.4.13.1</td>
-<td>2.40.4-150700.4.21.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5569-1.html">SUSE-SU-2026:5569-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2940,7 +3032,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libfdisk1</td>
 <td>libfdisk1@2.40.4-150700.4.13.1</td>
-<td>2.40.4-150700.4.21.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5569-1.html">SUSE-SU-2026:5569-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2953,7 +3045,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libmount1</td>
 <td>libmount1@2.40.4-150700.4.13.1</td>
-<td>2.40.4-150700.4.21.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5569-1.html">SUSE-SU-2026:5569-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2966,7 +3058,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libsmartcols1</td>
 <td>libsmartcols1@2.40.4-150700.4.13.1</td>
-<td>2.40.4-150700.4.21.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5569-1.html">SUSE-SU-2026:5569-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2979,7 +3071,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libuuid1</td>
 <td>libuuid1@2.40.4-150700.4.13.1</td>
-<td>2.40.4-150700.4.21.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5569-1.html">SUSE-SU-2026:5569-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2992,7 +3084,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>util-linux</td>
 <td>util-linux@2.40.4-150700.4.13.1</td>
-<td>2.40.4-150700.4.21.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5569-1.html">SUSE-SU-2026:5569-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -3005,7 +3097,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>krb5</td>
 <td>krb5@1.20.1-150600.11.19.1</td>
-<td>1.20.1-150600.11.26.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5570-1.html">SUSE-SU-2026:5570-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -3018,7 +3110,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libtirpc-netconfig</td>
 <td>libtirpc-netconfig@1.3.4-150300.3.23.1</td>
-<td>1.3.4-150300.3.31.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5574-1.html">SUSE-SU-2026:5574-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -3031,7 +3123,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libtirpc3</td>
 <td>libtirpc3@1.3.4-150300.3.23.1</td>
-<td>1.3.4-150300.3.31.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5574-1.html">SUSE-SU-2026:5574-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -3044,7 +3136,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libgcc_s1</td>
 <td>libgcc_s1@15.2.0+git10201-150000.1.9.1</td>
-<td>16.2.0+git9497-150000.1.6.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5694-1.html">SUSE-SU-2026:5694-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -3057,7 +3149,7 @@ severities).</li>
 <td>SUSE Storage v1.11.3</td>
 <td>libstdc++6</td>
 <td>libstdc++6@15.2.0+git10201-150000.1.9.1</td>
-<td>16.2.0+git9497-150000.1.6.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5694-1.html">SUSE-SU-2026:5694-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>

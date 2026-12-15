@@ -18,12 +18,15 @@ function search() {
     if (bar.value !== rawQuery) {
         bar.value = rawQuery;
     }
-    const query = rawQuery.toUpperCase();
+    // The spaces around the query are ignored, but not in the bar, so that
+    // the ones typed between words are kept.
+    const trimmed = rawQuery.trim();
+    const query = trimmed.toUpperCase();
 
     // Keep the query in the URL, so that the filtered page can be shared.
     const url = new URL(location.href);
-    if (rawQuery) {
-        url.searchParams.set("q", rawQuery);
+    if (trimmed) {
+        url.searchParams.set("q", trimmed);
     } else {
         url.searchParams.delete("q");
     }
@@ -34,6 +37,10 @@ function search() {
     // the underlying rows/data. VEXed CVEs are the "not affected" rows.
     let hideVexedEl = document.getElementById("toggleVexed");
     let hideVexed = hideVexedEl ? hideVexedEl.checked : false;
+    // The "only fixed" toggle shows the CVEs with a fixed image in a newer
+    // release, whose fix cells have the fix-available class.
+    const onlyFixedEl = document.getElementById("toggleFixed");
+    const onlyFixed = onlyFixedEl ? onlyFixedEl.checked : false;
 
     let found = 0;
     tables.forEach(function (table) {
@@ -54,8 +61,18 @@ function search() {
             if (hideVexed && tr[i].classList.contains("not_affected")) {
                 matches = false;
             }
+            if (onlyFixed && !tr[i].querySelector(".fix-available")) {
+                matches = false;
+            }
 
             if (matches) {
+                // Open the collapsed fixes only when they hold the match.
+                tr[i].querySelectorAll("details.fix-more").forEach(function (d) {
+                    const text = Array.from(d.childNodes)
+                        .filter(n => n.nodeName !== "SUMMARY")
+                        .map(n => n.textContent).join("").toUpperCase();
+                    if (query !== "" && text.includes(query)) d.open = true;
+                });
                 tr[i].style.display = "";
                 found++;
             } else {
@@ -73,18 +90,20 @@ function search() {
     }
 }
 
-// Bind the search bar and the VEX toggle, and restore the query kept in the URL.
+// Bind the search bar and the toggles, and restore the query kept in the URL.
 (function () {
     const bar = document.getElementById("searchBar");
     if (!bar) {
         return;
     }
     bar.addEventListener("input", search);
-    const toggle = document.getElementById("toggleVexed");
-    if (toggle) {
-        toggle.addEventListener("change", search);
-    }
-    const q = cleanQuery(new URLSearchParams(location.search).get("q"));
+    ["toggleVexed", "toggleFixed"].forEach(function (id) {
+        const toggle = document.getElementById(id);
+        if (toggle) {
+            toggle.addEventListener("change", search);
+        }
+    });
+    const q = cleanQuery(new URLSearchParams(location.search).get("q")).trim();
     if (q) {
         bar.value = q;
         search();

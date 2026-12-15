@@ -358,8 +358,8 @@ tr:hover { background: var(--table-hover-bg); }
 /* ---- Column width adjustments ---- */
 .cves_table th:nth-child(1),
 .cves_table td:nth-child(1) { width: 20%; min-width: 180px; }
-.cves_table th:nth-child(9),
-.cves_table td:nth-child(9) { width: 12%; max-width: 200px; }
+/* The justification is short and only set for the VEX'd findings. */
+.cves_table th.col-justification { width: 7%; letter-spacing: 0; }
 
 
 /* ---- Severity badges ---- */
@@ -493,6 +493,26 @@ footer a { color: var(--link); }
 .vexed-toggle input:checked ~ .vexed-switch::after { transform: translateX(18px); }
 .vexed-toggle input:focus-visible ~ .vexed-switch { outline: 2px solid var(--link); outline-offset: 2px; }
 
+.vexed-toggle + .vexed-toggle { margin-left: 20px; }
+
+/* ---- fixed in newer release cells ---- */
+.fix a { font-weight: inherit; }
+.fix-kind {
+  display: inline-block;
+  padding: 0 6px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 11px;
+  white-space: nowrap;
+}
+.fix-kind-prime { border-color: var(--link); color: var(--link); }
+.fix-kind-patch { border-color: var(--link); color: var(--link); }
+.fix-not-shipped, .fix-none { color: var(--muted); font-style: italic; }
+.fix-not-shipped { cursor: help; text-decoration: underline dotted; }
+.fix-more { margin-top: 4px; }
+.fix-more summary { cursor: pointer; color: var(--link); font-size: 12px; }
+
 /* ---- image index card ---- */
 .image-index { margin: 4px 0 18px; }
 .image-index-card {
@@ -602,8 +622,11 @@ footer a { color: var(--link); }
 .component-vexed { background: var(--sev-none-bg); color: var(--sev-none-text); }
 .index-counts { white-space: nowrap; min-width: 190px; }
 .index-counts .component-count { background: var(--border); color: var(--body-text); }
-.component-section .cves_table { width: 100%; margin-left: 0; margin-right: 0; }
+body:not(.index) .component-section .cves_table { width: 100%; margin-left: 0; margin-right: 0; }
 .charts-section .component-section { width: auto; margin: 0 0 14px; }
+/* The chart sections are nested in the charts one: keep the room for their tables. */
+.charts-section > .component-body { padding: 8px 6px 6px; }
+.charts-section .component-section .component-body { padding: 8px 0 0; }
 .component-body {
   overflow-x: auto;
   border-top: 1px solid var(--border);

@@ -55,6 +55,7 @@ severities).</li>
 <div class="search-box">
 <p><b>Search:</b> <input type="text" id="searchBar" maxlength="64" placeholder="Search for any table field"></p>
 <label class="vexed-toggle"><input type="checkbox" id="toggleVexed"><span class="vexed-switch"></span><span class="vexed-text">Hide VEXed (not affected) CVEs</span></label>
+
 <p style="display:none;" id="search_count"></p>
 </div>
 
@@ -67,20 +68,72 @@ severities).</li>
 <th>Release</th>
 <th>Binary/Package</th>
 <th>Dependency</th>
-<th>Patched version</th>
+<th>Fixed in newer release</th>
 <th>Vulnerability ID (CVE)</th>
 <th>Severity</th>
 <th>Status</th>
-<th>Justification (for status not affected)</th>
+<th class="col-justification">Justification (for status not affected)</th>
 <th>Type (language or OS)</th>
 </tr>
+<tr class="issue">
+<td>rancher/k3k-kubelet:v1.2.1</td>
+<td>false</td>
+<td>K3k v1.2.1</td>
+<td>libxml2-2</td>
+<td>libxml2-2@2.13.8-160100.2.1</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25247-1.html">SUSE-SU-2026:25247-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/k3k-kubelet:v1.2.1</td>
+<td>false</td>
+<td>K3k v1.2.1</td>
+<td>libsqlite3-0</td>
+<td>libsqlite3-0@3.53.2-160100.2.1</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25275-1.html">SUSE-SU-2026:25275-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/k3k:v1.2.1</td>
+<td>false</td>
+<td>K3k v1.2.1</td>
+<td>libxml2-2</td>
+<td>libxml2-2@2.13.8-160100.2.1</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25247-1.html">SUSE-SU-2026:25247-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/k3k:v1.2.1</td>
+<td>false</td>
+<td>K3k v1.2.1</td>
+<td>libsqlite3-0</td>
+<td>libsqlite3-0@3.53.2-160100.2.1</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25275-1.html">SUSE-SU-2026:25275-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
 <tr class="issue not_affected">
 <td>rancher/k3k-kubelet:v1.2.1</td>
 <td>false</td>
 <td>K3k v1.2.1</td>
 <td>glibc</td>
 <td>glibc@2.40-160100.3.1</td>
-<td>2.40-160100.4.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_24741-1.html">SUSE-SU-2026:24741-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -93,7 +146,7 @@ severities).</li>
 <td>K3k v1.2.1</td>
 <td>glibc-locale-base</td>
 <td>glibc-locale-base@2.40-160100.3.1</td>
-<td>2.40-160100.4.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_24741-1.html">SUSE-SU-2026:24741-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -106,7 +159,7 @@ severities).</li>
 <td>K3k v1.2.1</td>
 <td>glibc</td>
 <td>glibc@2.40-160100.3.1</td>
-<td>2.40-160100.4.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_24872-1.html">SUSE-SU-2026:24872-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -119,7 +172,7 @@ severities).</li>
 <td>K3k v1.2.1</td>
 <td>glibc-locale-base</td>
 <td>glibc-locale-base@2.40-160100.3.1</td>
-<td>2.40-160100.4.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_24872-1.html">SUSE-SU-2026:24872-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -132,7 +185,7 @@ severities).</li>
 <td>K3k v1.2.1</td>
 <td>libpcre2-8-0</td>
 <td>libpcre2-8-0@10.45-160100.3.1</td>
-<td>10.45-160100.4.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_24891-1.html">SUSE-SU-2026:24891-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -145,7 +198,7 @@ severities).</li>
 <td>K3k v1.2.1</td>
 <td>libpcre2-8-0</td>
 <td>libpcre2-8-0@10.45-160100.3.1</td>
-<td>10.45-160100.4.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_24946-1.html">SUSE-SU-2026:24946-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -158,7 +211,7 @@ severities).</li>
 <td>K3k v1.2.1</td>
 <td>curl</td>
 <td>curl@8.21.0-160100.2.1</td>
-<td>8.22.0-160100.1.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_25173-1.html">SUSE-SU-2026:25173-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -171,7 +224,7 @@ severities).</li>
 <td>K3k v1.2.1</td>
 <td>libcurl-mini4</td>
 <td>libcurl-mini4@8.21.0-160100.2.1</td>
-<td>8.22.0-160100.1.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_25173-1.html">SUSE-SU-2026:25173-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -184,7 +237,7 @@ severities).</li>
 <td>K3k v1.2.1</td>
 <td>glibc</td>
 <td>glibc@2.40-160100.3.1</td>
-<td>2.40-160100.4.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_24741-1.html">SUSE-SU-2026:24741-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -197,7 +250,7 @@ severities).</li>
 <td>K3k v1.2.1</td>
 <td>glibc-locale-base</td>
 <td>glibc-locale-base@2.40-160100.3.1</td>
-<td>2.40-160100.4.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_24741-1.html">SUSE-SU-2026:24741-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -210,7 +263,7 @@ severities).</li>
 <td>K3k v1.2.1</td>
 <td>glibc</td>
 <td>glibc@2.40-160100.3.1</td>
-<td>2.40-160100.4.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_24872-1.html">SUSE-SU-2026:24872-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -223,7 +276,7 @@ severities).</li>
 <td>K3k v1.2.1</td>
 <td>glibc-locale-base</td>
 <td>glibc-locale-base@2.40-160100.3.1</td>
-<td>2.40-160100.4.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_24872-1.html">SUSE-SU-2026:24872-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -236,7 +289,7 @@ severities).</li>
 <td>K3k v1.2.1</td>
 <td>libpcre2-8-0</td>
 <td>libpcre2-8-0@10.45-160100.3.1</td>
-<td>10.45-160100.4.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_24891-1.html">SUSE-SU-2026:24891-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -249,7 +302,7 @@ severities).</li>
 <td>K3k v1.2.1</td>
 <td>libpcre2-8-0</td>
 <td>libpcre2-8-0@10.45-160100.3.1</td>
-<td>10.45-160100.4.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_24946-1.html">SUSE-SU-2026:24946-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -262,7 +315,7 @@ severities).</li>
 <td>K3k v1.2.1</td>
 <td>curl</td>
 <td>curl@8.21.0-160100.2.1</td>
-<td>8.22.0-160100.1.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_25173-1.html">SUSE-SU-2026:25173-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -275,7 +328,7 @@ severities).</li>
 <td>K3k v1.2.1</td>
 <td>libcurl-mini4</td>
 <td>libcurl-mini4@8.21.0-160100.2.1</td>
-<td>8.22.0-160100.1.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_25173-1.html">SUSE-SU-2026:25173-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>

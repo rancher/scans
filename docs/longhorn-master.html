@@ -55,6 +55,7 @@ severities).</li>
 <div class="search-box">
 <p><b>Search:</b> <input type="text" id="searchBar" maxlength="64" placeholder="Search for any table field"></p>
 <label class="vexed-toggle"><input type="checkbox" id="toggleVexed"><span class="vexed-switch"></span><span class="vexed-text">Hide VEXed (not affected) CVEs</span></label>
+
 <p style="display:none;" id="search_count"></p>
 </div>
 
@@ -67,12 +68,25 @@ severities).</li>
 <th>Release</th>
 <th>Binary/Package</th>
 <th>Dependency</th>
-<th>Patched version</th>
+<th>Fixed in newer release</th>
 <th>Vulnerability ID (CVE)</th>
 <th>Severity</th>
 <th>Status</th>
-<th>Justification (for status not affected)</th>
+<th class="col-justification">Justification (for status not affected)</th>
 <th>Type (language or OS)</th>
+</tr>
+<tr class="issue">
+<td>longhornio/backing-image-manager:master-head</td>
+<td>false</td>
+<td>Longhorn master</td>
+<td>libexpat1</td>
+<td>libexpat1@2.10.0-150700.3.21.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-SUSE-SU-2026_5921-1.html">SUSE-SU-2026:5921-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
 </tr>
 <tr class="issue">
 <td>longhornio/csi-attacher:v4.12.0</td>
@@ -80,7 +94,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.10, 1.27.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -93,7 +107,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-33818.html">CVE-2026-33818</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -106,7 +120,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.57.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -119,7 +133,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -132,7 +146,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-56853.html">CVE-2026-56853</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -145,7 +159,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-56859.html">CVE-2026-56859</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -158,7 +172,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-56862.html">CVE-2026-56862</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -171,7 +185,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-56866.html">CVE-2026-56866</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -184,7 +198,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -197,7 +211,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -210,7 +224,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -223,7 +237,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -236,7 +250,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -249,7 +263,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -262,7 +276,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.83.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-84304.html">CVE-2026-84304</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -275,7 +289,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>github.com/go-openapi/swag/yamlutils@v0.26.0</td>
-<td>0.27.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-85280.html">CVE-2026-85280</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -288,7 +302,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-94440.html">CVE-2026-94440</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -301,7 +315,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-97031.html">CVE-2026-97031</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -314,7 +328,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.82.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-GHSA-hrxh-6v49-42gf.html">GHSA-hrxh-6v49-42gf</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -327,7 +341,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.10, 1.27.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -340,7 +354,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-33818.html">CVE-2026-33818</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -353,7 +367,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -366,7 +380,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-56853.html">CVE-2026-56853</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -379,7 +393,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-56862.html">CVE-2026-56862</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -392,7 +406,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-56866.html">CVE-2026-56866</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -405,7 +419,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -418,7 +432,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -431,7 +445,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -444,7 +458,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -457,7 +471,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -470,7 +484,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -483,7 +497,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.83.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-84304.html">CVE-2026-84304</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -496,7 +510,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-94440.html">CVE-2026-94440</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -509,7 +523,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-97031.html">CVE-2026-97031</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -522,7 +536,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.82.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-GHSA-hrxh-6v49-42gf.html">GHSA-hrxh-6v49-42gf</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -535,7 +549,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.10, 1.27.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -548,7 +562,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-33818.html">CVE-2026-33818</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -561,7 +575,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.57.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -574,7 +588,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -587,7 +601,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-56853.html">CVE-2026-56853</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -600,7 +614,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-56859.html">CVE-2026-56859</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -613,7 +627,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-56862.html">CVE-2026-56862</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -626,7 +640,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-56866.html">CVE-2026-56866</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -639,7 +653,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -652,7 +666,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -665,7 +679,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -678,7 +692,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -691,7 +705,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -704,7 +718,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -717,7 +731,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.83.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-84304.html">CVE-2026-84304</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -730,7 +744,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-84445.html">CVE-2026-84445</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -743,7 +757,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>github.com/go-openapi/swag/yamlutils@v0.26.0</td>
-<td>0.27.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-85280.html">CVE-2026-85280</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -756,7 +770,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-94440.html">CVE-2026-94440</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -769,7 +783,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-97031.html">CVE-2026-97031</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -782,7 +796,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.82.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-GHSA-hrxh-6v49-42gf.html">GHSA-hrxh-6v49-42gf</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -795,7 +809,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.10, 1.27.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -808,7 +822,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-33818.html">CVE-2026-33818</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -821,7 +835,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.57.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -834,7 +848,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -847,7 +861,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-56853.html">CVE-2026-56853</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -860,7 +874,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-56859.html">CVE-2026-56859</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -873,7 +887,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-56862.html">CVE-2026-56862</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -886,7 +900,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-56866.html">CVE-2026-56866</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -899,7 +913,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -912,7 +926,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -925,7 +939,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -938,7 +952,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -951,7 +965,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -964,7 +978,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -977,7 +991,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>google.golang.org/grpc@v1.79.3</td>
-<td>1.83.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-84304.html">CVE-2026-84304</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -990,7 +1004,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>github.com/go-openapi/swag/yamlutils@v0.25.4</td>
-<td>0.27.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-85280.html">CVE-2026-85280</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1003,7 +1017,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-94440.html">CVE-2026-94440</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1016,7 +1030,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-97031.html">CVE-2026-97031</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1029,7 +1043,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>google.golang.org/grpc@v1.79.3</td>
-<td>1.82.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-GHSA-hrxh-6v49-42gf.html">GHSA-hrxh-6v49-42gf</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1042,7 +1056,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-snapshotter</td>
 <td>stdlib@v1.26.9</td>
-<td>1.26.10, 1.27.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1055,7 +1069,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-snapshotter</td>
 <td>golang.org/x/net@v0.59.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1068,7 +1082,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-snapshotter</td>
 <td>golang.org/x/net@v0.59.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1081,7 +1095,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-snapshotter</td>
 <td>golang.org/x/net@v0.59.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1094,7 +1108,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.10, 1.27.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1107,7 +1121,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-33818.html">CVE-2026-33818</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1120,7 +1134,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1133,7 +1147,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-56853.html">CVE-2026-56853</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1146,7 +1160,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-56862.html">CVE-2026-56862</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1159,7 +1173,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-56866.html">CVE-2026-56866</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1172,7 +1186,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1185,7 +1199,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1198,7 +1212,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1211,7 +1225,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1224,7 +1238,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1237,7 +1251,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1250,7 +1264,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.83.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-84304.html">CVE-2026-84304</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1263,7 +1277,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-94440.html">CVE-2026-94440</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1276,7 +1290,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-97031.html">CVE-2026-97031</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1289,7 +1303,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.82.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-GHSA-hrxh-6v49-42gf.html">GHSA-hrxh-6v49-42gf</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1302,7 +1316,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/local/bin/longhorn</td>
 <td>stdlib@v1.26.6</td>
-<td>1.26.10, 1.27.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1315,7 +1329,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/local/bin/longhorn-instance-manager</td>
 <td>stdlib@v1.26.6</td>
-<td>1.26.10, 1.27.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1328,7 +1342,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/local/bin/longhorn</td>
 <td>stdlib@v1.26.6</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-56866.html">CVE-2026-56866</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1341,7 +1355,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/local/bin/longhorn-instance-manager</td>
 <td>stdlib@v1.26.6</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-56866.html">CVE-2026-56866</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1354,7 +1368,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/local/bin/longhorn</td>
 <td>stdlib@v1.26.6</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1367,7 +1381,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/local/bin/longhorn-instance-manager</td>
 <td>stdlib@v1.26.6</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1380,7 +1394,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/local/bin/longhorn</td>
 <td>stdlib@v1.26.6</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1393,7 +1407,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/local/bin/longhorn-instance-manager</td>
 <td>stdlib@v1.26.6</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1406,7 +1420,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/local/bin/longhorn</td>
 <td>stdlib@v1.26.6</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1419,7 +1433,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/local/bin/longhorn-instance-manager</td>
 <td>stdlib@v1.26.6</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1432,7 +1446,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/local/bin/longhorn</td>
 <td>stdlib@v1.26.6</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-94440.html">CVE-2026-94440</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1445,7 +1459,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/local/bin/longhorn-instance-manager</td>
 <td>stdlib@v1.26.6</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-94440.html">CVE-2026-94440</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1458,7 +1472,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/local/bin/longhorn</td>
 <td>stdlib@v1.26.6</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-97031.html">CVE-2026-97031</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1471,12 +1485,51 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/local/bin/longhorn-instance-manager</td>
 <td>stdlib@v1.26.6</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-97031.html">CVE-2026-97031</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>longhornio/longhorn-instance-manager:master-head</td>
+<td>false</td>
+<td>Longhorn master</td>
+<td>libpython3_11-1_0</td>
+<td>libpython3_11-1_0@3.11.17-150600.3.74.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-SUSE-SU-2026_5895-1.html">SUSE-SU-2026:5895-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>longhornio/longhorn-instance-manager:master-head</td>
+<td>false</td>
+<td>Longhorn master</td>
+<td>python311-base</td>
+<td>python311-base@3.11.17-150600.3.74.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-SUSE-SU-2026_5895-1.html">SUSE-SU-2026:5895-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>longhornio/longhorn-instance-manager:master-head</td>
+<td>false</td>
+<td>Longhorn master</td>
+<td>libexpat1</td>
+<td>libexpat1@2.10.0-150700.3.21.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-SUSE-SU-2026_5921-1.html">SUSE-SU-2026:5921-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
 </tr>
 <tr class="issue">
 <td>longhornio/longhorn-share-manager:master-head</td>
@@ -1484,7 +1537,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>longhorn-share-manager</td>
 <td>stdlib@v1.26.6</td>
-<td>1.26.10, 1.27.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1497,7 +1550,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>longhorn-share-manager</td>
 <td>stdlib@v1.26.6</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-56866.html">CVE-2026-56866</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1510,7 +1563,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>longhorn-share-manager</td>
 <td>stdlib@v1.26.6</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1523,7 +1576,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>longhorn-share-manager</td>
 <td>stdlib@v1.26.6</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1536,7 +1589,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>longhorn-share-manager</td>
 <td>stdlib@v1.26.6</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1549,7 +1602,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>longhorn-share-manager</td>
 <td>stdlib@v1.26.6</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-94440.html">CVE-2026-94440</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1562,12 +1615,38 @@ severities).</li>
 <td>Longhorn master</td>
 <td>longhorn-share-manager</td>
 <td>stdlib@v1.26.6</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-97031.html">CVE-2026-97031</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>longhornio/longhorn-share-manager:master-head</td>
+<td>false</td>
+<td>Longhorn master</td>
+<td>libexpat1</td>
+<td>libexpat1@2.10.0-150700.3.21.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-SUSE-SU-2026_5921-1.html">SUSE-SU-2026:5921-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>longhornio/longhorn-ui:master-head</td>
+<td>false</td>
+<td>Longhorn master</td>
+<td>libexpat1</td>
+<td>libexpat1@2.10.0-150700.3.21.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-SUSE-SU-2026_5921-1.html">SUSE-SU-2026:5921-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
 </tr>
 <tr class="issue">
 <td>longhornio/support-bundle-kit:v0.0.93</td>
@@ -1575,7 +1654,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>stdlib@v1.26.7</td>
-<td>1.26.10, 1.27.3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1588,7 +1667,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.57.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1601,7 +1680,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>stdlib@v1.26.7</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-56866.html">CVE-2026-56866</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1614,7 +1693,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1627,7 +1706,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/bin/yq</td>
 <td>golang.org/x/net@v0.58.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1640,7 +1719,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>stdlib@v1.26.7</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1653,7 +1732,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/bin/yq</td>
 <td>stdlib@v1.27.0</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1666,7 +1745,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1679,7 +1758,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/bin/yq</td>
 <td>golang.org/x/net@v0.58.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1692,7 +1771,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>stdlib@v1.26.7</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1705,7 +1784,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>stdlib@v1.26.7</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1718,7 +1797,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>golang.org/x/net@v0.56.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1731,7 +1810,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/bin/yq</td>
 <td>golang.org/x/net@v0.58.0</td>
-<td>0.60.0</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1744,7 +1823,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>stdlib@v1.26.7</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1757,7 +1836,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/bin/yq</td>
 <td>stdlib@v1.27.0</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1770,7 +1849,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>google.golang.org/grpc@v1.82.1</td>
-<td>1.83.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-84304.html">CVE-2026-84304</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1783,7 +1862,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>stdlib@v1.26.7</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-94440.html">CVE-2026-94440</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1796,7 +1875,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>stdlib@v1.26.7</td>
-<td>1.26.9, 1.27.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-97031.html">CVE-2026-97031</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1809,7 +1888,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>openssl</td>
 <td>openssl@3.2.3-150700.1.1</td>
-<td>3.5.0-150700.3.4.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-SUSE-SU-2026_3835-1.html">SUSE-SU-2026:3835-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1822,7 +1901,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>openssl-3</td>
 <td>openssl-3@3.2.3-150700.5.40.1</td>
-<td>3.5.0-150700.5.45.2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-SUSE-SU-2026_3835-1.html">SUSE-SU-2026:3835-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1835,7 +1914,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>openssl-3</td>
 <td>openssl-3@3.2.3-150700.5.40.1</td>
-<td>3.5.0-150700.5.50.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-SUSE-SU-2026_4039-1.html">SUSE-SU-2026:4039-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1848,7 +1927,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libacl1</td>
 <td>libacl1@2.2.52-4.3.1</td>
-<td>2.4.0-150000.4.6.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-SUSE-SU-2026_4176-1.html">SUSE-SU-2026:4176-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1861,7 +1940,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libattr1</td>
 <td>libattr1@2.4.47-2.19</td>
-<td>2.6.0-150000.4.3.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-SUSE-SU-2026_4176-1.html">SUSE-SU-2026:4176-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1874,7 +1953,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libpcre2-8-0</td>
 <td>libpcre2-8-0@10.42-150600.1.26</td>
-<td>10.42-150600.3.3.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-SUSE-SU-2026_4241-1.html">SUSE-SU-2026:4241-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1887,7 +1966,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>glibc</td>
 <td>glibc@2.38-150600.14.52.1</td>
-<td>2.38-150600.14.61.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-SUSE-SU-2026_4656-1.html">SUSE-SU-2026:4656-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1900,7 +1979,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libbrotlidec1</td>
 <td>libbrotlidec1@1.0.7-150200.3.5.1</td>
-<td>1.0.7-150200.3.8.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-SUSE-SU-2026_4945-1.html">SUSE-SU-2026:4945-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1913,7 +1992,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>curl</td>
 <td>curl@8.14.1-150700.7.23.1</td>
-<td>8.22.0-150700.7.33.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-SUSE-SU-2026_5068-1.html">SUSE-SU-2026:5068-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -1926,8 +2005,34 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libcurl4</td>
 <td>libcurl4@8.14.1-150700.7.23.1</td>
-<td>8.22.0-150700.7.33.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-SUSE-SU-2026_5068-1.html">SUSE-SU-2026:5068-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>longhornio/support-bundle-kit:v0.0.93</td>
+<td>false</td>
+<td>Longhorn master</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.52.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-SUSE-SU-2026_5830-1.html">SUSE-SU-2026:5830-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>longhornio/support-bundle-kit:v0.0.93</td>
+<td>false</td>
+<td>Longhorn master</td>
+<td>libgpgme11</td>
+<td>libgpgme11@1.23.0-150600.3.5.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-SUSE-SU-2026_5840-1.html">SUSE-SU-2026:5840-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -1939,7 +2044,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>iperf</td>
 <td>iperf@3.22-108.2</td>
-<td>3.22-150000.3.18.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_4678-1.html">SUSE-SU-2026:4678-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -1952,7 +2057,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libiperf0</td>
 <td>libiperf0@3.22-108.2</td>
-<td>3.22-150000.3.18.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_4678-1.html">SUSE-SU-2026:4678-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -1965,7 +2070,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.55.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-25681.html">CVE-2026-25681</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -1978,7 +2083,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.55.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-27136.html">CVE-2026-27136</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -1991,7 +2096,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.11, 1.26.4</td>
+<td></td>
 <td><a href="cve-CVE-2026-27145.html">CVE-2026-27145</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2004,7 +2109,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.12, 1.26.5, 1.27.0-rc.2</td>
+<td></td>
 <td><a href="cve-CVE-2026-39822.html">CVE-2026-39822</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2017,7 +2122,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>golang.org/x/crypto@v0.51.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-39828.html">CVE-2026-39828</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2030,7 +2135,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>golang.org/x/crypto@v0.51.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-39829.html">CVE-2026-39829</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2043,7 +2148,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>golang.org/x/crypto@v0.51.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-39830.html">CVE-2026-39830</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2056,7 +2161,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>golang.org/x/crypto@v0.51.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-39831.html">CVE-2026-39831</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2069,7 +2174,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>golang.org/x/crypto@v0.51.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-39832.html">CVE-2026-39832</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2082,7 +2187,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>golang.org/x/crypto@v0.51.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-39835.html">CVE-2026-39835</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2095,7 +2200,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.11, 1.26.4</td>
+<td></td>
 <td><a href="cve-CVE-2026-42504.html">CVE-2026-42504</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2108,7 +2213,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>golang.org/x/crypto@v0.51.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-42508.html">CVE-2026-42508</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2121,7 +2226,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>golang.org/x/crypto@v0.51.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-46595.html">CVE-2026-46595</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2134,7 +2239,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>golang.org/x/crypto@v0.51.0</td>
-<td>0.52.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-46597.html">CVE-2026-46597</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2147,7 +2252,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.56.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-46600.html">CVE-2026-46600</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2160,7 +2265,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>golang.org/x/text@v0.37.0</td>
-<td>0.41.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2173,7 +2278,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>golang.org/x/crypto@v0.51.0</td>
-<td>0.55.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56854.html">CVE-2026-56854</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2186,7 +2291,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td></td>
 <td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2199,7 +2304,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-attacher</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e</td>
+<td></td>
 <td><a href="cve-CVE-2026-84445.html">CVE-2026-84445</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2212,7 +2317,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.55.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-25681.html">CVE-2026-25681</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2225,7 +2330,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.55.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-27136.html">CVE-2026-27136</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2238,7 +2343,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.11, 1.26.4</td>
+<td></td>
 <td><a href="cve-CVE-2026-27145.html">CVE-2026-27145</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2251,7 +2356,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.57.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2264,7 +2369,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.12, 1.26.5, 1.27.0-rc.2</td>
+<td></td>
 <td><a href="cve-CVE-2026-39822.html">CVE-2026-39822</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2277,7 +2382,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.11, 1.26.4</td>
+<td></td>
 <td><a href="cve-CVE-2026-42504.html">CVE-2026-42504</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2290,7 +2395,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.56.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-46600.html">CVE-2026-46600</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2303,7 +2408,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>golang.org/x/text@v0.37.0</td>
-<td>0.41.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2316,7 +2421,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>golang.org/x/text@v0.37.0</td>
-<td>0.39.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56852.html">CVE-2026-56852</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2329,7 +2434,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td></td>
 <td><a href="cve-CVE-2026-56859.html">CVE-2026-56859</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2342,7 +2447,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td></td>
 <td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2355,7 +2460,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-node-driver-registrar</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e</td>
+<td></td>
 <td><a href="cve-CVE-2026-84445.html">CVE-2026-84445</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2368,7 +2473,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.11, 1.26.4</td>
+<td></td>
 <td><a href="cve-CVE-2026-27145.html">CVE-2026-27145</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2381,7 +2486,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.12, 1.26.5, 1.27.0-rc.2</td>
+<td></td>
 <td><a href="cve-CVE-2026-39822.html">CVE-2026-39822</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2394,7 +2499,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.11, 1.26.4</td>
+<td></td>
 <td><a href="cve-CVE-2026-42504.html">CVE-2026-42504</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2407,7 +2512,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.56.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-46600.html">CVE-2026-46600</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2420,7 +2525,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>golang.org/x/text@v0.37.0</td>
-<td>0.41.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2433,7 +2538,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>golang.org/x/crypto@v0.52.0</td>
-<td>0.55.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56854.html">CVE-2026-56854</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2446,7 +2551,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-provisioner</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td></td>
 <td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2459,7 +2564,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.11, 1.26.4</td>
+<td></td>
 <td><a href="cve-CVE-2026-27145.html">CVE-2026-27145</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2472,7 +2577,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.12, 1.26.5, 1.27.0-rc.2</td>
+<td></td>
 <td><a href="cve-CVE-2026-39822.html">CVE-2026-39822</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2485,7 +2590,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>go.opentelemetry.io/otel/sdk@v1.40.0</td>
-<td>1.43.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-39883.html">CVE-2026-39883</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2498,7 +2603,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.11, 1.26.4</td>
+<td></td>
 <td><a href="cve-CVE-2026-42504.html">CVE-2026-42504</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2511,7 +2616,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>golang.org/x/net@v0.55.0</td>
-<td>0.56.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-46600.html">CVE-2026-46600</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2524,7 +2629,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>golang.org/x/text@v0.38.0</td>
-<td>0.41.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2537,7 +2642,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>golang.org/x/crypto@v0.53.0</td>
-<td>0.55.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56854.html">CVE-2026-56854</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2550,7 +2655,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td></td>
 <td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2563,7 +2668,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>csi-resizer</td>
 <td>google.golang.org/grpc@v1.79.3</td>
-<td>1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e</td>
+<td></td>
 <td><a href="cve-CVE-2026-84445.html">CVE-2026-84445</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2576,7 +2681,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.55.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-25681.html">CVE-2026-25681</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2589,7 +2694,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.55.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-27136.html">CVE-2026-27136</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2602,7 +2707,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.11, 1.26.4</td>
+<td></td>
 <td><a href="cve-CVE-2026-27145.html">CVE-2026-27145</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2615,7 +2720,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.57.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2628,7 +2733,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.12, 1.26.5, 1.27.0-rc.2</td>
+<td></td>
 <td><a href="cve-CVE-2026-39822.html">CVE-2026-39822</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2641,7 +2746,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.11, 1.26.4</td>
+<td></td>
 <td><a href="cve-CVE-2026-42504.html">CVE-2026-42504</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2654,7 +2759,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>golang.org/x/net@v0.54.0</td>
-<td>0.56.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-46600.html">CVE-2026-46600</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2667,7 +2772,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>golang.org/x/text@v0.37.0</td>
-<td>0.41.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2680,7 +2785,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>golang.org/x/text@v0.37.0</td>
-<td>0.39.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56852.html">CVE-2026-56852</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2693,7 +2798,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>stdlib@v1.26.3</td>
-<td>1.25.13, 1.26.6, 1.27.0-rc.3</td>
+<td></td>
 <td><a href="cve-CVE-2026-56859.html">CVE-2026-56859</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2706,7 +2811,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>stdlib@v1.26.3</td>
-<td>1.26.9, 1.27.2</td>
+<td></td>
 <td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2719,7 +2824,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>livenessprobe</td>
 <td>google.golang.org/grpc@v1.81.1</td>
-<td>1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e</td>
+<td></td>
 <td><a href="cve-CVE-2026-84445.html">CVE-2026-84445</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2732,7 +2837,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/local/bin/longhorn</td>
 <td>stdlib@v1.26.6</td>
-<td>1.26.9, 1.27.2</td>
+<td></td>
 <td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2745,7 +2850,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/local/bin/longhorn-instance-manager</td>
 <td>stdlib@v1.26.6</td>
-<td>1.26.9, 1.27.2</td>
+<td></td>
 <td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2758,7 +2863,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>longhorn-share-manager</td>
 <td>stdlib@v1.26.6</td>
-<td>1.26.9, 1.27.2</td>
+<td></td>
 <td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2771,7 +2876,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/bin/yq</td>
 <td>stdlib@v1.27.0</td>
-<td>1.26.10, 1.27.3</td>
+<td></td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2784,7 +2889,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>golang.org/x/text@v0.39.0</td>
-<td>0.41.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2797,7 +2902,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>golang.org/x/crypto@v0.53.0</td>
-<td>0.55.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56854.html">CVE-2026-56854</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2810,7 +2915,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/bin/yq</td>
 <td>stdlib@v1.27.0</td>
-<td>1.26.9, 1.27.2</td>
+<td></td>
 <td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2823,7 +2928,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/bin/support-bundle-kit</td>
 <td>google.golang.org/grpc@v1.82.1</td>
-<td>1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e</td>
+<td></td>
 <td><a href="cve-CVE-2026-84445.html">CVE-2026-84445</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2836,7 +2941,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>usr/bin/yq</td>
 <td>stdlib@v1.27.0</td>
-<td>1.26.9, 1.27.2</td>
+<td></td>
 <td><a href="cve-CVE-2026-97031.html">CVE-2026-97031</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2849,7 +2954,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libopenssl-3-fips-provider</td>
 <td>libopenssl-3-fips-provider@3.2.3-150700.5.40.1</td>
-<td>3.5.0-150700.5.45.2</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_3835-1.html">SUSE-SU-2026:3835-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2862,7 +2967,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libopenssl3</td>
 <td>libopenssl3@3.2.3-150700.5.40.1</td>
-<td>3.5.0-150700.5.45.2</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_3835-1.html">SUSE-SU-2026:3835-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2875,7 +2980,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libopenssl-3-fips-provider</td>
 <td>libopenssl-3-fips-provider@3.2.3-150700.5.40.1</td>
-<td>3.5.0-150700.5.50.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_4039-1.html">SUSE-SU-2026:4039-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2888,7 +2993,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libopenssl3</td>
 <td>libopenssl3@3.2.3-150700.5.40.1</td>
-<td>3.5.0-150700.5.50.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_4039-1.html">SUSE-SU-2026:4039-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2901,7 +3006,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libopenssl-3-fips-provider</td>
 <td>libopenssl-3-fips-provider@3.2.3-150700.5.40.1</td>
-<td>3.5.0-150700.5.53.2</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_4414-1.html">SUSE-SU-2026:4414-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2914,7 +3019,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libopenssl3</td>
 <td>libopenssl3@3.2.3-150700.5.40.1</td>
-<td>3.5.0-150700.5.53.2</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_4414-1.html">SUSE-SU-2026:4414-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2927,7 +3032,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>openssl-3</td>
 <td>openssl-3@3.2.3-150700.5.40.1</td>
-<td>3.5.0-150700.5.53.2</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_4414-1.html">SUSE-SU-2026:4414-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2940,7 +3045,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libsasl2-3</td>
 <td>libsasl2-3@2.1.28-150600.7.14.1</td>
-<td>2.1.28-150600.7.17.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_4836-1.html">SUSE-SU-2026:4836-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2953,7 +3058,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libbrotlicommon1</td>
 <td>libbrotlicommon1@1.0.7-150200.3.5.1</td>
-<td>1.0.7-150200.3.8.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_4945-1.html">SUSE-SU-2026:4945-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2966,7 +3071,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libpcre2-8-0</td>
 <td>libpcre2-8-0@10.42-150600.1.26</td>
-<td>10.42-150600.3.6.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5493-1.html">SUSE-SU-2026:5493-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2979,7 +3084,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libblkid1</td>
 <td>libblkid1@2.40.4-150700.4.18.1</td>
-<td>2.40.4-150700.4.21.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5569-1.html">SUSE-SU-2026:5569-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -2992,7 +3097,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libfdisk1</td>
 <td>libfdisk1@2.40.4-150700.4.18.1</td>
-<td>2.40.4-150700.4.21.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5569-1.html">SUSE-SU-2026:5569-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -3005,7 +3110,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libmount1</td>
 <td>libmount1@2.40.4-150700.4.18.1</td>
-<td>2.40.4-150700.4.21.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5569-1.html">SUSE-SU-2026:5569-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -3018,7 +3123,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libsmartcols1</td>
 <td>libsmartcols1@2.40.4-150700.4.18.1</td>
-<td>2.40.4-150700.4.21.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5569-1.html">SUSE-SU-2026:5569-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -3031,7 +3136,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libuuid1</td>
 <td>libuuid1@2.40.4-150700.4.18.1</td>
-<td>2.40.4-150700.4.21.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5569-1.html">SUSE-SU-2026:5569-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -3044,7 +3149,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>util-linux</td>
 <td>util-linux@2.40.4-150700.4.18.1</td>
-<td>2.40.4-150700.4.21.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5569-1.html">SUSE-SU-2026:5569-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -3057,7 +3162,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>krb5</td>
 <td>krb5@1.20.1-150600.11.19.1</td>
-<td>1.20.1-150600.11.26.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5570-1.html">SUSE-SU-2026:5570-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -3070,7 +3175,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libtirpc-netconfig</td>
 <td>libtirpc-netconfig@1.3.4-150300.3.23.1</td>
-<td>1.3.4-150300.3.31.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5574-1.html">SUSE-SU-2026:5574-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -3083,7 +3188,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libtirpc3</td>
 <td>libtirpc3@1.3.4-150300.3.23.1</td>
-<td>1.3.4-150300.3.31.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5574-1.html">SUSE-SU-2026:5574-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -3096,7 +3201,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libxml2-2</td>
 <td>libxml2-2@2.12.10-150700.4.14.1</td>
-<td>2.12.10-150700.4.19.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5679-1.html">SUSE-SU-2026:5679-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -3109,7 +3214,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libgcc_s1</td>
 <td>libgcc_s1@15.3.0+git11272-150000.1.12.1</td>
-<td>16.2.0+git9497-150000.1.6.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5694-1.html">SUSE-SU-2026:5694-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -3122,7 +3227,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libstdc++6</td>
 <td>libstdc++6@15.3.0+git11272-150000.1.12.1</td>
-<td>16.2.0+git9497-150000.1.6.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5694-1.html">SUSE-SU-2026:5694-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -3135,7 +3240,7 @@ severities).</li>
 <td>Longhorn master</td>
 <td>libsqlite3-0</td>
 <td>libsqlite3-0@3.53.2-150000.3.42.1</td>
-<td>3.54.1-150000.3.47.1</td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_5728-1.html">SUSE-SU-2026:5728-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>

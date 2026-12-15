@@ -55,6 +55,7 @@ severities).</li>
 <div class="search-box">
 <p><b>Search:</b> <input type="text" id="searchBar" maxlength="64" placeholder="Search for any table field"></p>
 <label class="vexed-toggle"><input type="checkbox" id="toggleVexed"><span class="vexed-switch"></span><span class="vexed-text">Hide VEXed (not affected) CVEs</span></label>
+
 <p style="display:none;" id="search_count"></p>
 </div>
 
@@ -67,12 +68,25 @@ severities).</li>
 <th>Release</th>
 <th>Binary/Package</th>
 <th>Dependency</th>
-<th>Patched version</th>
+<th>Fixed in newer release</th>
 <th>Vulnerability ID (CVE)</th>
 <th>Severity</th>
 <th>Status</th>
-<th>Justification (for status not affected)</th>
+<th class="col-justification">Justification (for status not affected)</th>
 <th>Type (language or OS)</th>
+</tr>
+<tr class="issue">
+<td>rancher/hardened-flannel:v0.28.11-build20261209</td>
+<td>false</td>
+<td>RKE2 v1.37.4-rc3</td>
+<td>busybox</td>
+<td>busybox@1.37.0-160000.8.1</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25344-1.html">SUSE-SU-2026:25344-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
 </tr>
 <tr class="issue">
 <td>rancher/hardened-k8s-metrics-server:v0.9.1-build20261208</td>
@@ -80,7 +94,7 @@ severities).</li>
 <td>RKE2 v1.37.4-rc3</td>
 <td>metrics-server</td>
 <td>github.com/go-openapi/swag/yamlutils@v0.26.0</td>
-<td>0.27.1</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-85280.html">CVE-2026-85280</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -93,7 +107,7 @@ severities).</li>
 <td>RKE2 v1.37.4-rc3</td>
 <td>bin/containerd</td>
 <td>github.com/docker/docker@v27.3.1+incompatible</td>
-<td>25.0.19-0.20260930191804-250d0dd1b699</td>
+<td><div class="fix"><strong>RKE2 <a href="./rke2-v1.37-prerelease.html">v1.37 pre-release (upcoming)</a>:</strong> <span class="fix-not-shipped" title="This release ships neither this image nor a renamed one: the component was removed or replaced. Check the release notes.">image not shipped (removed or replaced)</span> <span class="fix-kind fix-kind-patch">patch upgrade</span></div></td>
 <td><a href="cve-CVE-2026-92542.html">CVE-2026-92542</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified based on SUSE's CVE database and CVSS rating</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -106,7 +120,7 @@ severities).</li>
 <td>RKE2 v1.37.4-rc3</td>
 <td>cluster-proportional-autoscaler</td>
 <td>golang.org/x/text@v0.39.0</td>
-<td>0.41.0</td>
+<td></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -119,7 +133,7 @@ severities).</li>
 <td>RKE2 v1.37.4-rc3</td>
 <td>busybox</td>
 <td>busybox@1.37.0-r31</td>
-<td>1.37.0-r32</td>
+<td></td>
 <td><a href="cve-CVE-2026-140044.html">CVE-2026-140044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
@@ -132,7 +146,7 @@ severities).</li>
 <td>RKE2 v1.37.4-rc3</td>
 <td>busybox-binsh</td>
 <td>busybox-binsh@1.37.0-r31</td>
-<td>1.37.0-r32</td>
+<td></td>
 <td><a href="cve-CVE-2026-140044.html">CVE-2026-140044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
