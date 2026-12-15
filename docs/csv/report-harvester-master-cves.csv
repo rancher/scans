@@ -1610,9 +1610,9 @@ rancher/rancher-agent:v2.15.3,harvester/master,libexpat1,2.8.5-150700.3.15.1,sle
 rancher/rancher-agent:v2.15.3,harvester/master,openssh-clients,9.6p1-150600.6.52.2,sles,SUSE-SU-2026:5676-1,HIGH,,rancher/rancher-agent:v2.15.3 (sles 15.7),9.6p1-150600.6.57.1,false,affected,
 rancher/rancher-agent:v2.15.3,harvester/master,openssh-common,9.6p1-150600.6.52.2,sles,SUSE-SU-2026:5676-1,HIGH,,rancher/rancher-agent:v2.15.3 (sles 15.7),9.6p1-150600.6.57.1,false,affected,
 rancher/rancher-agent:v2.15.3,harvester/master,openssh-fips,9.6p1-150600.6.52.2,sles,SUSE-SU-2026:5676-1,HIGH,,rancher/rancher-agent:v2.15.3 (sles 15.7),9.6p1-150600.6.57.1,false,affected,
-rancher/rancher-agent:v2.15.3,harvester/master,libxml2-2,2.12.10-150700.4.14.1,sles,SUSE-SU-2026:5679-1,HIGH,,rancher/rancher-agent:v2.15.3 (sles 15.7),2.12.10-150700.4.19.1,false,affected,
-rancher/rancher-agent:v2.15.3,harvester/master,libgcc_s1,16.2.0+git9497-150000.1.3.3,sles,SUSE-SU-2026:5694-1,HIGH,,rancher/rancher-agent:v2.15.3 (sles 15.7),16.2.0+git9497-150000.1.6.1,false,affected,
-rancher/rancher-agent:v2.15.3,harvester/master,libstdc++6,16.2.0+git9497-150000.1.3.3,sles,SUSE-SU-2026:5694-1,HIGH,,rancher/rancher-agent:v2.15.3 (sles 15.7),16.2.0+git9497-150000.1.6.1,false,affected,
+rancher/rancher-agent:v2.15.3,harvester/master,libxml2-2,2.12.10-150700.4.14.1,sles,SUSE-SU-2026:5679-1,HIGH,,rancher/rancher-agent:v2.15.3 (sles 15.7),2.12.10-150700.4.19.1,false,not_affected,vulnerable_code_not_in_execute_path
+rancher/rancher-agent:v2.15.3,harvester/master,libgcc_s1,16.2.0+git9497-150000.1.3.3,sles,SUSE-SU-2026:5694-1,HIGH,,rancher/rancher-agent:v2.15.3 (sles 15.7),16.2.0+git9497-150000.1.6.1,false,not_affected,vulnerable_code_not_present
+rancher/rancher-agent:v2.15.3,harvester/master,libstdc++6,16.2.0+git9497-150000.1.3.3,sles,SUSE-SU-2026:5694-1,HIGH,,rancher/rancher-agent:v2.15.3 (sles 15.7),16.2.0+git9497-150000.1.6.1,false,not_affected,vulnerable_code_not_present
 rancher/rancher-agent:v2.15.3,harvester/master,git-core,2.51.0-150600.3.15.1,sles,SUSE-SU-2026:5740-1,HIGH,,rancher/rancher-agent:v2.15.3 (sles 15.7),2.51.3-150600.3.18.1,false,affected,
 rancher/rancher-webhook:v0.11.4,harvester/master,github.com/go-openapi/swag/yamlutils,v0.25.4,gobinary,CVE-2026-85280,HIGH,https://avd.aquasec.com/nvd/cve-2026-85280,usr/bin/webhook,0.27.1,false,affected,
 rancher/rancher-webhook:v0.11.4,harvester/master,libpcre2-8-0,10.45-160000.3.1,sles,SUSE-SU-2026:23906-1,HIGH,,rancher/rancher-webhook:v0.11.4 (sles 16.0),10.45-160000.4.1,false,not_affected,vulnerable_code_not_in_execute_path
