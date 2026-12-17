@@ -1,5 +1,5 @@
 image,critical,high,total
-kubeovn/kube-ovn:v1.17.0,0,2,2
+kubeovn/kube-ovn:v1.17.0,0,0,0
 kubeovn/vpc-nat-gateway:v1.17.0,0,0,0
 longhornio/backing-image-manager:master-head,0,0,0
 longhornio/csi-attacher:v4.13.0,0,10,10
@@ -23,7 +23,7 @@ rancher/hardened-calico:v3.33.1-build20261120,0,8,8
 rancher/hardened-cluster-autoscaler:v1.11.0-build20261020,0,0,0
 rancher/hardened-cni-plugins:v1.9.1-build20261022,0,1,1
 rancher/hardened-coredns:v1.14.7-build20261020,0,1,1
-rancher/hardened-dns-node-cache:1.27.2-r1-build20261022,0,2,2
+rancher/hardened-dns-node-cache:1.27.2-r1-build20261022,0,1,1
 rancher/hardened-etcd:v3.7.1-k3s3-build20261020,0,0,0
 rancher/hardened-flannel:v0.28.10-build20261022,0,1,1
 rancher/hardened-k8s-metrics-server:v0.9.0-build20261020,0,1,1
@@ -33,7 +33,7 @@ rancher/hardened-snapshot-controller:v8.7.0-build20261021,0,0,0
 rancher/hardened-traefik:v3.7.16-build20261028,0,1,1
 rancher/harvester-cluster-repo:master-head,0,0,0
 rancher/harvester-eventrouter:master-head,0,0,0
-rancher/harvester-kubeovn-operator:v1.16.4-dev.2,0,5,5
+rancher/harvester-kubeovn-operator:v1.16.4-dev.2,0,0,0
 rancher/harvester-load-balancer-webhook:master-head,0,0,0
 rancher/harvester-load-balancer:master-head,0,0,0
 rancher/harvester-network-controller:master-head,0,0,0
@@ -54,14 +54,14 @@ rancher/klipper-helm:v0.13.3-build20261021,0,4,4
 rancher/klipper-lb:v0.4.17,0,4,4
 rancher/kubectl:v1.35.1,0,19,19
 rancher/kuberlr-kubectl:v9.0.6,0,0,0
-rancher/mirrored-fluent-fluent-bit:3.1.8,1,16,17
+rancher/mirrored-fluent-fluent-bit:3.1.8,1,12,13
 rancher/mirrored-ingress-nginx-kube-webhook-certgen:v1.6.7,0,29,29
 rancher/mirrored-kube-logging-config-reloader:v0.0.6,0,26,26
 rancher/mirrored-kube-logging-fluentd:v1.16-4.10-full,10,83,93
 rancher/mirrored-kube-logging-logging-operator:4.10.0,0,27,27
-rancher/mirrored-kube-vip-kube-vip-iptables:v1.2.4,0,15,15
+rancher/mirrored-kube-vip-kube-vip-iptables:v1.2.4,0,14,14
 rancher/mirrored-library-busybox:1.38.0,0,0,0
-rancher/mirrored-library-nginx:1.31.2-alpine,0,10,10
+rancher/mirrored-library-nginx:1.31.2-alpine,0,9,9
 rancher/mirrored-pause:3.10.2,0,0,0
 rancher/rancher-agent:v2.17-head,0,0,0
 rancher/rancher-server:v2.17-head,0,0,0
@@ -76,7 +76,7 @@ rancher/system-upgrade-controller:v0.20.2,0,10,10
 rancher/turtles:v0.27.4,0,0,0
 registry.k8s.io/descheduler/descheduler:v0.37.0,0,15,15
 registry.k8s.io/sig-storage/snapshot-controller:v8.7.0,0,4,4
-registry.rancher.com/rancher/hardened-whereabouts:v0.9.4-build20260819,0,46,46
+registry.rancher.com/rancher/hardened-whereabouts:v0.9.4-build20260819,0,45,45
 registry.suse.com/bci/bci-base:16.0,0,0,0
 registry.suse.com/suse/sles/16.0/cdi-apiserver:1.65.0,0,0,0
 registry.suse.com/suse/sles/16.0/cdi-cloner:1.65.0,0,0,0
