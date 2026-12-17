@@ -1,0 +1,2132 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<title>SUSE Cloud Native - Images CVE Scans</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="stylesheet" href="style.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<header class="page-header">
+<div class="brand">
+<img src="images/logo.svg" class="brand-logo" alt="SUSE Cloud Native" aria-hidden="true">
+Images CVE Scans
+</div>
+<button type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="theme-icon-light" aria-hidden="true">&#127769;</span><span class="theme-icon-dark" aria-hidden="true">&#9728;</span></button>
+</header>
+<main class="page-content">
+<h1>SUSE Cloud Native - Rancher AI v1.0.4 version - CVE Scans - 2026-12-17</h1>
+
+<section class="callout callout-collapsible">
+<h3>How to use this page</h3>
+
+<div class="callout-content">
+<ul>
+<li>Use the search bar below to filter the results by image (and version/tag),
+if the image is mirrored or made by SUSE (true/false), release, affected
+binary, vulnerable dependency (and its version), vulnerability ID (CVE, GHSA,
+SUSE-SU etc.), severity, status (if affected or not affected/false-positive),
+justification (for false-positives), vulnerability type (related to the programming
+language or container OS).</li>
+<li>The search functionality might execute a bit slow depending on the number of
+vulnerabilities displayed in the page.</li>
+<li>False-positive CVEs that are removed with VEX have the status as "not
+affected", because they do not affect the
+binary/package/image. The justification explains why they are false-positives, 
+according to the VEX statuses as explained in <a href="https://support.scc.suse.com/s/kb/How-to-use-SUSE-Rancher-s-VEX-Reports">KB 000021573</a>.</li>
+<li>For further instructions about scanned versions, scanning frequency, tooling
+and false-positives, please consult the <a href="index.html">main instructions</a>.</li>
+<li>The severity (CVSS rating) of some CVEs in the portal might differ from the
+original severity reported by some vendors and security scanners. This happens,
+because SUSE <a href="https://www.suse.com/security/cve/">recalculates</a> the
+CVSS rating of CVEs based on criteria, like: applicability and difficulty of the
+issue being exploited in the wild; how it can actually affect the
+confidentiality, integrity and availability of SUSE's products etc. CVEs that
+had their CVSS severity rating changed, either decreased or increased, will have
+the distinctive tag '*' close to its severity.</li>
+<li>Only critical and high severity CVEs are displayed (internally we track all
+severities).</li>
+<li><strong>FIXED IN NEWER RELEASE:</strong> This feature is still under development and might be inaccurate.</li>
+</ul>
+</div>
+</section>
+
+<div class="search-box">
+<p><b>Search:</b> <input type="text" id="searchBar" maxlength="64" placeholder="Search for any table field"></p>
+<label class="vexed-toggle"><input type="checkbox" id="toggleVexed"><span class="vexed-switch"></span><span class="vexed-text">Hide VEXed (not affected) CVEs</span></label>
+<label class="vexed-toggle"><input type="checkbox" id="toggleFixed"><span class="vexed-switch"></span><span class="vexed-text">Only CVEs with a fixed image</span></label>
+<p style="display:none;" id="search_count"></p>
+</div>
+
+<div class="image-index"></div>
+
+<table class="cves_table">
+<tr>
+<th>Image</th>
+<th>Mirrored</th>
+<th>Release</th>
+<th>Binary/Package</th>
+<th>Dependency</th>
+<th>Fixed in newer release</th>
+<th>Vulnerability ID (CVE)</th>
+<th>Severity</th>
+<th>Status</th>
+<th class="col-justification">Justification (for status not affected)</th>
+<th>Type (language or OS)</th>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>libpython3_13-1_0</td>
+<td>libpython3_13-1_0@3.13.15-150700.4.56.1</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-agent-v1-1-1">registry.suse.com/rancher/rancher-ai-agent:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-agent-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-agent:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-SUSE-SU-2026_4941-1.html">SUSE-SU-2026:4941-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>python313</td>
+<td>python313@3.13.15-150700.4.56.1</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-agent-v1-1-1">registry.suse.com/rancher/rancher-ai-agent:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-agent-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-agent:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-SUSE-SU-2026_4941-1.html">SUSE-SU-2026:4941-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>python313-base</td>
+<td>python313-base@3.13.15-150700.4.56.1</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-agent-v1-1-1">registry.suse.com/rancher/rancher-ai-agent:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-agent-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-agent:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-SUSE-SU-2026_4941-1.html">SUSE-SU-2026:4941-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>libexpat1</td>
+<td>libexpat1@2.8.5-150700.3.15.1</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-agent-v1-1-1">registry.suse.com/rancher/rancher-ai-agent:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-agent-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-agent:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-SUSE-SU-2026_5641-1.html">SUSE-SU-2026:5641-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>libsqlite3-0</td>
+<td>libsqlite3-0@3.53.2-150000.3.42.1</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-agent-v1-1-1">registry.suse.com/rancher/rancher-ai-agent:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-agent-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-agent:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-SUSE-SU-2026_5728-1.html">SUSE-SU-2026:5728-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.61.1</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-agent-v1-1-1">registry.suse.com/rancher/rancher-ai-agent:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-agent-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-agent:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-SUSE-SU-2026_5830-1.html">SUSE-SU-2026:5830-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>libpython3_13-1_0</td>
+<td>libpython3_13-1_0@3.13.15-150700.4.56.1</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-agent-v1-1-1">registry.suse.com/rancher/rancher-ai-agent:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-agent-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-agent:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-SUSE-SU-2026_5897-1.html">SUSE-SU-2026:5897-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>python313</td>
+<td>python313@3.13.15-150700.4.56.1</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-agent-v1-1-1">registry.suse.com/rancher/rancher-ai-agent:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-agent-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-agent:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-SUSE-SU-2026_5897-1.html">SUSE-SU-2026:5897-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>python313-base</td>
+<td>python313-base@3.13.15-150700.4.56.1</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-agent-v1-1-1">registry.suse.com/rancher/rancher-ai-agent:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-agent-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-agent:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-SUSE-SU-2026_5897-1.html">SUSE-SU-2026:5897-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>libexpat1</td>
+<td>libexpat1@2.8.5-150700.3.15.1</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-agent-v1-1-1">registry.suse.com/rancher/rancher-ai-agent:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-agent-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-agent:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-SUSE-SU-2026_5921-1.html">SUSE-SU-2026:5921-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>github.com/klauspost/compress@v1.18.4</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/net@v0.50.0</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-mcp-v1-1-1">registry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-mcp-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-CVE-2026-27141.html">CVE-2026-27141</a></td>
+<td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>github.com/modelcontextprotocol/go-sdk@v1.1.0</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-mcp-v1-1-1">registry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-mcp-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-CVE-2026-27896.html">CVE-2026-27896</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>github.com/modelcontextprotocol/go-sdk@v1.1.0</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-mcp-v1-1-1">registry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-mcp-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-CVE-2026-33252.html">CVE-2026-33252</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/net@v0.50.0</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-mcp-v1-1-1">registry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-mcp-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-CVE-2026-33814.html">CVE-2026-33814</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>github.com/modelcontextprotocol/go-sdk@v1.1.0</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-mcp-v1-1-1">registry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-mcp-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-CVE-2026-34742.html">CVE-2026-34742</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/net@v0.50.0</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>github.com/go-git/go-billy/v5@v5.8.0</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-mcp-v1-1-1">registry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-mcp-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-CVE-2026-44740.html">CVE-2026-44740</a></td>
+<td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>github.com/go-git/go-billy/v5@v5.8.0</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-mcp-v1-1-1">registry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-mcp-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-CVE-2026-44973.html">CVE-2026-44973</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>github.com/klauspost/compress@v1.18.4</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-63209.html">CVE-2026-63209</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/net@v0.50.0</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
+<td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/net@v0.50.0</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
+<td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/net@v0.50.0</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>github.com/go-openapi/swag/yamlutils@v0.25.4</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-mcp-v1-1-1">registry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-mcp-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-CVE-2026-85280.html">CVE-2026-85280</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>oras.land/oras-go/v2@v2.6.0</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-mcp-v1-1-1">registry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-mcp-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-CVE-2026-85731.html">CVE-2026-85731</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>github.com/modelcontextprotocol/go-sdk@v1.1.0</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-mcp-v1-1-1">registry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-mcp-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-GHSA-q382-vc8q-7jhj.html">GHSA-q382-vc8q-7jhj</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.61.1</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-mcp-v1-1-1">registry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-mcp-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-SUSE-SU-2026_5830-1.html">SUSE-SU-2026:5830-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>libpython3_13-1_0</td>
+<td>libpython3_13-1_0@3.13.15-150700.4.56.1</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-agent-v1-1-1">registry.suse.com/rancher/rancher-ai-agent:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-agent-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-agent:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-SUSE-SU-2026_4941-1.html">SUSE-SU-2026:4941-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>python313</td>
+<td>python313@3.13.15-150700.4.56.1</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-agent-v1-1-1">registry.suse.com/rancher/rancher-ai-agent:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-agent-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-agent:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-SUSE-SU-2026_4941-1.html">SUSE-SU-2026:4941-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>python313-base</td>
+<td>python313-base@3.13.15-150700.4.56.1</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-agent-v1-1-1">registry.suse.com/rancher/rancher-ai-agent:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-agent-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-agent:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-SUSE-SU-2026_4941-1.html">SUSE-SU-2026:4941-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>libexpat1</td>
+<td>libexpat1@2.8.5-150700.3.15.1</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-agent-v1-1-1">registry.suse.com/rancher/rancher-ai-agent:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-agent-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-agent:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-SUSE-SU-2026_5641-1.html">SUSE-SU-2026:5641-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>libsqlite3-0</td>
+<td>libsqlite3-0@3.53.2-150000.3.42.1</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-agent-v1-1-1">registry.suse.com/rancher/rancher-ai-agent:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-agent-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-agent:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-SUSE-SU-2026_5728-1.html">SUSE-SU-2026:5728-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.61.1</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-agent-v1-1-1">registry.suse.com/rancher/rancher-ai-agent:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-agent-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-agent:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-SUSE-SU-2026_5830-1.html">SUSE-SU-2026:5830-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>libpython3_13-1_0</td>
+<td>libpython3_13-1_0@3.13.15-150700.4.56.1</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-agent-v1-1-1">registry.suse.com/rancher/rancher-ai-agent:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-agent-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-agent:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-SUSE-SU-2026_5897-1.html">SUSE-SU-2026:5897-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>python313</td>
+<td>python313@3.13.15-150700.4.56.1</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-agent-v1-1-1">registry.suse.com/rancher/rancher-ai-agent:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-agent-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-agent:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-SUSE-SU-2026_5897-1.html">SUSE-SU-2026:5897-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>python313-base</td>
+<td>python313-base@3.13.15-150700.4.56.1</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-agent-v1-1-1">registry.suse.com/rancher/rancher-ai-agent:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-agent-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-agent:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-SUSE-SU-2026_5897-1.html">SUSE-SU-2026:5897-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>libexpat1</td>
+<td>libexpat1@2.8.5-150700.3.15.1</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-agent-v1-1-1">registry.suse.com/rancher/rancher-ai-agent:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-agent-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-agent:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-SUSE-SU-2026_5921-1.html">SUSE-SU-2026:5921-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>github.com/klauspost/compress@v1.18.4</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-116591.html">CVE-2026-116591</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/net@v0.50.0</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-mcp-v1-1-1">registry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-mcp-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-CVE-2026-27141.html">CVE-2026-27141</a></td>
+<td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>github.com/modelcontextprotocol/go-sdk@v1.1.0</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-mcp-v1-1-1">registry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-mcp-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-CVE-2026-27896.html">CVE-2026-27896</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>github.com/modelcontextprotocol/go-sdk@v1.1.0</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-mcp-v1-1-1">registry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-mcp-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-CVE-2026-33252.html">CVE-2026-33252</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/net@v0.50.0</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-mcp-v1-1-1">registry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-mcp-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-CVE-2026-33814.html">CVE-2026-33814</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>github.com/modelcontextprotocol/go-sdk@v1.1.0</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-mcp-v1-1-1">registry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-mcp-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-CVE-2026-34742.html">CVE-2026-34742</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/net@v0.50.0</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>github.com/go-git/go-billy/v5@v5.8.0</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-mcp-v1-1-1">registry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-mcp-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-CVE-2026-44740.html">CVE-2026-44740</a></td>
+<td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>github.com/go-git/go-billy/v5@v5.8.0</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-mcp-v1-1-1">registry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-mcp-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-CVE-2026-44973.html">CVE-2026-44973</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>github.com/klauspost/compress@v1.18.4</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-63209.html">CVE-2026-63209</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/net@v0.50.0</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
+<td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/net@v0.50.0</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
+<td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/net@v0.50.0</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>github.com/go-openapi/swag/yamlutils@v0.25.4</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-mcp-v1-1-1">registry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-mcp-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-CVE-2026-85280.html">CVE-2026-85280</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>oras.land/oras-go/v2@v2.6.0</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-mcp-v1-1-1">registry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-mcp-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-CVE-2026-85731.html">CVE-2026-85731</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>github.com/modelcontextprotocol/go-sdk@v1.1.0</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-mcp-v1-1-1">registry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-mcp-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-GHSA-q382-vc8q-7jhj.html">GHSA-q382-vc8q-7jhj</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.61.1</td>
+<td><div class="fix fix-available"><strong>Rancher AI <a href="./rancher-ai-v1.1.1.html">v1.1.1</a>:</strong> <a href="./rancher-ai-v1.1.1.html#img-registry-suse-com-rancher-rancher-ai-mcp-v1-1-1">registry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a>, <a href="./rancher-ai-v1.1.1.html#img-stgregistry-suse-com-rancher-rancher-ai-mcp-v1-1-1">stgregistry.suse.com/rancher/rancher-ai-mcp:v1.1.1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-SUSE-SU-2026_5830-1.html">SUSE-SU-2026:5830-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>langgraph-sdk@0.3.15</td>
+<td></td>
+<td><a href="cve-CVE-2026-104873.html">CVE-2026-104873</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>filelock@3.32.7</td>
+<td></td>
+<td><a href="cve-CVE-2026-112940.html">CVE-2026-112940</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code cannot be controlled by adversary</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>mcp@1.26.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-115563.html">CVE-2026-115563</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>pypdf@6.21.2</td>
+<td></td>
+<td><a href="cve-CVE-2026-119203.html">CVE-2026-119203</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>pypdf@6.21.2</td>
+<td></td>
+<td><a href="cve-CVE-2026-119204.html">CVE-2026-119204</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>pypdf@6.21.2</td>
+<td></td>
+<td><a href="cve-CVE-2026-119205.html">CVE-2026-119205</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>pypdf@6.21.2</td>
+<td></td>
+<td><a href="cve-CVE-2026-119206.html">CVE-2026-119206</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>pypdf@6.21.2</td>
+<td></td>
+<td><a href="cve-CVE-2026-119207.html">CVE-2026-119207</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>pypdf@6.21.2</td>
+<td></td>
+<td><a href="cve-CVE-2026-119208.html">CVE-2026-119208</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>pypdf@6.21.2</td>
+<td></td>
+<td><a href="cve-CVE-2026-119209.html">CVE-2026-119209</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>soupsieve@3.0.4</td>
+<td></td>
+<td><a href="cve-CVE-2026-126190.html">CVE-2026-126190</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>dnspython@2.9.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-128089.html">CVE-2026-128089</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>fastmcp@3.1.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-27124.html">CVE-2026-27124</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>fastmcp@3.1.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-32871.html">CVE-2026-32871</a></td>
+<td><span class="sev sev-CRITICAL">CRITICAL</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>langchain-classic@1.0.3</td>
+<td></td>
+<td><a href="cve-CVE-2026-45134.html">CVE-2026-45134</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>chromadb@1.5.9</td>
+<td></td>
+<td><a href="cve-CVE-2026-45829.html">CVE-2026-45829</a></td>
+<td><span class="sev sev-CRITICAL">CRITICAL</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>chromadb@1.5.9</td>
+<td></td>
+<td><a href="cve-CVE-2026-45830.html">CVE-2026-45830</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>chromadb@1.5.9</td>
+<td></td>
+<td><a href="cve-CVE-2026-45831.html">CVE-2026-45831</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>chromadb@1.5.9</td>
+<td></td>
+<td><a href="cve-CVE-2026-45833.html">CVE-2026-45833</a></td>
+<td><span class="sev sev-CRITICAL">CRITICAL</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>oauthlib@4.0.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-49272.html">CVE-2026-49272</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>mcp@1.26.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-52869.html">CVE-2026-52869</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>mcp@1.26.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-52870.html">CVE-2026-52870</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>mcp@1.26.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-59950.html">CVE-2026-59950</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>unstructured@0.21.5</td>
+<td></td>
+<td><a href="cve-CVE-2026-71428.html">CVE-2026-71428</a></td>
+<td><span class="sev sev-CRITICAL">CRITICAL</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>libpcre2-8-0</td>
+<td>libpcre2-8-0@10.42-150600.3.3.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5493-1.html">SUSE-SU-2026:5493-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>libuuid1</td>
+<td>libuuid1@2.40.4-150700.4.18.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5569-1.html">SUSE-SU-2026:5569-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>libgcc_s1</td>
+<td>libgcc_s1@16.2.0+git9497-150000.1.3.3</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5694-1.html">SUSE-SU-2026:5694-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>libstdc++6</td>
+<td>libstdc++6@16.2.0+git9497-150000.1.3.3</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5694-1.html">SUSE-SU-2026:5694-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/net@v0.50.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-25681.html">CVE-2026-25681</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/net@v0.50.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-27136.html">CVE-2026-27136</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>helm.sh/helm/v4@v4.1.1</td>
+<td></td>
+<td><a href="cve-CVE-2026-35204.html">CVE-2026-35204</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>helm.sh/helm/v4@v4.1.1</td>
+<td></td>
+<td><a href="cve-CVE-2026-35205.html">CVE-2026-35205</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/crypto@v0.48.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-39828.html">CVE-2026-39828</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/crypto@v0.48.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-39829.html">CVE-2026-39829</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/crypto@v0.48.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-39830.html">CVE-2026-39830</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/crypto@v0.48.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-39831.html">CVE-2026-39831</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/crypto@v0.48.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-39832.html">CVE-2026-39832</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/crypto@v0.48.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-39835.html">CVE-2026-39835</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/crypto@v0.48.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-42508.html">CVE-2026-42508</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>github.com/go-git/go-git/v5@v5.17.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-45022.html">CVE-2026-45022</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/crypto@v0.48.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-46595.html">CVE-2026-46595</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/crypto@v0.48.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-46597.html">CVE-2026-46597</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/net@v0.50.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-46600.html">CVE-2026-46600</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>oras.land/oras-go/v2@v2.6.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-50151.html">CVE-2026-50151</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>oras.land/oras-go/v2@v2.6.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-50163.html">CVE-2026-50163</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/text@v0.34.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/crypto@v0.48.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-56854.html">CVE-2026-56854</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>github.com/go-git/go-git/v5@v5.17.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-71556.html">CVE-2026-71556</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>libpcre2-8-0</td>
+<td>libpcre2-8-0@10.42-150600.3.3.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5493-1.html">SUSE-SU-2026:5493-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>libgcc_s1</td>
+<td>libgcc_s1@16.2.0+git9497-150000.1.3.3</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5694-1.html">SUSE-SU-2026:5694-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>registry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>libstdc++6</td>
+<td>libstdc++6@16.2.0+git9497-150000.1.3.3</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5694-1.html">SUSE-SU-2026:5694-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>langgraph-sdk@0.3.15</td>
+<td></td>
+<td><a href="cve-CVE-2026-104873.html">CVE-2026-104873</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>filelock@3.32.7</td>
+<td></td>
+<td><a href="cve-CVE-2026-112940.html">CVE-2026-112940</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code cannot be controlled by adversary</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>mcp@1.26.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-115563.html">CVE-2026-115563</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>pypdf@6.21.2</td>
+<td></td>
+<td><a href="cve-CVE-2026-119203.html">CVE-2026-119203</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>pypdf@6.21.2</td>
+<td></td>
+<td><a href="cve-CVE-2026-119204.html">CVE-2026-119204</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>pypdf@6.21.2</td>
+<td></td>
+<td><a href="cve-CVE-2026-119205.html">CVE-2026-119205</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>pypdf@6.21.2</td>
+<td></td>
+<td><a href="cve-CVE-2026-119206.html">CVE-2026-119206</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>pypdf@6.21.2</td>
+<td></td>
+<td><a href="cve-CVE-2026-119207.html">CVE-2026-119207</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>pypdf@6.21.2</td>
+<td></td>
+<td><a href="cve-CVE-2026-119208.html">CVE-2026-119208</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>pypdf@6.21.2</td>
+<td></td>
+<td><a href="cve-CVE-2026-119209.html">CVE-2026-119209</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>soupsieve@3.0.4</td>
+<td></td>
+<td><a href="cve-CVE-2026-126190.html">CVE-2026-126190</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>dnspython@2.9.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-128089.html">CVE-2026-128089</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>fastmcp@3.1.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-27124.html">CVE-2026-27124</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>fastmcp@3.1.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-32871.html">CVE-2026-32871</a></td>
+<td><span class="sev sev-CRITICAL">CRITICAL</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>langchain-classic@1.0.3</td>
+<td></td>
+<td><a href="cve-CVE-2026-45134.html">CVE-2026-45134</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>chromadb@1.5.9</td>
+<td></td>
+<td><a href="cve-CVE-2026-45829.html">CVE-2026-45829</a></td>
+<td><span class="sev sev-CRITICAL">CRITICAL</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>chromadb@1.5.9</td>
+<td></td>
+<td><a href="cve-CVE-2026-45830.html">CVE-2026-45830</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>chromadb@1.5.9</td>
+<td></td>
+<td><a href="cve-CVE-2026-45831.html">CVE-2026-45831</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>chromadb@1.5.9</td>
+<td></td>
+<td><a href="cve-CVE-2026-45833.html">CVE-2026-45833</a></td>
+<td><span class="sev sev-CRITICAL">CRITICAL</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>oauthlib@4.0.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-49272.html">CVE-2026-49272</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>mcp@1.26.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-52869.html">CVE-2026-52869</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>mcp@1.26.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-52870.html">CVE-2026-52870</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>mcp@1.26.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-59950.html">CVE-2026-59950</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>Python</td>
+<td>unstructured@0.21.5</td>
+<td></td>
+<td><a href="cve-CVE-2026-71428.html">CVE-2026-71428</a></td>
+<td><span class="sev sev-CRITICAL">CRITICAL</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>python-pkg</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>libpcre2-8-0</td>
+<td>libpcre2-8-0@10.42-150600.3.3.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5493-1.html">SUSE-SU-2026:5493-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>libuuid1</td>
+<td>libuuid1@2.40.4-150700.4.18.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5569-1.html">SUSE-SU-2026:5569-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>libgcc_s1</td>
+<td>libgcc_s1@16.2.0+git9497-150000.1.3.3</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5694-1.html">SUSE-SU-2026:5694-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-agent:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>libstdc++6</td>
+<td>libstdc++6@16.2.0+git9497-150000.1.3.3</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5694-1.html">SUSE-SU-2026:5694-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/net@v0.50.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-25681.html">CVE-2026-25681</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/net@v0.50.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-27136.html">CVE-2026-27136</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>helm.sh/helm/v4@v4.1.1</td>
+<td></td>
+<td><a href="cve-CVE-2026-35204.html">CVE-2026-35204</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>helm.sh/helm/v4@v4.1.1</td>
+<td></td>
+<td><a href="cve-CVE-2026-35205.html">CVE-2026-35205</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/crypto@v0.48.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-39828.html">CVE-2026-39828</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/crypto@v0.48.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-39829.html">CVE-2026-39829</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/crypto@v0.48.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-39830.html">CVE-2026-39830</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/crypto@v0.48.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-39831.html">CVE-2026-39831</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/crypto@v0.48.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-39832.html">CVE-2026-39832</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/crypto@v0.48.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-39835.html">CVE-2026-39835</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/crypto@v0.48.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-42508.html">CVE-2026-42508</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>github.com/go-git/go-git/v5@v5.17.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-45022.html">CVE-2026-45022</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/crypto@v0.48.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-46595.html">CVE-2026-46595</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/crypto@v0.48.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-46597.html">CVE-2026-46597</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/net@v0.50.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-46600.html">CVE-2026-46600</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>oras.land/oras-go/v2@v2.6.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-50151.html">CVE-2026-50151</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>oras.land/oras-go/v2@v2.6.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-50163.html">CVE-2026-50163</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/text@v0.34.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>golang.org/x/crypto@v0.48.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-56854.html">CVE-2026-56854</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>usr/local/bin/mcp</td>
+<td>github.com/go-git/go-git/v5@v5.17.0</td>
+<td></td>
+<td><a href="cve-CVE-2026-71556.html">CVE-2026-71556</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>libpcre2-8-0</td>
+<td>libpcre2-8-0@10.42-150600.3.3.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5493-1.html">SUSE-SU-2026:5493-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>libgcc_s1</td>
+<td>libgcc_s1@16.2.0+git9497-150000.1.3.3</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5694-1.html">SUSE-SU-2026:5694-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>stgregistry.suse.com/rancher/rancher-ai-mcp:v1.0.3</td>
+<td>false</td>
+<td>Rancher AI v1.0.4</td>
+<td>libstdc++6</td>
+<td>libstdc++6@16.2.0+git9497-150000.1.3.3</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5694-1.html">SUSE-SU-2026:5694-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>sles</td>
+</tr>
+</table>
+
+<footer>
+<p>
+Note: This page uses embedded JavaScript for filtering and search
+functionalities. If JavaScript support is disabled in your browser, the page
+will still be usable, but those functions will not work as expected. The fonts
+are hosted together with this page and no external code or dependencies are
+imported by it. Charts are generated with <a
+href="https://echarts.apache.org">Apache ECharts</a> (<a
+href="echarts-LICENSE.txt">license</a>).
+</p>
+<p><b>
+The SUSE Cloud Native CVE data is provided by SUSE under the Creative
+Commons license with Attribution (CC-BY-4.0). See the
+<a href="https://github.com/rancher/scans/blob/main/LICENSE">license</a> for more information.
+</b></p>
+</footer>
+</main>
+
+<script src="search.js"></script>
+<script src="sort.js"></script>
+<script src="image-index.js"></script>
+
+</body>
+</html>

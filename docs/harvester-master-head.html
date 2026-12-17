@@ -77,6 +77,32 @@ severities).</li>
 <th>Type (language or OS)</th>
 </tr>
 <tr class="issue">
+<td>kubeovn/kube-ovn:v1.17.0</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>login.defs</td>
+<td>login.defs@1:4.17.4-2ubuntu3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-CVE-2026-150246.html">CVE-2026-150246</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>ubuntu</td>
+</tr>
+<tr class="issue">
+<td>kubeovn/kube-ovn:v1.17.0</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>passwd</td>
+<td>passwd@1:4.17.4-2ubuntu3</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-CVE-2026-150246.html">CVE-2026-150246</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>ubuntu</td>
+</tr>
+<tr class="issue">
 <td>longhornio/csi-attacher:v4.13.0</td>
 <td>false</td>
 <td>Harvester master-head</td>
@@ -1091,32 +1117,6 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>longhornio/longhorn-instance-manager:master-head</td>
-<td>false</td>
-<td>Harvester master-head</td>
-<td>libpython3_11-1_0</td>
-<td>libpython3_11-1_0@3.11.17-150600.3.74.1</td>
-<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
-<td><a href="cve-SUSE-SU-2026_5895-1.html">SUSE-SU-2026:5895-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>longhornio/longhorn-instance-manager:master-head</td>
-<td>false</td>
-<td>Harvester master-head</td>
-<td>python311-base</td>
-<td>python311-base@3.11.17-150600.3.74.1</td>
-<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
-<td><a href="cve-SUSE-SU-2026_5895-1.html">SUSE-SU-2026:5895-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
 <td>longhornio/longhorn-share-manager:master-head</td>
 <td>false</td>
 <td>Harvester master-head</td>
@@ -1206,19 +1206,6 @@ severities).</li>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>gobinary</td>
-</tr>
-<tr class="issue">
-<td>longhornio/longhorn-ui:master-head</td>
-<td>false</td>
-<td>Harvester master-head</td>
-<td>libexpat1</td>
-<td>libexpat1@2.10.0-150700.3.21.1</td>
-<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
-<td><a href="cve-SUSE-SU-2026_5921-1.html">SUSE-SU-2026:5921-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
 </tr>
 <tr class="issue">
 <td>longhornio/support-bundle-kit:v1.0.2</td>
@@ -1332,19 +1319,6 @@ severities).</li>
 <td>libcurl4@8.14.1-150700.7.26.1</td>
 <td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-SUSE-SU-2026_5068-1.html">SUSE-SU-2026:5068-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>longhornio/support-bundle-kit:v1.0.2</td>
-<td>false</td>
-<td>Harvester master-head</td>
-<td>glibc</td>
-<td>glibc@2.38-150600.14.61.1</td>
-<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
-<td><a href="cve-SUSE-SU-2026_5830-1.html">SUSE-SU-2026:5830-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -1817,6 +1791,71 @@ severities).</li>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/harvester-kubeovn-operator:v1.16.4-dev.2</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>libgpgme11</td>
+<td>libgpgme11@1.24.3-160000.3.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-SUSE-SU-2026_25439-1.html">SUSE-SU-2026:25439-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/harvester-kubeovn-operator:v1.16.4-dev.2</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>libopenssl-3-fips-provider</td>
+<td>libopenssl-3-fips-provider@3.5.0-160000.11.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-SUSE-SU-2026_25443-1.html">SUSE-SU-2026:25443-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/harvester-kubeovn-operator:v1.16.4-dev.2</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>libopenssl3</td>
+<td>libopenssl3@3.5.0-160000.11.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-SUSE-SU-2026_25443-1.html">SUSE-SU-2026:25443-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/harvester-kubeovn-operator:v1.16.4-dev.2</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>openssl-3</td>
+<td>openssl-3@3.5.0-160000.11.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-SUSE-SU-2026_25443-1.html">SUSE-SU-2026:25443-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/harvester-kubeovn-operator:v1.16.4-dev.2</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>rpm</td>
+<td>rpm@4.20.1-160000.4.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-SUSE-SU-2026_25445-1.html">SUSE-SU-2026:25445-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
 </tr>
 <tr class="issue">
 <td>rancher/harvester-node-disk-manager-webhook:master-head</td>
@@ -3236,6 +3275,32 @@ severities).</li>
 <td>alpine</td>
 </tr>
 <tr class="issue">
+<td>rancher/klipper-helm:v0.13.3-build20261021</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>busybox</td>
+<td>busybox@1.37.0-r31</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-CVE-2026-38754.html">CVE-2026-38754</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>alpine</td>
+</tr>
+<tr class="issue">
+<td>rancher/klipper-helm:v0.13.3-build20261021</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>busybox-binsh</td>
+<td>busybox-binsh@1.37.0-r31</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-CVE-2026-38754.html">CVE-2026-38754</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>alpine</td>
+</tr>
+<tr class="issue">
 <td>rancher/klipper-lb:v0.4.17</td>
 <td>false</td>
 <td>Harvester master-head</td>
@@ -3256,6 +3321,32 @@ severities).</li>
 <td>musl-utils@1.2.5-r23</td>
 <td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-107891.html">CVE-2026-107891</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>alpine</td>
+</tr>
+<tr class="issue">
+<td>rancher/klipper-lb:v0.4.17</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>busybox</td>
+<td>busybox@1.37.0-r30</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-CVE-2026-38754.html">CVE-2026-38754</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>alpine</td>
+</tr>
+<tr class="issue">
+<td>rancher/klipper-lb:v0.4.17</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>busybox-binsh</td>
+<td>busybox-binsh@1.37.0-r30</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-CVE-2026-38754.html">CVE-2026-38754</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -3555,6 +3646,58 @@ severities).</li>
 <td>libzstd1@1.5.4+dfsg2-5</td>
 <td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-124851.html">CVE-2026-124851</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>debian</td>
+</tr>
+<tr class="issue">
+<td>rancher/mirrored-fluent-fluent-bit:3.1.8</td>
+<td>true</td>
+<td>Harvester master-head</td>
+<td>libgssapi-krb5-2</td>
+<td>libgssapi-krb5-2@1.20.1-2+deb12u2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-CVE-2026-137717.html">CVE-2026-137717</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>debian</td>
+</tr>
+<tr class="issue">
+<td>rancher/mirrored-fluent-fluent-bit:3.1.8</td>
+<td>true</td>
+<td>Harvester master-head</td>
+<td>libk5crypto3</td>
+<td>libk5crypto3@1.20.1-2+deb12u2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-CVE-2026-137717.html">CVE-2026-137717</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>debian</td>
+</tr>
+<tr class="issue">
+<td>rancher/mirrored-fluent-fluent-bit:3.1.8</td>
+<td>true</td>
+<td>Harvester master-head</td>
+<td>libkrb5-3</td>
+<td>libkrb5-3@1.20.1-2+deb12u2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-CVE-2026-137717.html">CVE-2026-137717</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>debian</td>
+</tr>
+<tr class="issue">
+<td>rancher/mirrored-fluent-fluent-bit:3.1.8</td>
+<td>true</td>
+<td>Harvester master-head</td>
+<td>libkrb5support0</td>
+<td>libkrb5support0@1.20.1-2+deb12u2</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-CVE-2026-137717.html">CVE-2026-137717</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -5969,6 +6112,45 @@ severities).</li>
 <td>rancher/mirrored-kube-vip-kube-vip-iptables:v1.2.4</td>
 <td>true</td>
 <td>Harvester master-head</td>
+<td>busybox</td>
+<td>busybox@1.37.0-r31</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-CVE-2026-38754.html">CVE-2026-38754</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>alpine</td>
+</tr>
+<tr class="issue">
+<td>rancher/mirrored-kube-vip-kube-vip-iptables:v1.2.4</td>
+<td>true</td>
+<td>Harvester master-head</td>
+<td>busybox-binsh</td>
+<td>busybox-binsh@1.37.0-r31</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-CVE-2026-38754.html">CVE-2026-38754</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>alpine</td>
+</tr>
+<tr class="issue">
+<td>rancher/mirrored-kube-vip-kube-vip-iptables:v1.2.4</td>
+<td>true</td>
+<td>Harvester master-head</td>
+<td>ssl_client</td>
+<td>ssl_client@1.37.0-r31</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-CVE-2026-38754.html">CVE-2026-38754</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>alpine</td>
+</tr>
+<tr class="issue">
+<td>rancher/mirrored-kube-vip-kube-vip-iptables:v1.2.4</td>
+<td>true</td>
+<td>Harvester master-head</td>
 <td>kube-vip</td>
 <td>golang.org/x/crypto@v0.55.0</td>
 <td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
@@ -6142,6 +6324,45 @@ severities).</li>
 <td>musl-utils@1.2.5-r23</td>
 <td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-CVE-2026-107891.html">CVE-2026-107891</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>alpine</td>
+</tr>
+<tr class="issue">
+<td>rancher/mirrored-library-nginx:1.31.2-alpine</td>
+<td>true</td>
+<td>Harvester master-head</td>
+<td>busybox</td>
+<td>busybox@1.37.0-r30</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-CVE-2026-38754.html">CVE-2026-38754</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>alpine</td>
+</tr>
+<tr class="issue">
+<td>rancher/mirrored-library-nginx:1.31.2-alpine</td>
+<td>true</td>
+<td>Harvester master-head</td>
+<td>busybox-binsh</td>
+<td>busybox-binsh@1.37.0-r30</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-CVE-2026-38754.html">CVE-2026-38754</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>alpine</td>
+</tr>
+<tr class="issue">
+<td>rancher/mirrored-library-nginx:1.31.2-alpine</td>
+<td>true</td>
+<td>Harvester master-head</td>
+<td>ssl_client</td>
+<td>ssl_client@1.37.0-r30</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-CVE-2026-38754.html">CVE-2026-38754</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -6363,6 +6584,19 @@ severities).</li>
 <td>krb5@1.21.3-160000.4.1</td>
 <td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-SUSE-SU-2026_25416-1.html">SUSE-SU-2026:25416-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/shell:v0.9.1-rc.2</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>libopenssl3</td>
+<td>libopenssl3@3.5.0-160000.11.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-SUSE-SU-2026_25443-1.html">SUSE-SU-2026:25443-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -7591,6 +7825,58 @@ severities).</li>
 <td>sles</td>
 </tr>
 <tr class="issue">
+<td>registry.suse.com/suse/sles/16.0/libguestfs-tools:1.9.0-2.14</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>libsoup-3_0-0</td>
+<td>libsoup-3_0-0@3.6.6-160000.4.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-SUSE-SU-2026_25432-1.html">SUSE-SU-2026:25432-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/suse/sles/16.0/libguestfs-tools:1.9.0-2.14</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>glib-networking</td>
+<td>glib-networking@2.80.1-160000.3.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-SUSE-SU-2026_25437-1.html">SUSE-SU-2026:25437-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/suse/sles/16.0/libguestfs-tools:1.9.0-2.14</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>libgpgme11</td>
+<td>libgpgme11@1.24.3-160000.3.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-SUSE-SU-2026_25439-1.html">SUSE-SU-2026:25439-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/suse/sles/16.0/libguestfs-tools:1.9.0-2.14</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>libopenssl3</td>
+<td>libopenssl3@3.5.0-160000.11.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-SUSE-SU-2026_25443-1.html">SUSE-SU-2026:25443-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
 <td>registry.suse.com/suse/sles/16.0/virt-handler:1.9.0-2.14</td>
 <td>false</td>
 <td>Harvester master-head</td>
@@ -7617,6 +7903,19 @@ severities).</li>
 <td>sles</td>
 </tr>
 <tr class="issue">
+<td>registry.suse.com/suse/sles/16.0/virt-handler:1.9.0-2.14</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>libopenssl3</td>
+<td>libopenssl3@3.5.0-160000.11.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-SUSE-SU-2026_25443-1.html">SUSE-SU-2026:25443-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
 <td>registry.suse.com/suse/sles/16.0/virt-launcher:1.9.0-2.14</td>
 <td>false</td>
 <td>Harvester master-head</td>
@@ -7637,6 +7936,32 @@ severities).</li>
 <td>krb5@1.21.3-160000.4.1</td>
 <td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
 <td><a href="cve-SUSE-SU-2026_25416-1.html">SUSE-SU-2026:25416-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/suse/sles/16.0/virt-launcher:1.9.0-2.14</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>libopenssl3</td>
+<td>libopenssl3@3.5.0-160000.11.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-SUSE-SU-2026_25443-1.html">SUSE-SU-2026:25443-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>registry.suse.com/suse/sles/16.0/virt-launcher:1.9.0-2.14</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>rpm</td>
+<td>rpm@4.20.1-160000.4.1</td>
+<td><span class="fix-none" title="This product has a single continuous release, or this release has no version to compare with newer ones.">N/A</span></td>
+<td><a href="cve-SUSE-SU-2026_25445-1.html">SUSE-SU-2026:25445-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -7693,6 +8018,266 @@ severities).</li>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code not in execute path</td>
 <td>ubuntu</td>
+</tr>
+<tr class="issue not_affected">
+<td>kubeovn/kube-ovn:v1.17.0</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>ipvlan</td>
+<td>stdlib@v1.27.3</td>
+<td></td>
+<td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>kubeovn/kube-ovn:v1.17.0</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>loopback</td>
+<td>stdlib@v1.27.3</td>
+<td></td>
+<td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>kubeovn/kube-ovn:v1.17.0</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>macvlan</td>
+<td>stdlib@v1.27.3</td>
+<td></td>
+<td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>kubeovn/kube-ovn:v1.17.0</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>portmap</td>
+<td>stdlib@v1.27.3</td>
+<td></td>
+<td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>kubeovn/kube-ovn:v1.17.0</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>ipvlan</td>
+<td>stdlib@v1.27.3</td>
+<td></td>
+<td><a href="cve-CVE-2026-97047.html">CVE-2026-97047</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>kubeovn/kube-ovn:v1.17.0</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>loopback</td>
+<td>stdlib@v1.27.3</td>
+<td></td>
+<td><a href="cve-CVE-2026-97047.html">CVE-2026-97047</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>kubeovn/kube-ovn:v1.17.0</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>macvlan</td>
+<td>stdlib@v1.27.3</td>
+<td></td>
+<td><a href="cve-CVE-2026-97047.html">CVE-2026-97047</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>kubeovn/kube-ovn:v1.17.0</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>portmap</td>
+<td>stdlib@v1.27.3</td>
+<td></td>
+<td><a href="cve-CVE-2026-97047.html">CVE-2026-97047</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>kubeovn/kube-ovn:v1.17.0</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>ipvlan</td>
+<td>stdlib@v1.27.3</td>
+<td></td>
+<td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>kubeovn/kube-ovn:v1.17.0</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>loopback</td>
+<td>stdlib@v1.27.3</td>
+<td></td>
+<td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>kubeovn/kube-ovn:v1.17.0</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>macvlan</td>
+<td>stdlib@v1.27.3</td>
+<td></td>
+<td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>kubeovn/kube-ovn:v1.17.0</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>portmap</td>
+<td>stdlib@v1.27.3</td>
+<td></td>
+<td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>kubeovn/kube-ovn:v1.17.0</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>ipvlan</td>
+<td>stdlib@v1.27.3</td>
+<td></td>
+<td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>kubeovn/kube-ovn:v1.17.0</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>loopback</td>
+<td>stdlib@v1.27.3</td>
+<td></td>
+<td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>kubeovn/kube-ovn:v1.17.0</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>macvlan</td>
+<td>stdlib@v1.27.3</td>
+<td></td>
+<td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>kubeovn/kube-ovn:v1.17.0</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>portmap</td>
+<td>stdlib@v1.27.3</td>
+<td></td>
+<td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>kubeovn/kube-ovn:v1.17.0</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>ipvlan</td>
+<td>stdlib@v1.27.3</td>
+<td></td>
+<td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>kubeovn/kube-ovn:v1.17.0</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>loopback</td>
+<td>stdlib@v1.27.3</td>
+<td></td>
+<td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>kubeovn/kube-ovn:v1.17.0</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>macvlan</td>
+<td>stdlib@v1.27.3</td>
+<td></td>
+<td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>kubeovn/kube-ovn:v1.17.0</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>portmap</td>
+<td>stdlib@v1.27.3</td>
+<td></td>
+<td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
 <td>kubeovn/kube-ovn:v1.17.0</td>
@@ -8007,19 +8592,6 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>longhornio/longhorn-instance-manager:master-head</td>
-<td>false</td>
-<td>Harvester master-head</td>
-<td>libexpat1</td>
-<td>libexpat1@2.10.0-150700.3.21.1</td>
-<td></td>
-<td><a href="cve-SUSE-SU-2026_5921-1.html">SUSE-SU-2026:5921-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
-<td>sles</td>
-</tr>
-<tr class="issue not_affected">
 <td>longhornio/longhorn-share-manager:master-head</td>
 <td>false</td>
 <td>Harvester master-head</td>
@@ -8057,6 +8629,19 @@ severities).</li>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code not in execute path</td>
 <td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>longhornio/longhorn-ui:master-head</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>libexpat1</td>
+<td>libexpat1@2.10.0-150700.3.21.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5921-1.html">SUSE-SU-2026:5921-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
 </tr>
 <tr class="issue not_affected">
 <td>longhornio/support-bundle-kit:v1.0.2</td>
@@ -8361,6 +8946,19 @@ severities).</li>
 <td>longhornio/support-bundle-kit:v1.0.2</td>
 <td>false</td>
 <td>Harvester master-head</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.61.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5830-1.html">SUSE-SU-2026:5830-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code cannot be controlled by adversary</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>longhornio/support-bundle-kit:v1.0.2</td>
+<td>false</td>
+<td>Harvester master-head</td>
 <td>libgpgme11</td>
 <td>libgpgme11@1.23.0-150600.3.5.1</td>
 <td></td>
@@ -8404,6 +9002,162 @@ severities).</li>
 <td>stdlib@v1.26.10</td>
 <td></td>
 <td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/hardened-calico:v3.33.1-build20261120</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/bin/calico</td>
+<td>stdlib@v1.27.4</td>
+<td></td>
+<td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/hardened-calico:v3.33.1-build20261120</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/bin/mountns</td>
+<td>stdlib@v1.27.4</td>
+<td></td>
+<td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/hardened-calico:v3.33.1-build20261120</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/bin/calico</td>
+<td>stdlib@v1.27.4</td>
+<td></td>
+<td><a href="cve-CVE-2026-97047.html">CVE-2026-97047</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/hardened-calico:v3.33.1-build20261120</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/bin/mountns</td>
+<td>stdlib@v1.27.4</td>
+<td></td>
+<td><a href="cve-CVE-2026-97047.html">CVE-2026-97047</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/hardened-calico:v3.33.1-build20261120</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/bin/calico</td>
+<td>stdlib@v1.27.4</td>
+<td></td>
+<td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/hardened-calico:v3.33.1-build20261120</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/bin/mountns</td>
+<td>stdlib@v1.27.4</td>
+<td></td>
+<td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/hardened-calico:v3.33.1-build20261120</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/bin/calico</td>
+<td>stdlib@v1.27.4</td>
+<td></td>
+<td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/hardened-calico:v3.33.1-build20261120</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/bin/mountns</td>
+<td>stdlib@v1.27.4</td>
+<td></td>
+<td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/hardened-calico:v3.33.1-build20261120</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/bin/calico</td>
+<td>stdlib@v1.27.4</td>
+<td></td>
+<td><a href="cve-CVE-2026-97050.html">CVE-2026-97050</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/hardened-calico:v3.33.1-build20261120</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/bin/mountns</td>
+<td>stdlib@v1.27.4</td>
+<td></td>
+<td><a href="cve-CVE-2026-97050.html">CVE-2026-97050</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/hardened-calico:v3.33.1-build20261120</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/bin/calico</td>
+<td>stdlib@v1.27.4</td>
+<td></td>
+<td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/hardened-calico:v3.33.1-build20261120</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/bin/mountns</td>
+<td>stdlib@v1.27.4</td>
+<td></td>
+<td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code not in execute path</td>
@@ -8575,7 +9329,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8588,7 +9342,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8601,7 +9355,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8614,7 +9368,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8627,7 +9381,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8640,7 +9394,20 @@ severities).</li>
 <td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/hardened-cni-plugins:v1.9.1-build20261022</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>opt/cni/bin/flannel</td>
+<td>stdlib@v1.26.10</td>
+<td></td>
+<td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8653,7 +9420,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8666,7 +9433,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8679,7 +9446,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8692,7 +9459,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8705,7 +9472,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8718,7 +9485,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8731,7 +9498,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8744,7 +9511,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8757,7 +9524,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8770,7 +9537,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8783,7 +9550,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8796,7 +9563,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8809,7 +9576,20 @@ severities).</li>
 <td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/hardened-cni-plugins:v1.9.1-build20261022</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>opt/cni/bin/flannel</td>
+<td>stdlib@v1.26.10</td>
+<td></td>
+<td><a href="cve-CVE-2026-97047.html">CVE-2026-97047</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8822,7 +9602,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8835,7 +9615,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8848,7 +9628,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8861,7 +9641,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8874,7 +9654,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8887,7 +9667,20 @@ severities).</li>
 <td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/hardened-cni-plugins:v1.9.1-build20261022</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>opt/cni/bin/flannel</td>
+<td>stdlib@v1.26.10</td>
+<td></td>
+<td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8900,7 +9693,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8913,7 +9706,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8926,7 +9719,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8939,7 +9732,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8952,7 +9745,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8965,7 +9758,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8978,7 +9771,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -8991,7 +9784,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9004,7 +9797,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9017,7 +9810,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9030,7 +9823,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9043,7 +9836,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9056,7 +9849,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9069,7 +9862,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9082,7 +9875,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9095,7 +9888,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9108,7 +9901,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9121,7 +9914,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9134,7 +9927,20 @@ severities).</li>
 <td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/hardened-cni-plugins:v1.9.1-build20261022</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>opt/cni/bin/flannel</td>
+<td>stdlib@v1.26.10</td>
+<td></td>
+<td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9147,7 +9953,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9160,7 +9966,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9173,7 +9979,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9186,7 +9992,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9199,7 +10005,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9212,7 +10018,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9225,7 +10031,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9238,7 +10044,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9251,7 +10057,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9264,7 +10070,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9277,7 +10083,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9290,7 +10096,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9303,7 +10109,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9316,7 +10122,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9329,7 +10135,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9342,7 +10148,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9355,7 +10161,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9368,7 +10174,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9381,7 +10187,20 @@ severities).</li>
 <td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/hardened-cni-plugins:v1.9.1-build20261022</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>opt/cni/bin/flannel</td>
+<td>stdlib@v1.26.10</td>
+<td></td>
+<td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9394,7 +10213,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9407,7 +10226,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9420,7 +10239,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9433,7 +10252,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9446,7 +10265,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9459,7 +10278,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9472,7 +10291,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9485,7 +10304,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9498,7 +10317,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9511,7 +10330,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9524,7 +10343,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9537,7 +10356,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9550,7 +10369,7 @@ severities).</li>
 <td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -9629,6 +10448,71 @@ severities).</li>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/hardened-flannel:v0.28.10-build20261022</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/sbin/iptables-wrapper</td>
+<td>stdlib@v1.26.10</td>
+<td></td>
+<td><a href="cve-CVE-2026-97044.html">CVE-2026-97044</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/hardened-flannel:v0.28.10-build20261022</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/sbin/iptables-wrapper</td>
+<td>stdlib@v1.26.10</td>
+<td></td>
+<td><a href="cve-CVE-2026-97047.html">CVE-2026-97047</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/hardened-flannel:v0.28.10-build20261022</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/sbin/iptables-wrapper</td>
+<td>stdlib@v1.26.10</td>
+<td></td>
+<td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/hardened-flannel:v0.28.10-build20261022</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/sbin/iptables-wrapper</td>
+<td>stdlib@v1.26.10</td>
+<td></td>
+<td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/hardened-flannel:v0.28.10-build20261022</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/sbin/iptables-wrapper</td>
+<td>stdlib@v1.26.10</td>
+<td></td>
+<td><a href="cve-CVE-2026-97053.html">CVE-2026-97053</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not present</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
@@ -11459,6 +12343,32 @@ severities).</li>
 <td>stdlib@v1.25.6</td>
 <td></td>
 <td><a href="cve-CVE-2026-56858.html">CVE-2026-56858</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/kuberlr-kubectl:v9.0.6</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/bin/kuberlr</td>
+<td>stdlib@v1.27.4</td>
+<td></td>
+<td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/kuberlr-kubectl:v9.0.6</td>
+<td>false</td>
+<td>Harvester master-head</td>
+<td>usr/bin/kuberlr</td>
+<td>stdlib@v1.27.4</td>
+<td></td>
+<td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code not in execute path</td>
@@ -14446,45 +15356,6 @@ severities).</li>
 <td>false</td>
 <td>Harvester master-head</td>
 <td>opt/drivers/management-state/bin/docker-machine-driver-harvester</td>
-<td>github.com/opencontainers/runc@v1.1.14</td>
-<td></td>
-<td><a href="cve-CVE-2025-31133.html">CVE-2025-31133</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
-<td>gobinary</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/rancher-server:v2.17-head</td>
-<td>false</td>
-<td>Harvester master-head</td>
-<td>opt/drivers/management-state/bin/docker-machine-driver-harvester</td>
-<td>github.com/opencontainers/runc@v1.1.14</td>
-<td></td>
-<td><a href="cve-CVE-2025-52565.html">CVE-2025-52565</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
-<td>gobinary</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/rancher-server:v2.17-head</td>
-<td>false</td>
-<td>Harvester master-head</td>
-<td>opt/drivers/management-state/bin/docker-machine-driver-harvester</td>
-<td>github.com/opencontainers/runc@v1.1.14</td>
-<td></td>
-<td><a href="cve-CVE-2025-52881.html">CVE-2025-52881</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
-<td>gobinary</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/rancher-server:v2.17-head</td>
-<td>false</td>
-<td>Harvester master-head</td>
-<td>opt/drivers/management-state/bin/docker-machine-driver-harvester</td>
 <td>github.com/harvester/harvester@v0.0.0-20260909043031-0dbb2db47d2d</td>
 <td></td>
 <td><a href="cve-CVE-2025-71261.html">CVE-2025-71261</a></td>
@@ -14507,78 +15378,26 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>rancher/rancher-server:v2.17-head</td>
+<td>rancher/rancher-webhook:v0.9.12</td>
 <td>false</td>
 <td>Harvester master-head</td>
-<td>opt/drivers/management-state/bin/docker-machine-driver-harvester</td>
-<td>github.com/go-openapi/swag/yamlutils@v0.25.4</td>
-<td></td>
-<td><a href="cve-CVE-2026-85280.html">CVE-2026-85280</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
-<td>gobinary</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/rancher-server:v2.17-head</td>
-<td>false</td>
-<td>Harvester master-head</td>
-<td>opt/drivers/management-state/bin/docker-machine-driver-harvester</td>
-<td>golang.org/x/net@v0.60.0</td>
-<td></td>
-<td><a href="cve-CVE-2026-97047.html">CVE-2026-97047</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
-<td>gobinary</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/rancher-server:v2.17-head</td>
-<td>false</td>
-<td>Harvester master-head</td>
-<td>opt/drivers/management-state/bin/docker-machine-driver-harvester</td>
-<td>stdlib@v1.26.10</td>
-<td></td>
-<td><a href="cve-CVE-2026-97047.html">CVE-2026-97047</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
-<td>gobinary</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/rancher-server:v2.17-head</td>
-<td>false</td>
-<td>Harvester master-head</td>
-<td>opt/drivers/management-state/bin/docker-machine-driver-harvester</td>
-<td>stdlib@v1.26.10</td>
+<td>usr/bin/webhook</td>
+<td>stdlib@v1.26.11</td>
 <td></td>
 <td><a href="cve-CVE-2026-97048.html">CVE-2026-97048</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code cannot be controlled by adversary</td>
+<td>vulnerable code not in execute path</td>
 <td>gobinary</td>
 </tr>
 <tr class="issue not_affected">
-<td>rancher/rancher-server:v2.17-head</td>
+<td>rancher/rancher-webhook:v0.9.12</td>
 <td>false</td>
 <td>Harvester master-head</td>
-<td>opt/drivers/management-state/bin/docker-machine-driver-harvester</td>
-<td>stdlib@v1.26.10</td>
+<td>usr/bin/webhook</td>
+<td>stdlib@v1.26.11</td>
 <td></td>
 <td><a href="cve-CVE-2026-97049.html">CVE-2026-97049</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code cannot be controlled by adversary</td>
-<td>gobinary</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/rancher-server:v2.17-head</td>
-<td>false</td>
-<td>Harvester master-head</td>
-<td>opt/drivers/management-state/bin/docker-machine-driver-harvester</td>
-<td>kubevirt.io/kubevirt@v1.8.3</td>
-<td></td>
-<td><a href="cve-CVE-2026-9804.html">CVE-2026-9804</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code not in execute path</td>

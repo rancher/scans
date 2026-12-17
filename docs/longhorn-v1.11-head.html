@@ -419,19 +419,6 @@ severities).</li>
 <td>false</td>
 <td>Longhorn v1.11-head</td>
 <td>csi-provisioner</td>
-<td>stdlib@v1.26.6</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>gobinary</td>
-</tr>
-<tr class="issue">
-<td>longhornio/csi-provisioner:v6.4.0</td>
-<td>false</td>
-<td>Longhorn v1.11-head</td>
-<td>csi-provisioner</td>
 <td>golang.org/x/net@v0.59.0</td>
 <td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
@@ -935,32 +922,6 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>longhornio/longhorn-ui:v1.11.x-head</td>
-<td>false</td>
-<td>Longhorn v1.11-head</td>
-<td>glibc</td>
-<td>glibc@2.38-150600.14.61.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_5830-1.html">SUSE-SU-2026:5830-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>longhornio/longhorn-ui:v1.11.x-head</td>
-<td>false</td>
-<td>Longhorn v1.11-head</td>
-<td>libexpat1</td>
-<td>libexpat1@2.8.5-150700.3.15.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_5921-1.html">SUSE-SU-2026:5921-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
 <td>longhornio/support-bundle-kit:v1.0.0</td>
 <td>false</td>
 <td>Longhorn v1.11-head</td>
@@ -1181,19 +1142,6 @@ severities).</li>
 <td></td>
 <td>sles</td>
 </tr>
-<tr class="issue">
-<td>longhornio/support-bundle-kit:v1.0.0</td>
-<td>false</td>
-<td>Longhorn v1.11-head</td>
-<td>glibc</td>
-<td>glibc@2.38-150600.14.58.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_5830-1.html">SUSE-SU-2026:5830-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
 <tr class="issue not_affected">
 <td>longhornio/backing-image-manager:v1.11.x-head</td>
 <td>false</td>
@@ -1251,6 +1199,19 @@ severities).</li>
 <td>false</td>
 <td>Longhorn v1.11-head</td>
 <td>csi-node-driver-registrar</td>
+<td>stdlib@v1.26.6</td>
+<td></td>
+<td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>longhornio/csi-provisioner:v6.4.0</td>
+<td>false</td>
+<td>Longhorn v1.11-head</td>
+<td>csi-provisioner</td>
 <td>stdlib@v1.26.6</td>
 <td></td>
 <td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
@@ -1445,10 +1406,36 @@ severities).</li>
 <td>longhornio/longhorn-ui:v1.11.x-head</td>
 <td>false</td>
 <td>Longhorn v1.11-head</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.61.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5830-1.html">SUSE-SU-2026:5830-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code cannot be controlled by adversary</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>longhornio/longhorn-ui:v1.11.x-head</td>
+<td>false</td>
+<td>Longhorn v1.11-head</td>
 <td>libgpgme11</td>
 <td>libgpgme11@1.23.0-150600.3.5.1</td>
 <td></td>
 <td><a href="cve-SUSE-SU-2026_5840-1.html">SUSE-SU-2026:5840-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>longhornio/longhorn-ui:v1.11.x-head</td>
+<td>false</td>
+<td>Longhorn v1.11-head</td>
+<td>libexpat1</td>
+<td>libexpat1@2.8.5-150700.3.15.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5921-1.html">SUSE-SU-2026:5921-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code not in execute path</td>
@@ -1751,6 +1738,19 @@ severities).</li>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>longhornio/support-bundle-kit:v1.0.0</td>
+<td>false</td>
+<td>Longhorn v1.11-head</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.58.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5830-1.html">SUSE-SU-2026:5830-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code cannot be controlled by adversary</td>
 <td>sles</td>
 </tr>
 <tr class="issue not_affected">
