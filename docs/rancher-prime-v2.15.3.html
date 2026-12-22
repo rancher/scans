@@ -66,7 +66,7 @@ components and their vulnerabilities.</li>
 <details class="component-section" open>
 <summary>Rancher core
 <span class="component-count component-critical">4 critical</span>
-<span class="component-count component-high">205 high</span></summary>
+<span class="component-count component-high">204 high</span></summary>
 <div class="component-body">
 <div class="image-index" data-images="rancher/cluster-api-controller:v1.13.3 rancher/machine:v0.15.0-rancher145.3 rancher/mirrored-bci-micro:16.0-15.11 rancher/rancher-agent:v2.15.3 rancher/rancher:v2.15.3 rancher/scc-operator:v0.5.3 rancher/shell:v0.8.3 rancher/system-agent:v0.15.3-suc"></div>
 <table class="cves_table">
@@ -1907,6 +1907,32 @@ components and their vulnerabilities.</li>
 <td>rancher/rancher:v2.15.3</td>
 <td>false</td>
 <td>Rancher Prime v2.15.3</td>
+<td>usr/bin/containerd</td>
+<td>github.com/docker/docker@v25.0.15-0.20260325154711-d2dbc0547253+incompatible</td>
+<td><div class="fix"><strong>Rancher Prime <a href="./rancher-prime-v2.16.1.html">v2.16.1</a>:</strong> <span class="fix-not-shipped" title="This release ships neither this image nor a renamed one: the component was removed or replaced. Check the release notes.">image not shipped (removed or replaced)</span> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-CVE-2026-92543.html">CVE-2026-92543</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/rancher:v2.15.3</td>
+<td>false</td>
+<td>Rancher Prime v2.15.3</td>
+<td>usr/bin/k3s</td>
+<td>github.com/docker/docker@v25.0.15-0.20260325154711-d2dbc0547253+incompatible</td>
+<td><div class="fix"><strong>Rancher Prime <a href="./rancher-prime-v2.16.1.html">v2.16.1</a>:</strong> <span class="fix-not-shipped" title="This release ships neither this image nor a renamed one: the component was removed or replaced. Check the release notes.">image not shipped (removed or replaced)</span> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-CVE-2026-92543.html">CVE-2026-92543</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/rancher:v2.15.3</td>
+<td>false</td>
+<td>Rancher Prime v2.15.3</td>
 <td>usr/bin/etcdctl</td>
 <td>stdlib@v1.25.10</td>
 <td><div class="fix"><strong>Rancher Prime <a href="./rancher-prime-v2.16.1.html">v2.16.1</a>:</strong> <span class="fix-not-shipped" title="This release ships neither this image nor a renamed one: the component was removed or replaced. Check the release notes.">image not shipped (removed or replaced)</span> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
@@ -2162,19 +2188,6 @@ components and their vulnerabilities.</li>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>gobinary</td>
-</tr>
-<tr class="issue">
-<td>rancher/rancher:v2.15.3</td>
-<td>false</td>
-<td>Rancher Prime v2.15.3</td>
-<td>curl</td>
-<td>curl@8.14.1-150700.7.26.1</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15.4.html">v2.15.4</a>:</strong> <a href="./rancher-prime-v2.15.4.html#img-rancher-rancher-v2-15-4">rancher/rancher:v2.15.4</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16.1.html">v2.16.1</a>:</strong> <span class="fix-not-shipped" title="This release ships neither this image nor a renamed one: the component was removed or replaced. Check the release notes.">image not shipped (removed or replaced)</span> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
-<td><a href="cve-SUSE-SU-2026_5068-1.html">SUSE-SU-2026:5068-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
 </tr>
 <tr class="issue">
 <td>rancher/rancher:v2.15.3</td>
@@ -2773,32 +2786,6 @@ components and their vulnerabilities.</li>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>gobinary</td>
-</tr>
-<tr class="issue">
-<td>rancher/system-agent:v0.15.3-suc</td>
-<td>false</td>
-<td>Rancher Prime v2.15.3</td>
-<td>glibc</td>
-<td>glibc@2.40-160100.3.1</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15.4.html">v2.15.4</a>:</strong> <a href="./rancher-prime-v2.15.4.html#img-rancher-system-agent-v0-15-4-suc">rancher/system-agent:v0.15.4-suc</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16.1.html">v2.16.1</a>:</strong> <a href="./rancher-prime-v2.16.1.html">rancher/system-agent:v0.16.1-suc</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
-<td><a href="cve-SUSE-SU-2026_24741-1.html">SUSE-SU-2026:24741-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/system-agent:v0.15.3-suc</td>
-<td>false</td>
-<td>Rancher Prime v2.15.3</td>
-<td>glibc</td>
-<td>glibc@2.40-160100.3.1</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15.4.html">v2.15.4</a>:</strong> <a href="./rancher-prime-v2.15.4.html#img-rancher-system-agent-v0-15-4-suc">rancher/system-agent:v0.15.4-suc</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16.1.html">v2.16.1</a>:</strong> <a href="./rancher-prime-v2.16.1.html">rancher/system-agent:v0.16.1-suc</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
-<td><a href="cve-SUSE-SU-2026_24872-1.html">SUSE-SU-2026:24872-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
 </tr>
 <tr class="issue not_affected">
 <td>rancher/cluster-api-controller:v1.13.3</td>
@@ -5001,6 +4988,19 @@ components and their vulnerabilities.</li>
 <td>rancher/rancher:v2.15.3</td>
 <td>false</td>
 <td>Rancher Prime v2.15.3</td>
+<td>curl</td>
+<td>curl@8.14.1-150700.7.26.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5068-1.html">SUSE-SU-2026:5068-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/rancher:v2.15.3</td>
+<td>false</td>
+<td>Rancher Prime v2.15.3</td>
 <td>libcurl4</td>
 <td>libcurl4@8.14.1-150700.7.26.1</td>
 <td></td>
@@ -5516,6 +5516,32 @@ components and their vulnerabilities.</li>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code not in execute path</td>
 <td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/system-agent:v0.15.3-suc</td>
+<td>false</td>
+<td>Rancher Prime v2.15.3</td>
+<td>glibc</td>
+<td>glibc@2.40-160100.3.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_24741-1.html">SUSE-SU-2026:24741-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/system-agent:v0.15.3-suc</td>
+<td>false</td>
+<td>Rancher Prime v2.15.3</td>
+<td>glibc</td>
+<td>glibc@2.40-160100.3.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_24872-1.html">SUSE-SU-2026:24872-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
 </tr>
 <tr class="issue not_affected">
 <td>rancher/system-agent:v0.15.3-suc</td>
@@ -17079,7 +17105,7 @@ components and their vulnerabilities.</li>
 <details class="component-section">
 <summary>Neuvector
 <span class="component-count component-critical">0 critical</span>
-<span class="component-count component-high">25 high</span></summary>
+<span class="component-count component-high">21 high</span></summary>
 <div class="component-body">
 <div class="image-index" data-images="rancher/neuvector-compliance-config:1.0.20 rancher/neuvector-controller:5.7.0 rancher/neuvector-enforcer:5.7.0 rancher/neuvector-manager:5.7.0 rancher/neuvector-registry-adapter:0.2.14 rancher/neuvector-scanner:6 rancher/neuvector-updater:0.0.18"></div>
 <table class="cves_table">
@@ -17355,58 +17381,6 @@ components and their vulnerabilities.</li>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>gobinary</td>
-</tr>
-<tr class="issue">
-<td>rancher/neuvector-manager:5.7.0</td>
-<td>false</td>
-<td>Rancher Prime v2.15.3</td>
-<td>libpython3_13-1_0</td>
-<td>libpython3_13-1_0@3.13.16-150700.4.61.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_5897-1.html">SUSE-SU-2026:5897-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/neuvector-manager:5.7.0</td>
-<td>false</td>
-<td>Rancher Prime v2.15.3</td>
-<td>python313</td>
-<td>python313@3.13.16-150700.4.61.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_5897-1.html">SUSE-SU-2026:5897-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/neuvector-manager:5.7.0</td>
-<td>false</td>
-<td>Rancher Prime v2.15.3</td>
-<td>python313-base</td>
-<td>python313-base@3.13.16-150700.4.61.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_5897-1.html">SUSE-SU-2026:5897-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/neuvector-manager:5.7.0</td>
-<td>false</td>
-<td>Rancher Prime v2.15.3</td>
-<td>libexpat1</td>
-<td>libexpat1@2.8.5-150700.3.15.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_5921-1.html">SUSE-SU-2026:5921-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
 </tr>
 <tr class="issue">
 <td>rancher/neuvector-registry-adapter:0.2.14</td>
@@ -18088,6 +18062,58 @@ components and their vulnerabilities.</li>
 <td>rancher/neuvector-manager:5.7.0</td>
 <td>false</td>
 <td>Rancher Prime v2.15.3</td>
+<td>libpython3_13-1_0</td>
+<td>libpython3_13-1_0@3.13.16-150700.4.61.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5897-1.html">SUSE-SU-2026:5897-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/neuvector-manager:5.7.0</td>
+<td>false</td>
+<td>Rancher Prime v2.15.3</td>
+<td>python313</td>
+<td>python313@3.13.16-150700.4.61.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5897-1.html">SUSE-SU-2026:5897-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/neuvector-manager:5.7.0</td>
+<td>false</td>
+<td>Rancher Prime v2.15.3</td>
+<td>python313-base</td>
+<td>python313-base@3.13.16-150700.4.61.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5897-1.html">SUSE-SU-2026:5897-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/neuvector-manager:5.7.0</td>
+<td>false</td>
+<td>Rancher Prime v2.15.3</td>
+<td>libexpat1</td>
+<td>libexpat1@2.8.5-150700.3.15.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5921-1.html">SUSE-SU-2026:5921-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/neuvector-manager:5.7.0</td>
+<td>false</td>
+<td>Rancher Prime v2.15.3</td>
 <td>update-alternatives</td>
 <td>update-alternatives@1.19.0.4-150000.4.7.1</td>
 <td></td>
@@ -18581,7 +18607,7 @@ components and their vulnerabilities.</li>
 <details class="component-section">
 <summary>RKE2
 <span class="component-count component-critical">6 critical</span>
-<span class="component-count component-high">521 high</span></summary>
+<span class="component-count component-high">532 high</span></summary>
 <div class="component-body">
 <div class="image-index" data-images="rancher/hardened-addon-resizer:1.8.24-build20261021 rancher/hardened-addon-resizer:1.8.24-build20261127 rancher/hardened-calico:v3.32.2-build20261022 rancher/hardened-calico:v3.33.1-build20261130 rancher/hardened-cluster-autoscaler:v1.11.0-build20261020 rancher/hardened-cluster-autoscaler:v1.11.0-build20261126 rancher/hardened-cni-plugins:v1.10.0-build20261126 rancher/hardened-cni-plugins:v1.9.1-build20261022 rancher/hardened-coredns:v1.14.7-build20261020 rancher/hardened-coredns:v1.14.7-build20261126 rancher/hardened-csi-snapshotter:v8.6.0-build20261026 rancher/hardened-dns-node-cache:1.27.2-r1-build20261022 rancher/hardened-dns-node-cache:1.27.2-r1-build20261127 rancher/hardened-etcd:v3.6.14-k3s3-build20261020 rancher/hardened-etcd:v3.6.14-k3s3-build20261127 rancher/hardened-flannel:v0.28.10-build20261022 rancher/hardened-flannel:v0.28.11-build20261126 rancher/hardened-k8s-metrics-server:v0.9.0-build20261020 rancher/hardened-k8s-metrics-server:v0.9.1-build20261126 rancher/hardened-kubernetes:v1.34.13-rke2r1-build20261029 rancher/hardened-kubernetes:v1.35.11-rke2r1-build20261125 rancher/hardened-kubernetes:v1.36.7-rke2r1-build20261125 rancher/hardened-multus-cni:v4.3.1-build20261022 rancher/hardened-multus-cni:v4.3.2-build20261126 rancher/hardened-multus-dynamic-networks-controller:v0.3.9-build20261020 rancher/hardened-multus-dynamic-networks-controller:v0.3.9-build20261120 rancher/hardened-multus-thick:v4.3.1-build20261022 rancher/hardened-multus-thick:v4.3.2-build20261126 rancher/hardened-snapshot-controller:v8.7.0-build20261021 rancher/hardened-snapshot-controller:v8.7.0-build20261126 rancher/hardened-traefik:v3.7.16-build20261028 rancher/hardened-traefik:v3.7.20-build20261125 rancher/hardened-whereabouts:v0.9.4-build20261022 rancher/hardened-whereabouts:v0.9.4-build20261127 rancher/klipper-helm:v0.13.3-build20261021 rancher/klipper-helm:v0.14.0-build20261117 rancher/klipper-lb:v0.4.17 rancher/klipper-lb:v0.4.18 rancher/kube-webhook-certgen:v1.14.5-hardened2 rancher/mirrored-calico-apiserver:v3.32.2 rancher/mirrored-calico-calico:v3.33.1 rancher/mirrored-calico-cni:v3.32.2 rancher/mirrored-calico-csi:v3.32.2 rancher/mirrored-calico-ctl:v3.32.2 rancher/mirrored-calico-envoy-gateway:v3.32.2 rancher/mirrored-calico-envoy-gateway:v3.33.1 rancher/mirrored-calico-envoy-proxy:v3.32.2 rancher/mirrored-calico-envoy-proxy:v3.33.1 rancher/mirrored-calico-envoy-ratelimit:v3.32.2 rancher/mirrored-calico-envoy-ratelimit:v3.33.1 rancher/mirrored-calico-goldmane:v3.32.2 rancher/mirrored-calico-kube-controllers:v3.32.2 rancher/mirrored-calico-node-driver-registrar:v3.32.2 rancher/mirrored-calico-node:v3.32.2 rancher/mirrored-calico-node:v3.33.1 rancher/mirrored-calico-operator:v1.42.6 rancher/mirrored-calico-operator:v1.44.1 rancher/mirrored-calico-pod2daemon-flexvol:v3.32.2 rancher/mirrored-calico-third-party-cni-plugins:v3.33.1 rancher/mirrored-calico-typha:v3.32.2 rancher/mirrored-calico-whisker-backend:v3.32.2 rancher/mirrored-calico-whisker:v3.32.2 rancher/mirrored-calico-whisker:v3.33.1 rancher/mirrored-cilium-certgen:v0.4.13 rancher/mirrored-cilium-certgen:v0.4.14 rancher/mirrored-cilium-cilium-envoy:v1.39.5-1792733054-8c73b2816bc8239e27f1fd53b271884688137459 rancher/mirrored-cilium-cilium-envoy:v1.39.6-1794557904-dee711ff0e84b106edd0abcdd71961af1b870359 rancher/mirrored-cilium-cilium:v1.20.4 rancher/mirrored-cilium-cilium:v1.20.5 rancher/mirrored-cilium-clustermesh-apiserver:v1.20.4 rancher/mirrored-cilium-clustermesh-apiserver:v1.20.5 rancher/mirrored-cilium-hubble-relay:v1.20.4 rancher/mirrored-cilium-hubble-relay:v1.20.5 rancher/mirrored-cilium-hubble-ui-backend:v0.13.6 rancher/mirrored-cilium-hubble-ui:v0.13.6 rancher/mirrored-cilium-operator-aws:v1.20.4 rancher/mirrored-cilium-operator-aws:v1.20.5 rancher/mirrored-cilium-operator-azure:v1.20.4 rancher/mirrored-cilium-operator-azure:v1.20.5 rancher/mirrored-cilium-operator-generic:v1.20.4 rancher/mirrored-cilium-operator-generic:v1.20.5 rancher/mirrored-cloud-provider-vsphere-csi-release-driver:v3.8.0 rancher/mirrored-cloud-provider-vsphere-csi-release-syncer:v3.8.0 rancher/mirrored-cloud-provider-vsphere:v1.34.0 rancher/mirrored-cloud-provider-vsphere:v1.35.1 rancher/mirrored-cloud-provider-vsphere:v1.36.0 rancher/mirrored-library-busybox:1.38.0 rancher/mirrored-pause:3.10.2 rancher/mirrored-sig-storage-csi-attacher:v4.10.0 rancher/mirrored-sig-storage-csi-node-driver-registrar:v2.14.0 rancher/mirrored-sig-storage-csi-provisioner:v4.0.1 rancher/mirrored-sig-storage-csi-resizer:v2.0.0 rancher/mirrored-sig-storage-livenessprobe:v2.17.0 rancher/nginx-ingress-controller:v1.14.5-hardened2 rancher/rke2-cloud-provider:v1.34.13-0.20261016153036-a722e6511b81-build20261021 rancher/rke2-cloud-provider:v1.35-r2-build20261130 rancher/rke2-cloud-provider:v1.36-r2-build20261130 rancher/rke2-runtime:v1.34.13-rke2r1 rancher/rke2-runtime:v1.35.11-rke2r1 rancher/rke2-runtime:v1.36.7-rke2r1 rancher/rke2-upgrade:v1.34.13-rke2r1 rancher/rke2-upgrade:v1.35.11-rke2r1 rancher/rke2-upgrade:v1.36.7-rke2r1 rancher/system-agent-installer-rke2:v1.34.13-rke2r1 rancher/system-agent-installer-rke2:v1.35.11-rke2r1 rancher/system-agent-installer-rke2:v1.36.7-rke2r1"></div>
 <table class="cves_table">
@@ -18623,19 +18649,6 @@ components and their vulnerabilities.</li>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>gobinary</td>
-</tr>
-<tr class="issue">
-<td>rancher/hardened-flannel:v0.28.11-build20261126</td>
-<td>false</td>
-<td>Rancher Prime v2.15.3</td>
-<td>busybox</td>
-<td>busybox@1.37.0-160000.8.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_25344-1.html">SUSE-SU-2026:25344-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
 </tr>
 <tr class="issue">
 <td>rancher/hardened-k8s-metrics-server:v0.9.1-build20261126</td>
@@ -20001,6 +20014,45 @@ components and their vulnerabilities.</li>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/mirrored-calico-node:v3.33.1</td>
+<td>true</td>
+<td>Rancher Prime v2.15.3</td>
+<td>glibc</td>
+<td>glibc@2.34-290.el9_9</td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-hardened-calico-node-v3-33-1-build20261130">rancher/hardened-calico-node:v3.33.1-build20261130</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-CVE-2026-146838.html">CVE-2026-146838</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>redhat</td>
+</tr>
+<tr class="issue">
+<td>rancher/mirrored-calico-node:v3.33.1</td>
+<td>true</td>
+<td>Rancher Prime v2.15.3</td>
+<td>glibc-common</td>
+<td>glibc-common@2.34-290.el9_9</td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-hardened-calico-node-v3-33-1-build20261130">rancher/hardened-calico-node:v3.33.1-build20261130</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-CVE-2026-146838.html">CVE-2026-146838</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>redhat</td>
+</tr>
+<tr class="issue">
+<td>rancher/mirrored-calico-node:v3.33.1</td>
+<td>true</td>
+<td>Rancher Prime v2.15.3</td>
+<td>glibc-minimal-langpack</td>
+<td>glibc-minimal-langpack@2.34-290.el9_9</td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-hardened-calico-node-v3-33-1-build20261130">rancher/hardened-calico-node:v3.33.1-build20261130</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><a href="cve-CVE-2026-146838.html">CVE-2026-146838</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>redhat</td>
 </tr>
 <tr class="issue">
 <td>rancher/mirrored-calico-pod2daemon-flexvol:v3.32.2</td>
@@ -24764,6 +24816,32 @@ components and their vulnerabilities.</li>
 <td>rancher/rke2-runtime:v1.34.13-rke2r1</td>
 <td>false</td>
 <td>Rancher Prime v2.15.3</td>
+<td>bin/crictl</td>
+<td>github.com/docker/docker@v27.1.1+incompatible</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-92543.html">CVE-2026-92543</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/rke2-runtime:v1.34.13-rke2r1</td>
+<td>false</td>
+<td>Rancher Prime v2.15.3</td>
+<td>bin/containerd</td>
+<td>github.com/docker/docker@v27.3.1+incompatible</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-92543.html">CVE-2026-92543</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/rke2-runtime:v1.34.13-rke2r1</td>
+<td>false</td>
+<td>Rancher Prime v2.15.3</td>
 <td>bin/containerd</td>
 <td>github.com/containerd/containerd/v2@v2.2.10-k3s1+dirty</td>
 <td><span class="fix-none">No fixed image available yet</span></td>
@@ -24855,6 +24933,32 @@ components and their vulnerabilities.</li>
 <td>rancher/rke2-runtime:v1.35.11-rke2r1</td>
 <td>false</td>
 <td>Rancher Prime v2.15.3</td>
+<td>bin/crictl</td>
+<td>github.com/docker/docker@v27.1.1+incompatible</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-92543.html">CVE-2026-92543</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/rke2-runtime:v1.35.11-rke2r1</td>
+<td>false</td>
+<td>Rancher Prime v2.15.3</td>
+<td>bin/containerd</td>
+<td>github.com/docker/docker@v27.3.1+incompatible</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-92543.html">CVE-2026-92543</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/rke2-runtime:v1.35.11-rke2r1</td>
+<td>false</td>
+<td>Rancher Prime v2.15.3</td>
 <td>bin/containerd</td>
 <td>github.com/containerd/containerd/v2@v2.2.10-k3s1+dirty</td>
 <td><span class="fix-none">No fixed image available yet</span></td>
@@ -24912,6 +25016,32 @@ components and their vulnerabilities.</li>
 <td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-92542.html">CVE-2026-92542</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/rke2-runtime:v1.36.7-rke2r1</td>
+<td>false</td>
+<td>Rancher Prime v2.15.3</td>
+<td>bin/crictl</td>
+<td>github.com/docker/docker@v27.1.1+incompatible</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-92543.html">CVE-2026-92543</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/rke2-runtime:v1.36.7-rke2r1</td>
+<td>false</td>
+<td>Rancher Prime v2.15.3</td>
+<td>bin/containerd</td>
+<td>github.com/docker/docker@v27.3.1+incompatible</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-92543.html">CVE-2026-92543</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>gobinary</td>
@@ -25190,6 +25320,19 @@ components and their vulnerabilities.</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
+<td>rancher/rke2-upgrade:v1.34.13-rke2r1</td>
+<td>false</td>
+<td>Rancher Prime v2.15.3</td>
+<td>opt/rke2</td>
+<td>github.com/docker/docker@v25.0.15-0.20260325154711-d2dbc0547253+incompatible</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-92543.html">CVE-2026-92543</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
 <td>rancher/rke2-upgrade:v1.35.11-rke2r1</td>
 <td>false</td>
 <td>Rancher Prime v2.15.3</td>
@@ -25320,6 +25463,19 @@ components and their vulnerabilities.</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
+<td>rancher/rke2-upgrade:v1.35.11-rke2r1</td>
+<td>false</td>
+<td>Rancher Prime v2.15.3</td>
+<td>opt/rke2</td>
+<td>github.com/docker/docker@v25.0.15-0.20260325154711-d2dbc0547253+incompatible</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-92543.html">CVE-2026-92543</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
 <td>rancher/rke2-upgrade:v1.36.7-rke2r1</td>
 <td>false</td>
 <td>Rancher Prime v2.15.3</td>
@@ -25445,6 +25601,19 @@ components and their vulnerabilities.</li>
 <td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-92542.html">CVE-2026-92542</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/rke2-upgrade:v1.36.7-rke2r1</td>
+<td>false</td>
+<td>Rancher Prime v2.15.3</td>
+<td>opt/rke2</td>
+<td>github.com/docker/docker@v25.0.15-0.20260325154711-d2dbc0547253+incompatible</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-92543.html">CVE-2026-92543</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>gobinary</td>
@@ -26761,6 +26930,19 @@ components and their vulnerabilities.</li>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code not present</td>
 <td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/hardened-flannel:v0.28.11-build20261126</td>
+<td>false</td>
+<td>Rancher Prime v2.15.3</td>
+<td>busybox</td>
+<td>busybox@1.37.0-160000.8.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25344-1.html">SUSE-SU-2026:25344-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
 </tr>
 <tr class="issue not_affected">
 <td>rancher/hardened-kubernetes:v1.34.13-rke2r1-build20261029</td>
@@ -31940,6 +32122,32 @@ components and their vulnerabilities.</li>
 <td>rancher/mirrored-cloud-provider-vsphere-csi-release-syncer:v3.8.0</td>
 <td>true</td>
 <td>Rancher Prime v2.15.3</td>
+<td>rpm-libs</td>
+<td>rpm-libs@6.1.0-3.ph5</td>
+<td></td>
+<td><a href="cve-CVE-2026-84837.html">CVE-2026-84837</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>photon</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-cloud-provider-vsphere-csi-release-syncer:v3.8.0</td>
+<td>true</td>
+<td>Rancher Prime v2.15.3</td>
+<td>rpm-libs</td>
+<td>rpm-libs@6.1.0-3.ph5</td>
+<td></td>
+<td><a href="cve-CVE-2026-84838.html">CVE-2026-84838</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>photon</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-cloud-provider-vsphere-csi-release-syncer:v3.8.0</td>
+<td>true</td>
+<td>Rancher Prime v2.15.3</td>
 <td>zlib</td>
 <td>zlib@1.3.2-1.ph5</td>
 <td></td>
@@ -36687,7 +36895,7 @@ components and their vulnerabilities.</li>
 <details class="component-section">
 <summary>Rancher logging
 <span class="component-count component-critical">3 critical</span>
-<span class="component-count component-high">44 high</span></summary>
+<span class="component-count component-high">42 high</span></summary>
 <div class="component-body">
 <div class="image-index" data-images="rancher/fluent-bit:v3.1.8_rancher.1 rancher/fluent-bit:v3.1.8_rancher.1_debug rancher/fluentd:v1.16-4.10_rancher.1 rancher/kube-logging-config-reloader:v0.0.6_rancher.1 rancher/kube-logging-logging-operator:v4.10.0_rancher.1"></div>
 <table class="cves_table">
@@ -36703,19 +36911,6 @@ components and their vulnerabilities.</li>
 <th>Status</th>
 <th class="col-justification">Justification (for status not affected)</th>
 <th>Type (language or OS)</th>
-</tr>
-<tr class="issue">
-<td>rancher/fluent-bit:v3.1.8_rancher.1_debug</td>
-<td>false</td>
-<td>Rancher Prime v2.15.3</td>
-<td>libexpat1</td>
-<td>libexpat1@2.8.5-150700.3.15.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_5921-1.html">SUSE-SU-2026:5921-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
 </tr>
 <tr class="issue">
 <td>rancher/fluentd:v1.16-4.10_rancher.1</td>
@@ -37284,19 +37479,6 @@ components and their vulnerabilities.</li>
 <td>ruby2.5-stdlib@2.5.9-150700.24.11.1</td>
 <td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-SUSE-SU-2026_5417-1.html">SUSE-SU-2026:5417-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/fluentd:v1.16-4.10_rancher.1</td>
-<td>false</td>
-<td>Rancher Prime v2.15.3</td>
-<td>libexpat1</td>
-<td>libexpat1@2.8.5-150700.3.15.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_5921-1.html">SUSE-SU-2026:5921-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -37982,6 +38164,19 @@ components and their vulnerabilities.</li>
 <td>rancher/fluent-bit:v3.1.8_rancher.1_debug</td>
 <td>false</td>
 <td>Rancher Prime v2.15.3</td>
+<td>libexpat1</td>
+<td>libexpat1@2.8.5-150700.3.15.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5921-1.html">SUSE-SU-2026:5921-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/fluent-bit:v3.1.8_rancher.1_debug</td>
+<td>false</td>
+<td>Rancher Prime v2.15.3</td>
 <td>update-alternatives</td>
 <td>update-alternatives@1.19.0.4-150000.4.7.1</td>
 <td></td>
@@ -38528,6 +38723,19 @@ components and their vulnerabilities.</li>
 <td>rancher/fluentd:v1.16-4.10_rancher.1</td>
 <td>false</td>
 <td>Rancher Prime v2.15.3</td>
+<td>libexpat1</td>
+<td>libexpat1@2.8.5-150700.3.15.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_5921-1.html">SUSE-SU-2026:5921-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/fluentd:v1.16-4.10_rancher.1</td>
+<td>false</td>
+<td>Rancher Prime v2.15.3</td>
 <td>update-alternatives</td>
 <td>update-alternatives@1.19.0.4-150000.4.7.1</td>
 <td></td>
@@ -38583,7 +38791,7 @@ components and their vulnerabilities.</li>
 <details class="component-section">
 <summary>Rancher monitoring
 <span class="component-count component-critical">0 critical</span>
-<span class="component-count component-high">75 high</span></summary>
+<span class="component-count component-high">77 high</span></summary>
 <div class="component-body">
 <div class="image-index" data-images="rancher/appco-alertmanager:0.30.0-12.16 rancher/appco-grafana:12.3.1-1.12 rancher/appco-k8s-sidecar:2.1.2-1.10 rancher/appco-kube-rbac-proxy:0.20.1-16.14 rancher/appco-kube-rbac-proxy:0.20.1-16.15 rancher/appco-kube-state-metrics:2.17.0-10.14 rancher/appco-node-exporter:1.10.2-14.3 rancher/appco-thanos:0.40.1-8.1 rancher/kuberlr-kubectl:v8.2.3 rancher/mirrored-curlimages-curl:8.20.0 rancher/mirrored-grafana-grafana-image-renderer:v5.10.1-3 rancher/mirrored-jkroepke-kube-webhook-certgen:1.7.4 rancher/mirrored-library-busybox:1.31.1 rancher/mirrored-library-busybox:1.37.0 rancher/mirrored-library-nginx:1.31.3-alpine rancher/mirrored-prometheus-adapter-prometheus-adapter:v0.12.0 rancher/mirrored-prometheus-operator-admission-webhook:v0.87.1 rancher/mirrored-prometheus-operator-prometheus-config-reloader:v0.87.1 rancher/mirrored-prometheus-operator-prometheus-operator:v0.87.1 rancher/mirrored-prometheus-prometheus:v3.8.1 rancher/pushprox:v0.1.11"></div>
 <table class="cves_table">
@@ -39493,6 +39701,32 @@ components and their vulnerabilities.</li>
 <td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-CVE-2026-92542.html">CVE-2026-92542</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/mirrored-prometheus-prometheus:v3.8.1</td>
+<td>true</td>
+<td>Rancher Prime v2.15.3</td>
+<td>bin/prometheus</td>
+<td>github.com/docker/docker@v28.5.2+incompatible</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-92543.html">CVE-2026-92543</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/mirrored-prometheus-prometheus:v3.8.1</td>
+<td>true</td>
+<td>Rancher Prime v2.15.3</td>
+<td>bin/promtool</td>
+<td>github.com/docker/docker@v28.5.2+incompatible</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-CVE-2026-92543.html">CVE-2026-92543</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>gobinary</td>
@@ -44235,7 +44469,7 @@ components and their vulnerabilities.</li>
 <details class="component-section">
 <summary>System upgrade controller
 <span class="component-count component-critical">0 critical</span>
-<span class="component-count component-high">64 high</span></summary>
+<span class="component-count component-high">63 high</span></summary>
 <div class="component-body">
 <div class="image-index" data-images="rancher/kuberlr-kubectl:v8.1.1 rancher/system-upgrade-controller:v0.20.1"></div>
 <table class="cves_table">
@@ -44875,19 +45109,6 @@ components and their vulnerabilities.</li>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>gobinary</td>
-</tr>
-<tr class="issue">
-<td>rancher/kuberlr-kubectl:v8.1.1</td>
-<td>false</td>
-<td>Rancher Prime v2.15.3</td>
-<td>busybox</td>
-<td>busybox@1.37.0-160000.6.1</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16.1.html">v2.16.1</a>:</strong> <a href="./rancher-prime-v2.16.1.html#img-rancher-kuberlr-kubectl-v9-0-5">rancher/kuberlr-kubectl:v9.0.5</a>, <a href="./rancher-prime-v2.16.1.html#img-rancher-kuberlr-kubectl-v9-0-6">rancher/kuberlr-kubectl:v9.0.6</a>, <a href="./rancher-prime-v2.16.1.html">rancher/kuberlr-kubectl:v9.0.7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
-<td><a href="cve-SUSE-SU-2026_25344-1.html">SUSE-SU-2026:25344-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
 </tr>
 <tr class="issue">
 <td>rancher/system-upgrade-controller:v0.20.1</td>
@@ -45924,6 +46145,19 @@ components and their vulnerabilities.</li>
 <td>libpcre2-8-0@10.45-160000.3.1</td>
 <td></td>
 <td><a href="cve-SUSE-SU-2026_24654-1.html">SUSE-SU-2026:24654-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/kuberlr-kubectl:v8.1.1</td>
+<td>false</td>
+<td>Rancher Prime v2.15.3</td>
+<td>busybox</td>
+<td>busybox@1.37.0-160000.6.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25344-1.html">SUSE-SU-2026:25344-1</a></td>
 <td><span class="sev sev-NONE">none</span></td>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code not in execute path</td>

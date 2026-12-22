@@ -90,19 +90,6 @@ severities).</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>rancher/hardened-flannel:v0.28.11-build20261209</td>
-<td>false</td>
-<td>RKE2 v1.36.8</td>
-<td>busybox</td>
-<td>busybox@1.37.0-160000.8.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_25344-1.html">SUSE-SU-2026:25344-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
 <td>rancher/hardened-k8s-metrics-server:v0.9.1-build20261208</td>
 <td>false</td>
 <td>RKE2 v1.36.8</td>
@@ -141,6 +128,32 @@ severities).</li>
 <td></td>
 <td>gobinary</td>
 </tr>
+<tr class="issue">
+<td>rancher/rke2-runtime:v1.36.8-rke2r1</td>
+<td>false</td>
+<td>RKE2 v1.36.8</td>
+<td>bin/crictl</td>
+<td>github.com/docker/docker@v27.1.1+incompatible</td>
+<td><div class="fix fix-available"><strong>RKE2 <a href="./rke2-v1.36-prerelease.html">v1.36 pre-release (upcoming)</a>:</strong> <span class="fix-not-shipped" title="This release ships neither this image nor a renamed one: the component was removed or replaced. Check the release notes.">image not shipped (removed or replaced)</span> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>RKE2 <a href="./rke2-v1.37.4.html">v1.37.4</a>:</strong> <a href="./rke2-v1.37.4.html#img-rancher-rke2-runtime-v1-37-4-rke2r1">rancher/rke2-runtime:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><a href="cve-CVE-2026-92543.html">CVE-2026-92543</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
+<tr class="issue">
+<td>rancher/rke2-runtime:v1.36.8-rke2r1</td>
+<td>false</td>
+<td>RKE2 v1.36.8</td>
+<td>bin/containerd</td>
+<td>github.com/docker/docker@v27.3.1+incompatible</td>
+<td><div class="fix"><strong>RKE2 <a href="./rke2-v1.36-prerelease.html">v1.36 pre-release (upcoming)</a>:</strong> <span class="fix-not-shipped" title="This release ships neither this image nor a renamed one: the component was removed or replaced. Check the release notes.">image not shipped (removed or replaced)</span> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>RKE2 <a href="./rke2-v1.37-prerelease.html">v1.37 pre-release (upcoming)</a>:</strong> <span class="fix-not-shipped" title="This release ships neither this image nor a renamed one: the component was removed or replaced. Check the release notes.">image not shipped (removed or replaced)</span> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><a href="cve-CVE-2026-92543.html">CVE-2026-92543</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>gobinary</td>
+</tr>
 <tr class="issue not_affected">
 <td>rancher/hardened-cluster-autoscaler:v1.11.0-build20261208</td>
 <td>false</td>
@@ -153,6 +166,19 @@ severities).</li>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code not present</td>
 <td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/hardened-flannel:v0.28.11-build20261209</td>
+<td>false</td>
+<td>RKE2 v1.36.8</td>
+<td>busybox</td>
+<td>busybox@1.37.0-160000.8.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25344-1.html">SUSE-SU-2026:25344-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
 </tr>
 <tr class="issue not_affected">
 <td>rancher/klipper-helm:v0.14.2-build20261207</td>
