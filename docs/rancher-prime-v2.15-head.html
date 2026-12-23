@@ -17,7 +17,7 @@ Images CVE Scans
 <button type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="theme-icon-light" aria-hidden="true">&#127769;</span><span class="theme-icon-dark" aria-hidden="true">&#9728;</span></button>
 </header>
 <main class="page-content">
-<h1>SUSE Cloud Native - Rancher Prime v2.15-head version - CVE Scans - 2026-12-22</h1>
+<h1>SUSE Cloud Native - Rancher Prime v2.15-head version - CVE Scans - 2026-12-23</h1>
 
 <section class="callout callout-collapsible">
 <h3>How to use this page</h3>
@@ -66,7 +66,7 @@ components and their vulnerabilities.</li>
 <details class="component-section" open>
 <summary>Rancher core
 <span class="component-count component-critical">0 critical</span>
-<span class="component-count component-high">71 high</span></summary>
+<span class="component-count component-high">70 high</span></summary>
 <div class="component-body">
 <div class="image-index" data-images="rancher/cluster-api-controller:v1.13.3 rancher/machine:v0.15.0-rancher145.5 rancher/mirrored-bci-micro:16.0-15.11 rancher/rancher-agent:v2.15-head rancher/rancher:v2.15-head rancher/scc-operator:v0.5.5 rancher/shell:v0.8.5 rancher/system-agent:v0.15.6-rc.1-suc"></div>
 <table class="cves_table">
@@ -992,19 +992,6 @@ components and their vulnerabilities.</li>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>gobinary</td>
-</tr>
-<tr class="issue">
-<td>rancher/shell:v0.8.5</td>
-<td>false</td>
-<td>Rancher Prime v2.15-head</td>
-<td>krb5</td>
-<td>krb5@1.21.3-160000.4.1</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16.1.html">v2.16.1</a>:</strong> <a href="./rancher-prime-v2.16.1.html#img-rancher-shell-v0-9-2">rancher/shell:v0.9.2</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
-<td><a href="cve-SUSE-SU-2026_25416-1.html">SUSE-SU-2026:25416-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
 </tr>
 <tr class="issue not_affected">
 <td>rancher/cluster-api-controller:v1.13.3</td>
@@ -2318,6 +2305,19 @@ components and their vulnerabilities.</li>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code cannot be controlled by adversary</td>
 <td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/shell:v0.8.5</td>
+<td>false</td>
+<td>Rancher Prime v2.15-head</td>
+<td>krb5</td>
+<td>krb5@1.21.3-160000.4.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25416-1.html">SUSE-SU-2026:25416-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
 </tr>
 <tr class="issue not_affected">
 <td>rancher/shell:v0.8.5</td>
@@ -15094,7 +15094,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15-head</td>
 <td>csi-snapshotter</td>
 <td>github.com/go-openapi/swag/yamlutils@v0.26.0</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-csi-snapshotter:v8.7.1-build20261208</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-85280.html">CVE-2026-85280</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -20671,7 +20671,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15-head</td>
 <td>opt/rke2</td>
 <td>github.com/pion/dtls/v3@v3.1.2</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-35-12-rke2r1">rancher/rke2-upgrade:v1.35.12-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-36-8-rke2r1">rancher/rke2-upgrade:v1.36.8-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-37-4-rke2r1">rancher/rke2-upgrade:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-135388.html">CVE-2026-135388</a></td>
 <td><span class="sev sev-CRITICAL">CRITICAL</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -20684,7 +20684,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15-head</td>
 <td>opt/rke2</td>
 <td>github.com/pion/dtls/v3@v3.1.2</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-35-12-rke2r1">rancher/rke2-upgrade:v1.35.12-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-36-8-rke2r1">rancher/rke2-upgrade:v1.36.8-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-37-4-rke2r1">rancher/rke2-upgrade:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-135389.html">CVE-2026-135389</a></td>
 <td><span class="sev sev-CRITICAL">CRITICAL</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -20697,7 +20697,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15-head</td>
 <td>opt/rke2</td>
 <td>github.com/pion/dtls/v3@v3.1.2</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-35-12-rke2r1">rancher/rke2-upgrade:v1.35.12-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-36-8-rke2r1">rancher/rke2-upgrade:v1.36.8-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-37-4-rke2r1">rancher/rke2-upgrade:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-135390.html">CVE-2026-135390</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -20710,7 +20710,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15-head</td>
 <td>opt/rke2</td>
 <td>github.com/pion/dtls/v3@v3.1.2</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-35-12-rke2r1">rancher/rke2-upgrade:v1.35.12-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-36-8-rke2r1">rancher/rke2-upgrade:v1.36.8-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-37-4-rke2r1">rancher/rke2-upgrade:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-135392.html">CVE-2026-135392</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -20905,7 +20905,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15-head</td>
 <td>opt/rke2</td>
 <td>github.com/pion/dtls/v3@v3.1.4</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-35-12-rke2r1">rancher/rke2-upgrade:v1.35.12-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-36-8-rke2r1">rancher/rke2-upgrade:v1.36.8-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-37-4-rke2r1">rancher/rke2-upgrade:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-135388.html">CVE-2026-135388</a></td>
 <td><span class="sev sev-CRITICAL">CRITICAL</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -20918,7 +20918,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15-head</td>
 <td>opt/rke2</td>
 <td>github.com/pion/dtls/v3@v3.1.4</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-35-12-rke2r1">rancher/rke2-upgrade:v1.35.12-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-36-8-rke2r1">rancher/rke2-upgrade:v1.36.8-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-37-4-rke2r1">rancher/rke2-upgrade:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-135389.html">CVE-2026-135389</a></td>
 <td><span class="sev sev-CRITICAL">CRITICAL</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -20931,7 +20931,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15-head</td>
 <td>opt/rke2</td>
 <td>github.com/pion/dtls/v3@v3.1.4</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-35-12-rke2r1">rancher/rke2-upgrade:v1.35.12-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-36-8-rke2r1">rancher/rke2-upgrade:v1.36.8-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-37-4-rke2r1">rancher/rke2-upgrade:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-135390.html">CVE-2026-135390</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -20944,7 +20944,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15-head</td>
 <td>opt/rke2</td>
 <td>github.com/pion/dtls/v3@v3.1.4</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-35-12-rke2r1">rancher/rke2-upgrade:v1.35.12-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-36-8-rke2r1">rancher/rke2-upgrade:v1.36.8-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-37-4-rke2r1">rancher/rke2-upgrade:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-135392.html">CVE-2026-135392</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21048,7 +21048,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15-head</td>
 <td>opt/rke2</td>
 <td>github.com/pion/dtls/v3@v3.1.4</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-36-8-rke2r1">rancher/rke2-upgrade:v1.36.8-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-37-4-rke2r1">rancher/rke2-upgrade:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-135388.html">CVE-2026-135388</a></td>
 <td><span class="sev sev-CRITICAL">CRITICAL</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21061,7 +21061,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15-head</td>
 <td>opt/rke2</td>
 <td>github.com/pion/dtls/v3@v3.1.4</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-36-8-rke2r1">rancher/rke2-upgrade:v1.36.8-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-37-4-rke2r1">rancher/rke2-upgrade:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-135389.html">CVE-2026-135389</a></td>
 <td><span class="sev sev-CRITICAL">CRITICAL</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21074,7 +21074,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15-head</td>
 <td>opt/rke2</td>
 <td>github.com/pion/dtls/v3@v3.1.4</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-36-8-rke2r1">rancher/rke2-upgrade:v1.36.8-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-37-4-rke2r1">rancher/rke2-upgrade:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-135390.html">CVE-2026-135390</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21087,7 +21087,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15-head</td>
 <td>opt/rke2</td>
 <td>github.com/pion/dtls/v3@v3.1.4</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-36-8-rke2r1">rancher/rke2-upgrade:v1.36.8-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-37-4-rke2r1">rancher/rke2-upgrade:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-135392.html">CVE-2026-135392</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>

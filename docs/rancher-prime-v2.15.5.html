@@ -17,7 +17,7 @@ Images CVE Scans
 <button type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="theme-icon-light" aria-hidden="true">&#127769;</span><span class="theme-icon-dark" aria-hidden="true">&#9728;</span></button>
 </header>
 <main class="page-content">
-<h1>SUSE Cloud Native - Rancher Prime v2.15.5 version - CVE Scans - 2026-12-22</h1>
+<h1>SUSE Cloud Native - Rancher Prime v2.15.5 version - CVE Scans - 2026-12-23</h1>
 
 <section class="callout callout-collapsible">
 <h3>How to use this page</h3>
@@ -66,7 +66,7 @@ components and their vulnerabilities.</li>
 <details class="component-section" open>
 <summary>Rancher core
 <span class="component-count component-critical">4 critical</span>
-<span class="component-count component-high">76 high</span></summary>
+<span class="component-count component-high">75 high</span></summary>
 <div class="component-body">
 <div class="image-index" data-images="rancher/cluster-api-controller:v1.13.3 rancher/machine:v0.15.0-rancher145.5 rancher/mirrored-bci-micro:16.0-15.11 rancher/rancher-agent:v2.15.5 rancher/rancher:v2.15.5 rancher/scc-operator:v0.5.5 rancher/shell:v0.8.5 rancher/system-agent:v0.15.5-suc"></div>
 <table class="cves_table">
@@ -1109,19 +1109,6 @@ components and their vulnerabilities.</li>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>gobinary</td>
-</tr>
-<tr class="issue">
-<td>rancher/shell:v0.8.5</td>
-<td>false</td>
-<td>Rancher Prime v2.15.5</td>
-<td>krb5</td>
-<td>krb5@1.21.3-160000.4.1</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16.1.html">v2.16.1</a>:</strong> <a href="./rancher-prime-v2.16.1.html#img-rancher-shell-v0-9-2">rancher/shell:v0.9.2</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
-<td><a href="cve-SUSE-SU-2026_25416-1.html">SUSE-SU-2026:25416-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
 </tr>
 <tr class="issue not_affected">
 <td>rancher/cluster-api-controller:v1.13.3</td>
@@ -2643,6 +2630,19 @@ components and their vulnerabilities.</li>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code cannot be controlled by adversary</td>
 <td>gobinary</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/shell:v0.8.5</td>
+<td>false</td>
+<td>Rancher Prime v2.15.5</td>
+<td>krb5</td>
+<td>krb5@1.21.3-160000.4.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25416-1.html">SUSE-SU-2026:25416-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
 </tr>
 <tr class="issue not_affected">
 <td>rancher/shell:v0.8.5</td>
@@ -15718,7 +15718,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>csi-snapshotter</td>
 <td>github.com/go-openapi/swag/yamlutils@v0.26.0</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-csi-snapshotter:v8.7.1-build20261208</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-85280.html">CVE-2026-85280</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -15783,7 +15783,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -15796,7 +15796,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>golang.org/x/net@v0.52.0</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-25680.html">CVE-2026-25680</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -15809,7 +15809,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-33811.html">CVE-2026-33811</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -15822,7 +15822,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>golang.org/x/net@v0.52.0</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-33814.html">CVE-2026-33814</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -15835,7 +15835,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-33814.html">CVE-2026-33814</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -15848,7 +15848,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-33818.html">CVE-2026-33818</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -15861,7 +15861,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-39820.html">CVE-2026-39820</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -15874,7 +15874,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>golang.org/x/net@v0.52.0</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -15887,7 +15887,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -15900,7 +15900,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-39822.html">CVE-2026-39822</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -15913,7 +15913,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-39836.html">CVE-2026-39836</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -15926,7 +15926,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-42499.html">CVE-2026-42499</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -15939,7 +15939,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>golang.org/x/text@v0.35.0</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -15952,7 +15952,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-56853.html">CVE-2026-56853</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -15965,7 +15965,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-56859.html">CVE-2026-56859</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -15978,7 +15978,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-56862.html">CVE-2026-56862</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -15991,7 +15991,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-56866.html">CVE-2026-56866</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -16004,7 +16004,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>golang.org/x/net@v0.52.0</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -16017,7 +16017,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -16030,7 +16030,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>golang.org/x/net@v0.52.0</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -16043,7 +16043,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -16056,7 +16056,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -16069,7 +16069,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>golang.org/x/net@v0.52.0</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -16082,7 +16082,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -16108,7 +16108,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-94440.html">CVE-2026-94440</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -16121,7 +16121,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>kube-webhook-certgen</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime7">rancher/kube-webhook-certgen:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-kube-webhook-certgen-v1-15-2-prime8">rancher/kube-webhook-certgen:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-97031.html">CVE-2026-97031</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -17109,7 +17109,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>glibc</td>
 <td>glibc@2.34-290.el9_9</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-hardened-calico-node-v3-33-1-build20261130">rancher/hardened-calico-node:v3.33.1-build20261130</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-calico-node:v3.33.1-build20261209</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-146838.html">CVE-2026-146838</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -17122,7 +17122,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>glibc-common</td>
 <td>glibc-common@2.34-290.el9_9</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-hardened-calico-node-v3-33-1-build20261130">rancher/hardened-calico-node:v3.33.1-build20261130</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-calico-node:v3.33.1-build20261209</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-146838.html">CVE-2026-146838</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -17135,7 +17135,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>glibc-minimal-langpack</td>
 <td>glibc-minimal-langpack@2.34-290.el9_9</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-hardened-calico-node-v3-33-1-build20261130">rancher/hardened-calico-node:v3.33.1-build20261130</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-calico-node:v3.33.1-build20261209</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-146838.html">CVE-2026-146838</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -18500,7 +18500,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>bin/vsphere-cloud-controller-manager</td>
 <td>stdlib@v1.26.0</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261130</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261208</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -18604,7 +18604,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>bin/vsphere-cloud-controller-manager</td>
 <td>stdlib@v1.26.0</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261130</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261208</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-56866.html">CVE-2026-56866</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -18617,7 +18617,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>bin/vsphere-cloud-controller-manager</td>
 <td>golang.org/x/net@v0.53.0</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261130</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261208</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -18630,7 +18630,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>bin/vsphere-cloud-controller-manager</td>
 <td>stdlib@v1.26.0</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261130</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261208</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -18643,7 +18643,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>bin/vsphere-cloud-controller-manager</td>
 <td>golang.org/x/net@v0.53.0</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261130</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261208</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -18656,7 +18656,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>bin/vsphere-cloud-controller-manager</td>
 <td>stdlib@v1.26.0</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261130</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261208</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -18669,7 +18669,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>bin/vsphere-cloud-controller-manager</td>
 <td>stdlib@v1.26.0</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261130</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261208</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -18682,7 +18682,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>bin/vsphere-cloud-controller-manager</td>
 <td>golang.org/x/net@v0.53.0</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261130</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261208</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -18695,7 +18695,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>bin/vsphere-cloud-controller-manager</td>
 <td>stdlib@v1.26.0</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261130</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261208</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -18708,7 +18708,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>bin/vsphere-cloud-controller-manager</td>
 <td>google.golang.org/grpc@v1.79.3</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261130</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261208</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-84304.html">CVE-2026-84304</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -18721,7 +18721,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>bin/vsphere-cloud-controller-manager</td>
 <td>google.golang.org/grpc@v1.79.3</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261130</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261208</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-84445.html">CVE-2026-84445</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -18734,7 +18734,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>bin/vsphere-cloud-controller-manager</td>
 <td>stdlib@v1.26.0</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261130</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261208</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-94440.html">CVE-2026-94440</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -18747,7 +18747,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>bin/vsphere-cloud-controller-manager</td>
 <td>stdlib@v1.26.0</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261130</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html">rancher/hardened-cloud-provider-vsphere:v1.36.0-build20261126</a> (renamed image) <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html">rancher/hardened-cloud-provider-vsphere:v1.37.0-build20261208</a> (renamed image) <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-97031.html">CVE-2026-97031</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -20970,7 +20970,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>dbg</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -20983,7 +20983,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>nginx-ingress-controller</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -20996,7 +20996,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>wait-shutdown</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-111943.html">CVE-2026-111943</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21009,7 +21009,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>nginx-ingress-controller</td>
 <td>golang.org/x/net@v0.52.0</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-33814.html">CVE-2026-33814</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21022,7 +21022,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>dbg</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-33818.html">CVE-2026-33818</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21035,7 +21035,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>nginx-ingress-controller</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-33818.html">CVE-2026-33818</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21048,7 +21048,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>wait-shutdown</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-33818.html">CVE-2026-33818</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21061,7 +21061,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>nginx-ingress-controller</td>
 <td>golang.org/x/net@v0.52.0</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21074,7 +21074,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>dbg</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21087,7 +21087,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>nginx-ingress-controller</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21100,7 +21100,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>wait-shutdown</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-39821.html">CVE-2026-39821</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21113,7 +21113,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>nginx-ingress-controller</td>
 <td>golang.org/x/text@v0.35.0</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21126,7 +21126,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>dbg</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-56853.html">CVE-2026-56853</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21139,7 +21139,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>nginx-ingress-controller</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-56853.html">CVE-2026-56853</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21152,7 +21152,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>wait-shutdown</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-56853.html">CVE-2026-56853</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21165,7 +21165,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>dbg</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-56859.html">CVE-2026-56859</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21178,7 +21178,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>nginx-ingress-controller</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-56859.html">CVE-2026-56859</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21191,7 +21191,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>wait-shutdown</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-56859.html">CVE-2026-56859</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21204,7 +21204,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>dbg</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-56862.html">CVE-2026-56862</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21217,7 +21217,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>nginx-ingress-controller</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-56862.html">CVE-2026-56862</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21230,7 +21230,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>wait-shutdown</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-56862.html">CVE-2026-56862</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21243,7 +21243,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>dbg</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-56866.html">CVE-2026-56866</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21256,7 +21256,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>nginx-ingress-controller</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-56866.html">CVE-2026-56866</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21269,7 +21269,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>wait-shutdown</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-56866.html">CVE-2026-56866</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21282,7 +21282,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>nginx-ingress-controller</td>
 <td>golang.org/x/net@v0.52.0</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21295,7 +21295,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>dbg</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21308,7 +21308,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>nginx-ingress-controller</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21321,7 +21321,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>wait-shutdown</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78659.html">CVE-2026-78659</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21334,7 +21334,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>nginx-ingress-controller</td>
 <td>golang.org/x/net@v0.52.0</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21347,7 +21347,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>dbg</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21360,7 +21360,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>nginx-ingress-controller</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21373,7 +21373,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>wait-shutdown</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78660.html">CVE-2026-78660</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21386,7 +21386,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>dbg</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21399,7 +21399,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>nginx-ingress-controller</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21412,7 +21412,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>wait-shutdown</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21425,7 +21425,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>nginx-ingress-controller</td>
 <td>golang.org/x/net@v0.52.0</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21438,7 +21438,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>dbg</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21451,7 +21451,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>nginx-ingress-controller</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21464,7 +21464,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>wait-shutdown</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-78669.html">CVE-2026-78669</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21477,7 +21477,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>nginx-ingress-controller</td>
 <td>github.com/go-openapi/swag/yamlutils@v0.25.5</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-85280.html">CVE-2026-85280</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21490,7 +21490,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>dbg</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-94440.html">CVE-2026-94440</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21503,7 +21503,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>nginx-ingress-controller</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-94440.html">CVE-2026-94440</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21516,7 +21516,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>wait-shutdown</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-94440.html">CVE-2026-94440</a></td>
 <td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21529,7 +21529,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>dbg</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-97031.html">CVE-2026-97031</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21542,7 +21542,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>nginx-ingress-controller</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-97031.html">CVE-2026-97031</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21555,7 +21555,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>wait-shutdown</td>
 <td>stdlib@v1.26.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-97031.html">CVE-2026-97031</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21568,7 +21568,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>glibc</td>
 <td>glibc@2.40-160000.3.1</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-SUSE-SU-2026_21807-1.html">SUSE-SU-2026:21807-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21581,7 +21581,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>xz</td>
 <td>xz@5.8.1-160000.2.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-SUSE-SU-2026_21848-1.html">SUSE-SU-2026:21848-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21594,7 +21594,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>libsqlite3-0</td>
 <td>libsqlite3-0@3.50.4-160000.1.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-SUSE-SU-2026_22166-1.html">SUSE-SU-2026:22166-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21607,7 +21607,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>libsolv-tools-base</td>
 <td>libsolv-tools-base@0.7.35-160000.1.1</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-SUSE-SU-2026_22172-1.html">SUSE-SU-2026:22172-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21620,7 +21620,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>libopenssl-3-fips-provider</td>
 <td>libopenssl-3-fips-provider@3.5.0-160000.6.1</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-SUSE-SU-2026_22315-1.html">SUSE-SU-2026:22315-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21633,7 +21633,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>libopenssl3</td>
 <td>libopenssl3@3.5.0-160000.6.1</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-SUSE-SU-2026_22315-1.html">SUSE-SU-2026:22315-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21646,7 +21646,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>openssl-3</td>
 <td>openssl-3@3.5.0-160000.6.1</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-SUSE-SU-2026_22315-1.html">SUSE-SU-2026:22315-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21659,7 +21659,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>libxml2-tools</td>
 <td>libxml2-tools@2.13.8-160000.4.1</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-SUSE-SU-2026_22636-1.html">SUSE-SU-2026:22636-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21672,7 +21672,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>libcares2</td>
 <td>libcares2@1.34.5-160000.2.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-SUSE-SU-2026_23597-1.html">SUSE-SU-2026:23597-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21685,7 +21685,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>libmount1</td>
 <td>libmount1@2.41.1-160000.2.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-SUSE-SU-2026_23861-1.html">SUSE-SU-2026:23861-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21698,7 +21698,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>libsmartcols1</td>
 <td>libsmartcols1@2.41.1-160000.2.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-SUSE-SU-2026_23861-1.html">SUSE-SU-2026:23861-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21711,7 +21711,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>libmount1</td>
 <td>libmount1@2.41.1-160000.2.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-SUSE-SU-2026_23870-1.html">SUSE-SU-2026:23870-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21724,7 +21724,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>libsmartcols1</td>
 <td>libsmartcols1@2.41.1-160000.2.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-SUSE-SU-2026_23870-1.html">SUSE-SU-2026:23870-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21737,7 +21737,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>libpcre2-8-0</td>
 <td>libpcre2-8-0@10.45-160000.2.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-SUSE-SU-2026_23906-1.html">SUSE-SU-2026:23906-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21750,7 +21750,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>glibc</td>
 <td>glibc@2.40-160000.3.1</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-SUSE-SU-2026_23934-1.html">SUSE-SU-2026:23934-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -21763,7 +21763,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>libpcre2-8-0</td>
 <td>libpcre2-8-0@10.45-160000.2.2</td>
-<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.15-head.html">v2.15-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.15-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime7">rancher/nginx-ingress-controller:v1.15.2-prime7</a> <span class="fix-kind fix-kind-patch">patch upgrade</span><details class="fix-more"><summary>1 more release line</summary><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-nginx-ingress-controller-v1-15-2-prime8">rancher/nginx-ingress-controller:v1.15.2-prime8</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-SUSE-SU-2026_24654-1.html">SUSE-SU-2026:24654-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -22192,7 +22192,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>opt/rke2</td>
 <td>github.com/pion/dtls/v3@v3.1.2</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-35-12-rke2r1">rancher/rke2-upgrade:v1.35.12-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-36-8-rke2r1">rancher/rke2-upgrade:v1.36.8-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-37-4-rke2r1">rancher/rke2-upgrade:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-135388.html">CVE-2026-135388</a></td>
 <td><span class="sev sev-CRITICAL">CRITICAL</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -22205,7 +22205,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>opt/rke2</td>
 <td>github.com/pion/dtls/v3@v3.1.2</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-35-12-rke2r1">rancher/rke2-upgrade:v1.35.12-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-36-8-rke2r1">rancher/rke2-upgrade:v1.36.8-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-37-4-rke2r1">rancher/rke2-upgrade:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-135389.html">CVE-2026-135389</a></td>
 <td><span class="sev sev-CRITICAL">CRITICAL</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -22218,7 +22218,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>opt/rke2</td>
 <td>github.com/pion/dtls/v3@v3.1.2</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-35-12-rke2r1">rancher/rke2-upgrade:v1.35.12-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-36-8-rke2r1">rancher/rke2-upgrade:v1.36.8-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-37-4-rke2r1">rancher/rke2-upgrade:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-135390.html">CVE-2026-135390</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -22231,7 +22231,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>opt/rke2</td>
 <td>github.com/pion/dtls/v3@v3.1.2</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-35-12-rke2r1">rancher/rke2-upgrade:v1.35.12-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-36-8-rke2r1">rancher/rke2-upgrade:v1.36.8-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-37-4-rke2r1">rancher/rke2-upgrade:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-135392.html">CVE-2026-135392</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -22426,7 +22426,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>opt/rke2</td>
 <td>github.com/pion/dtls/v3@v3.1.4</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-35-12-rke2r1">rancher/rke2-upgrade:v1.35.12-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-36-8-rke2r1">rancher/rke2-upgrade:v1.36.8-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-37-4-rke2r1">rancher/rke2-upgrade:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-135388.html">CVE-2026-135388</a></td>
 <td><span class="sev sev-CRITICAL">CRITICAL</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -22439,7 +22439,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>opt/rke2</td>
 <td>github.com/pion/dtls/v3@v3.1.4</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-35-12-rke2r1">rancher/rke2-upgrade:v1.35.12-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-36-8-rke2r1">rancher/rke2-upgrade:v1.36.8-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-37-4-rke2r1">rancher/rke2-upgrade:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-135389.html">CVE-2026-135389</a></td>
 <td><span class="sev sev-CRITICAL">CRITICAL</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -22452,7 +22452,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>opt/rke2</td>
 <td>github.com/pion/dtls/v3@v3.1.4</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-35-12-rke2r1">rancher/rke2-upgrade:v1.35.12-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-36-8-rke2r1">rancher/rke2-upgrade:v1.36.8-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-37-4-rke2r1">rancher/rke2-upgrade:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-135390.html">CVE-2026-135390</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -22465,7 +22465,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>opt/rke2</td>
 <td>github.com/pion/dtls/v3@v3.1.4</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-35-12-rke2r1">rancher/rke2-upgrade:v1.35.12-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-36-8-rke2r1">rancher/rke2-upgrade:v1.36.8-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-37-4-rke2r1">rancher/rke2-upgrade:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-135392.html">CVE-2026-135392</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -22569,7 +22569,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>opt/rke2</td>
 <td>github.com/pion/dtls/v3@v3.1.4</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-36-8-rke2r1">rancher/rke2-upgrade:v1.36.8-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-37-4-rke2r1">rancher/rke2-upgrade:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-135388.html">CVE-2026-135388</a></td>
 <td><span class="sev sev-CRITICAL">CRITICAL</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -22582,7 +22582,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>opt/rke2</td>
 <td>github.com/pion/dtls/v3@v3.1.4</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-36-8-rke2r1">rancher/rke2-upgrade:v1.36.8-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-37-4-rke2r1">rancher/rke2-upgrade:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-135389.html">CVE-2026-135389</a></td>
 <td><span class="sev sev-CRITICAL">CRITICAL</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -22595,7 +22595,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>opt/rke2</td>
 <td>github.com/pion/dtls/v3@v3.1.4</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-36-8-rke2r1">rancher/rke2-upgrade:v1.36.8-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-37-4-rke2r1">rancher/rke2-upgrade:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-135390.html">CVE-2026-135390</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -22608,7 +22608,7 @@ components and their vulnerabilities.</li>
 <td>Rancher Prime v2.15.5</td>
 <td>opt/rke2</td>
 <td>github.com/pion/dtls/v3@v3.1.4</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>Rancher Prime <a href="./rancher-prime-v2.16-head.html">v2.16-head (upcoming)</a>:</strong> <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-36-8-rke2r1">rancher/rke2-upgrade:v1.36.8-rke2r1</a>, <a href="./rancher-prime-v2.16-head.html#img-rancher-rke2-upgrade-v1-37-4-rke2r1">rancher/rke2-upgrade:v1.37.4-rke2r1</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-135392.html">CVE-2026-135392</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
