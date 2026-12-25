@@ -1,7 +1,6 @@
 image,release,package_name,package_version,type,vulnerability_id,severity,url,target,mirrored,status,justification,fix_status,fixed_in_release,fixed_in_image,all_fixes
-quay.io/stackstate/http-header-injector-proxy:1.39.6-so12,observability-agent/v1.9-dev,glibc,2.38-150600.14.64.1,sles,SUSE-SU-2026:6190-1,HIGH,,quay.io/stackstate/http-header-injector-proxy:1.39.6-so12 (sles 15.7),false,affected,,no_fix,,,
-quay.io/stackstate/stackstate-k8s-agent:dfe7c996,observability-agent/v1.9-dev,orjson,3.11.7,python-pkg,CVE-2026-111182,HIGH,https://avd.aquasec.com/nvd/cve-2026-111182,Python,false,affected,,no_fix,,,
-quay.io/stackstate/stackstate-k8s-agent:dfe7c996,observability-agent/v1.9-dev,orjson,3.11.7,python-pkg,CVE-2026-120506,CRITICAL,https://avd.aquasec.com/nvd/cve-2026-120506,Python,false,affected,,no_fix,,,
-quay.io/stackstate/stackstate-k8s-agent:dfe7c996,observability-agent/v1.9-dev,zeep,3.4.0,python-pkg,CVE-2026-150361,HIGH,https://avd.aquasec.com/nvd/cve-2026-150361,Python,false,affected,,no_fix,,,
-quay.io/stackstate/stackstate-k8s-agent:dfe7c996,observability-agent/v1.9-dev,glibc,2.38-150600.14.64.1,sles,SUSE-SU-2026:6190-1,HIGH,,quay.io/stackstate/stackstate-k8s-agent:dfe7c996 (sles 15.7),false,affected,,no_fix,,,
-quay.io/stackstate/stackstate-k8s-cluster-agent:dfe7c996,observability-agent/v1.9-dev,glibc,2.38-150600.14.64.1,sles,SUSE-SU-2026:6190-1,HIGH,,quay.io/stackstate/stackstate-k8s-cluster-agent:dfe7c996 (sles 15.7),false,affected,,no_fix,,,
+quay.io/stackstate/stackstate-k8s-agent:69ca9df4,observability-agent/v1.9-dev,orjson,3.11.7,python-pkg,CVE-2026-111182,HIGH,https://avd.aquasec.com/nvd/cve-2026-111182,Python,false,affected,,no_fix,,,
+quay.io/stackstate/stackstate-k8s-agent:69ca9df4,observability-agent/v1.9-dev,orjson,3.11.7,python-pkg,CVE-2026-120506,CRITICAL,https://avd.aquasec.com/nvd/cve-2026-120506,Python,false,affected,,no_fix,,,
+quay.io/stackstate/stackstate-k8s-agent:69ca9df4,observability-agent/v1.9-dev,zeep,3.4.0,python-pkg,CVE-2026-150361,HIGH,https://avd.aquasec.com/nvd/cve-2026-150361,Python,false,affected,,no_fix,,,
+quay.io/stackstate/stackstate-k8s-agent:69ca9df4,observability-agent/v1.9-dev,glibc,2.38-150600.14.64.1,sles,SUSE-SU-2026:6190-1,HIGH,,quay.io/stackstate/stackstate-k8s-agent:69ca9df4 (sles 15.7),false,affected,,no_fix,,,
+quay.io/stackstate/stackstate-k8s-cluster-agent:69ca9df4,observability-agent/v1.9-dev,glibc,2.38-150600.14.64.1,sles,SUSE-SU-2026:6190-1,HIGH,,quay.io/stackstate/stackstate-k8s-cluster-agent:69ca9df4 (sles 15.7),false,affected,,no_fix,,,
