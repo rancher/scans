@@ -17,7 +17,7 @@ Images CVE Scans
 <button type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="theme-icon-light" aria-hidden="true">&#127769;</span><span class="theme-icon-dark" aria-hidden="true">&#9728;</span></button>
 </header>
 <main class="page-content">
-<h1>SUSE Cloud Native - Rancher v2.17-head version - CVE Scans - 2026-12-25</h1>
+<h1>SUSE Cloud Native - Rancher v2.17-head version - CVE Scans - 2026-12-27</h1>
 
 <section class="callout callout-collapsible">
 <h3>How to use this page</h3>
@@ -66,7 +66,7 @@ components and their vulnerabilities.</li>
 <details class="component-section" open>
 <summary>Rancher core
 <span class="component-count component-critical">0 critical</span>
-<span class="component-count component-high">6 high</span></summary>
+<span class="component-count component-high">8 high</span></summary>
 <div class="component-body">
 <div class="image-index" data-images="rancher/cluster-api-controller:v1.14.4_turtles.3 rancher/machine:v0.15.0-rancher147-rc.1 rancher/rancher-agent:v2.17-head rancher/rancher-assets:v2.16-20261211T1602Z-dev rancher/rancher-server:v2.17-head rancher/scc-operator:v0.5.5 rancher/shell:v0.9.1-rc.2 rancher/system-agent:v0.17.0-rc.2-suc"></div>
 <table class="cves_table">
@@ -82,19 +82,6 @@ components and their vulnerabilities.</li>
 <th>Status</th>
 <th class="col-justification">Justification (for status not affected)</th>
 <th>Type (language or OS)</th>
-</tr>
-<tr class="issue">
-<td>rancher/machine:v0.15.0-rancher147-rc.1</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>glibc</td>
-<td>glibc@2.38-150600.14.61.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
 </tr>
 <tr class="issue">
 <td>rancher/shell:v0.9.1-rc.2</td>
@@ -123,39 +110,78 @@ components and their vulnerabilities.</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>rancher/shell:v0.9.1-rc.2</td>
+<td>rancher/system-agent:v0.17.0-rc.2-suc</td>
 <td>false</td>
 <td>Rancher v2.17-head</td>
-<td>libbrotlicommon1</td>
-<td>libbrotlicommon1@1.1.0-160000.2.2</td>
+<td>libopenssl-3-fips-provider</td>
+<td>libopenssl-3-fips-provider@3.5.0-160100.3.2</td>
 <td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_24601-1.html">SUSE-SU-2026:24601-1</a></td>
+<td><a href="cve-SUSE-SU-2026_25710-1.html">SUSE-SU-2026:25710-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>sles</td>
 </tr>
 <tr class="issue">
-<td>rancher/shell:v0.9.1-rc.2</td>
+<td>rancher/system-agent:v0.17.0-rc.2-suc</td>
 <td>false</td>
 <td>Rancher v2.17-head</td>
-<td>libbrotlidec1</td>
-<td>libbrotlidec1@1.1.0-160000.2.2</td>
+<td>libopenssl3</td>
+<td>libopenssl3@3.5.0-160100.3.2</td>
 <td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_24601-1.html">SUSE-SU-2026:24601-1</a></td>
+<td><a href="cve-SUSE-SU-2026_25710-1.html">SUSE-SU-2026:25710-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>sles</td>
 </tr>
 <tr class="issue">
-<td>rancher/shell:v0.9.1-rc.2</td>
+<td>rancher/system-agent:v0.17.0-rc.2-suc</td>
 <td>false</td>
 <td>Rancher v2.17-head</td>
-<td>busybox</td>
-<td>busybox@1.37.0-160000.8.1</td>
+<td>openssl-3</td>
+<td>openssl-3@3.5.0-160100.3.2</td>
 <td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_25344-1.html">SUSE-SU-2026:25344-1</a></td>
+<td><a href="cve-SUSE-SU-2026_25710-1.html">SUSE-SU-2026:25710-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/system-agent:v0.17.0-rc.2-suc</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>libopenssl-3-fips-provider</td>
+<td>libopenssl-3-fips-provider@3.5.0-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25808-1.html">SUSE-SU-2026:25808-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/system-agent:v0.17.0-rc.2-suc</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>libopenssl3</td>
+<td>libopenssl3@3.5.0-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25808-1.html">SUSE-SU-2026:25808-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/system-agent:v0.17.0-rc.2-suc</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>openssl-3</td>
+<td>openssl-3@3.5.0-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25808-1.html">SUSE-SU-2026:25808-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -331,6 +357,32 @@ components and their vulnerabilities.</li>
 <td>sles</td>
 </tr>
 <tr class="issue not_affected">
+<td>rancher/machine:v0.15.0-rancher147-rc.1</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.61.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/machine:v0.15.0-rancher147-rc.1</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>krb5</td>
+<td>krb5@1.20.1-150600.11.26.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6254-1.html">SUSE-SU-2026:6254-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
 <td>rancher/rancher-assets:v2.16-20261211T1602Z-dev</td>
 <td>false</td>
 <td>Rancher v2.17-head</td>
@@ -412,10 +464,49 @@ components and their vulnerabilities.</li>
 <td>rancher/shell:v0.9.1-rc.2</td>
 <td>false</td>
 <td>Rancher v2.17-head</td>
+<td>libbrotlicommon1</td>
+<td>libbrotlicommon1@1.1.0-160000.2.2</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_24601-1.html">SUSE-SU-2026:24601-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/shell:v0.9.1-rc.2</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>libbrotlidec1</td>
+<td>libbrotlidec1@1.1.0-160000.2.2</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_24601-1.html">SUSE-SU-2026:24601-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/shell:v0.9.1-rc.2</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
 <td>libpcre2-8-0</td>
 <td>libpcre2-8-0@10.45-160000.4.1</td>
 <td></td>
 <td><a href="cve-SUSE-SU-2026_24654-1.html">SUSE-SU-2026:24654-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/shell:v0.9.1-rc.2</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>busybox</td>
+<td>busybox@1.37.0-160000.8.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25344-1.html">SUSE-SU-2026:25344-1</a></td>
 <td><span class="sev sev-NONE">none</span></td>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code not in execute path</td>
@@ -529,7 +620,7 @@ components and their vulnerabilities.</li>
 <details class="component-section">
 <summary>Harvester rke2 chart
 <span class="component-count component-critical">0 critical</span>
-<span class="component-count component-high">118 high</span></summary>
+<span class="component-count component-high">120 high</span></summary>
 <div class="component-body">
 <div class="image-index" data-images="rancher/harvester-cloud-provider:v0.2.10 rancher/harvester-csi-driver:v0.2.12 rancher/mirrored-kube-vip-kube-vip-iptables:v1.2.4 rancher/mirrored-longhornio-csi-attacher:v4.11.0-20260428 rancher/mirrored-longhornio-csi-node-driver-registrar:v2.16.0-20260428 rancher/mirrored-longhornio-csi-provisioner:v5.3.0-20260428 rancher/mirrored-longhornio-csi-resizer:v2.1.0-20260428 rancher/mirrored-longhornio-csi-snapshotter:v8.5.0-20260428"></div>
 <table class="cves_table">
@@ -554,6 +645,32 @@ components and their vulnerabilities.</li>
 <td>glibc@2.40-160100.3.1</td>
 <td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-SUSE-SU-2026_24741-1.html">SUSE-SU-2026:24741-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/harvester-cloud-provider:v0.2.10</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>rpm</td>
+<td>rpm@4.20.1-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25712-1.html">SUSE-SU-2026:25712-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/harvester-cloud-provider:v0.2.10</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>rpm</td>
+<td>rpm@4.20.1-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25809-1.html">SUSE-SU-2026:25809-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -4581,7 +4698,7 @@ components and their vulnerabilities.</li>
 <details class="component-section">
 <summary>Longhorn
 <span class="component-count component-critical">0 critical</span>
-<span class="component-count component-high">30 high</span></summary>
+<span class="component-count component-high">12 high</span></summary>
 <div class="component-body">
 <div class="image-index" data-images="rancher/mirrored-longhornio-backing-image-manager:v1.12.2 rancher/mirrored-longhornio-csi-attacher:v4.13.0-20261028 rancher/mirrored-longhornio-csi-node-driver-registrar:v2.18.0-20261028 rancher/mirrored-longhornio-csi-provisioner:v5.3.0-20261028 rancher/mirrored-longhornio-csi-resizer:v2.3.0-20261028 rancher/mirrored-longhornio-csi-snapshotter:v8.7.0-20261028 rancher/mirrored-longhornio-livenessprobe:v2.20.0-20261028 rancher/mirrored-longhornio-longhorn-engine:v1.12.2 rancher/mirrored-longhornio-longhorn-instance-manager:v1.12.2 rancher/mirrored-longhornio-longhorn-manager:v1.12.2 rancher/mirrored-longhornio-longhorn-share-manager:v1.12.2 rancher/mirrored-longhornio-longhorn-ui:v1.12.2 rancher/mirrored-longhornio-support-bundle-kit:v1.0.5"></div>
 <table class="cves_table">
@@ -4625,19 +4742,6 @@ components and their vulnerabilities.</li>
 <td>sles</td>
 </tr>
 <tr class="issue">
-<td>rancher/mirrored-longhornio-backing-image-manager:v1.12.2</td>
-<td>true</td>
-<td>Rancher v2.17-head</td>
-<td>glibc</td>
-<td>glibc@2.38-150600.14.61.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
 <td>rancher/mirrored-longhornio-longhorn-engine:v1.12.2</td>
 <td>true</td>
 <td>Rancher v2.17-head</td>
@@ -4664,19 +4768,6 @@ components and their vulnerabilities.</li>
 <td>sles</td>
 </tr>
 <tr class="issue">
-<td>rancher/mirrored-longhornio-longhorn-engine:v1.12.2</td>
-<td>true</td>
-<td>Rancher v2.17-head</td>
-<td>glibc</td>
-<td>glibc@2.38-150600.14.61.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
 <td>rancher/mirrored-longhornio-longhorn-instance-manager:v1.12.2</td>
 <td>true</td>
 <td>Rancher v2.17-head</td>
@@ -4697,45 +4788,6 @@ components and their vulnerabilities.</li>
 <td>libopenssl1_1@1.1.1w-150700.11.30.1</td>
 <td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-SUSE-SU-2026_5172-1.html">SUSE-SU-2026:5172-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/mirrored-longhornio-longhorn-instance-manager:v1.12.2</td>
-<td>true</td>
-<td>Rancher v2.17-head</td>
-<td>glibc</td>
-<td>glibc@2.38-150600.14.61.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/mirrored-longhornio-longhorn-instance-manager:v1.12.2</td>
-<td>true</td>
-<td>Rancher v2.17-head</td>
-<td>libpython3_11-1_0</td>
-<td>libpython3_11-1_0@3.11.17-150600.3.74.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6197-1.html">SUSE-SU-2026:6197-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/mirrored-longhornio-longhorn-instance-manager:v1.12.2</td>
-<td>true</td>
-<td>Rancher v2.17-head</td>
-<td>python311-base</td>
-<td>python311-base@3.11.17-150600.3.74.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6197-1.html">SUSE-SU-2026:6197-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -4781,71 +4833,6 @@ components and their vulnerabilities.</li>
 <td>sles</td>
 </tr>
 <tr class="issue">
-<td>rancher/mirrored-longhornio-longhorn-manager:v1.12.2</td>
-<td>true</td>
-<td>Rancher v2.17-head</td>
-<td>glibc</td>
-<td>glibc@2.38-150600.14.61.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/mirrored-longhornio-longhorn-share-manager:v1.12.2</td>
-<td>true</td>
-<td>Rancher v2.17-head</td>
-<td>libsubid5</td>
-<td>libsubid5@4.17.2-150600.17.24.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/mirrored-longhornio-longhorn-share-manager:v1.12.2</td>
-<td>true</td>
-<td>Rancher v2.17-head</td>
-<td>login_defs</td>
-<td>login_defs@4.17.2-150600.17.24.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/mirrored-longhornio-longhorn-share-manager:v1.12.2</td>
-<td>true</td>
-<td>Rancher v2.17-head</td>
-<td>shadow</td>
-<td>shadow@4.17.2-150600.17.24.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/mirrored-longhornio-longhorn-share-manager:v1.12.2</td>
-<td>true</td>
-<td>Rancher v2.17-head</td>
-<td>glibc</td>
-<td>glibc@2.38-150600.14.61.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
 <td>rancher/mirrored-longhornio-longhorn-ui:v1.12.2</td>
 <td>true</td>
 <td>Rancher v2.17-head</td>
@@ -4872,58 +4859,6 @@ components and their vulnerabilities.</li>
 <td>sles</td>
 </tr>
 <tr class="issue">
-<td>rancher/mirrored-longhornio-longhorn-ui:v1.12.2</td>
-<td>true</td>
-<td>Rancher v2.17-head</td>
-<td>libsubid5</td>
-<td>libsubid5@4.17.2-150600.17.24.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/mirrored-longhornio-longhorn-ui:v1.12.2</td>
-<td>true</td>
-<td>Rancher v2.17-head</td>
-<td>login_defs</td>
-<td>login_defs@4.17.2-150600.17.24.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/mirrored-longhornio-longhorn-ui:v1.12.2</td>
-<td>true</td>
-<td>Rancher v2.17-head</td>
-<td>shadow</td>
-<td>shadow@4.17.2-150600.17.24.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/mirrored-longhornio-longhorn-ui:v1.12.2</td>
-<td>true</td>
-<td>Rancher v2.17-head</td>
-<td>glibc</td>
-<td>glibc@2.38-150600.14.61.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
 <td>rancher/mirrored-longhornio-support-bundle-kit:v1.0.5</td>
 <td>true</td>
 <td>Rancher v2.17-head</td>
@@ -4931,58 +4866,6 @@ components and their vulnerabilities.</li>
 <td>libbrotlidec1@1.0.7-150200.3.5.1</td>
 <td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-SUSE-SU-2026_4945-1.html">SUSE-SU-2026:4945-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/mirrored-longhornio-support-bundle-kit:v1.0.5</td>
-<td>true</td>
-<td>Rancher v2.17-head</td>
-<td>libsubid5</td>
-<td>libsubid5@4.17.2-150600.17.24.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/mirrored-longhornio-support-bundle-kit:v1.0.5</td>
-<td>true</td>
-<td>Rancher v2.17-head</td>
-<td>login_defs</td>
-<td>login_defs@4.17.2-150600.17.24.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/mirrored-longhornio-support-bundle-kit:v1.0.5</td>
-<td>true</td>
-<td>Rancher v2.17-head</td>
-<td>shadow</td>
-<td>shadow@4.17.2-150600.17.24.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/mirrored-longhornio-support-bundle-kit:v1.0.5</td>
-<td>true</td>
-<td>Rancher v2.17-head</td>
-<td>glibc</td>
-<td>glibc@2.38-150600.14.61.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -5369,6 +5252,19 @@ components and their vulnerabilities.</li>
 <td>rancher/mirrored-longhornio-backing-image-manager:v1.12.2</td>
 <td>true</td>
 <td>Rancher v2.17-head</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.61.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code cannot be controlled by adversary</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-backing-image-manager:v1.12.2</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
 <td>libpython3_6m1_0</td>
 <td>libpython3_6m1_0@3.6.15-150300.10.129.1</td>
 <td></td>
@@ -5386,6 +5282,19 @@ components and their vulnerabilities.</li>
 <td>python3-base@3.6.15-150300.10.129.1</td>
 <td></td>
 <td><a href="cve-SUSE-SU-2026_6217-1.html">SUSE-SU-2026:6217-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-backing-image-manager:v1.12.2</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
+<td>krb5</td>
+<td>krb5@1.20.1-150600.11.19.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6254-1.html">SUSE-SU-2026:6254-1</a></td>
 <td><span class="sev sev-NONE">none</span></td>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code not in execute path</td>
@@ -5811,6 +5720,19 @@ components and their vulnerabilities.</li>
 <td>rancher/mirrored-longhornio-longhorn-engine:v1.12.2</td>
 <td>true</td>
 <td>Rancher v2.17-head</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.61.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code cannot be controlled by adversary</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-longhorn-engine:v1.12.2</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
 <td>libpython3_6m1_0</td>
 <td>libpython3_6m1_0@3.6.15-150300.10.129.1</td>
 <td></td>
@@ -5828,6 +5750,19 @@ components and their vulnerabilities.</li>
 <td>python3-base@3.6.15-150300.10.129.1</td>
 <td></td>
 <td><a href="cve-SUSE-SU-2026_6217-1.html">SUSE-SU-2026:6217-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-longhorn-engine:v1.12.2</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
+<td>krb5</td>
+<td>krb5@1.20.1-150600.11.19.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6254-1.html">SUSE-SU-2026:6254-1</a></td>
 <td><span class="sev sev-NONE">none</span></td>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code not in execute path</td>
@@ -6344,6 +6279,45 @@ components and their vulnerabilities.</li>
 <td>rancher/mirrored-longhornio-longhorn-instance-manager:v1.12.2</td>
 <td>true</td>
 <td>Rancher v2.17-head</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.61.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code cannot be controlled by adversary</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-longhorn-instance-manager:v1.12.2</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
+<td>libpython3_11-1_0</td>
+<td>libpython3_11-1_0@3.11.17-150600.3.74.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6197-1.html">SUSE-SU-2026:6197-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-longhorn-instance-manager:v1.12.2</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
+<td>python311-base</td>
+<td>python311-base@3.11.17-150600.3.74.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6197-1.html">SUSE-SU-2026:6197-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-longhorn-instance-manager:v1.12.2</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
 <td>libpython3_6m1_0</td>
 <td>libpython3_6m1_0@3.6.15-150300.10.129.1</td>
 <td></td>
@@ -6361,6 +6335,19 @@ components and their vulnerabilities.</li>
 <td>python3-base@3.6.15-150300.10.129.1</td>
 <td></td>
 <td><a href="cve-SUSE-SU-2026_6217-1.html">SUSE-SU-2026:6217-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-longhorn-instance-manager:v1.12.2</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
+<td>krb5</td>
+<td>krb5@1.20.1-150600.11.19.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6254-1.html">SUSE-SU-2026:6254-1</a></td>
 <td><span class="sev sev-NONE">none</span></td>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code not in execute path</td>
@@ -6760,6 +6747,19 @@ components and their vulnerabilities.</li>
 <td>rancher/mirrored-longhornio-longhorn-manager:v1.12.2</td>
 <td>true</td>
 <td>Rancher v2.17-head</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.61.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code cannot be controlled by adversary</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-longhorn-manager:v1.12.2</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
 <td>libpython3_6m1_0</td>
 <td>libpython3_6m1_0@3.6.15-150300.10.129.1</td>
 <td></td>
@@ -6777,6 +6777,19 @@ components and their vulnerabilities.</li>
 <td>python3-base@3.6.15-150300.10.129.1</td>
 <td></td>
 <td><a href="cve-SUSE-SU-2026_6217-1.html">SUSE-SU-2026:6217-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-longhorn-manager:v1.12.2</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
+<td>krb5</td>
+<td>krb5@1.20.1-150600.11.19.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6254-1.html">SUSE-SU-2026:6254-1</a></td>
 <td><span class="sev sev-NONE">none</span></td>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code not in execute path</td>
@@ -7095,6 +7108,71 @@ components and their vulnerabilities.</li>
 <td>sles</td>
 </tr>
 <tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-longhorn-share-manager:v1.12.2</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
+<td>libsubid5</td>
+<td>libsubid5@4.17.2-150600.17.24.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-longhorn-share-manager:v1.12.2</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
+<td>login_defs</td>
+<td>login_defs@4.17.2-150600.17.24.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-longhorn-share-manager:v1.12.2</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
+<td>shadow</td>
+<td>shadow@4.17.2-150600.17.24.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-longhorn-share-manager:v1.12.2</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.61.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code cannot be controlled by adversary</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-longhorn-share-manager:v1.12.2</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
+<td>krb5</td>
+<td>krb5@1.20.1-150600.11.19.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6254-1.html">SUSE-SU-2026:6254-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
 <td>rancher/mirrored-longhornio-longhorn-ui:v1.12.2</td>
 <td>true</td>
 <td>Rancher v2.17-head</td>
@@ -7375,6 +7453,71 @@ components and their vulnerabilities.</li>
 <td>libssh4@0.9.8-150600.11.15.1</td>
 <td></td>
 <td><a href="cve-SUSE-SU-2026_6123-1.html">SUSE-SU-2026:6123-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-longhorn-ui:v1.12.2</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
+<td>libsubid5</td>
+<td>libsubid5@4.17.2-150600.17.24.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-longhorn-ui:v1.12.2</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
+<td>login_defs</td>
+<td>login_defs@4.17.2-150600.17.24.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-longhorn-ui:v1.12.2</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
+<td>shadow</td>
+<td>shadow@4.17.2-150600.17.24.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-longhorn-ui:v1.12.2</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.61.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code cannot be controlled by adversary</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-longhorn-ui:v1.12.2</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
+<td>krb5</td>
+<td>krb5@1.20.1-150600.11.19.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6254-1.html">SUSE-SU-2026:6254-1</a></td>
 <td><span class="sev sev-NONE">none</span></td>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code not in execute path</td>
@@ -7679,6 +7822,71 @@ components and their vulnerabilities.</li>
 <td>vulnerable code not in execute path</td>
 <td>sles</td>
 </tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-support-bundle-kit:v1.0.5</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
+<td>libsubid5</td>
+<td>libsubid5@4.17.2-150600.17.24.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-support-bundle-kit:v1.0.5</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
+<td>login_defs</td>
+<td>login_defs@4.17.2-150600.17.24.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-support-bundle-kit:v1.0.5</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
+<td>shadow</td>
+<td>shadow@4.17.2-150600.17.24.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-support-bundle-kit:v1.0.5</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.61.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code cannot be controlled by adversary</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-longhornio-support-bundle-kit:v1.0.5</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
+<td>krb5</td>
+<td>krb5@1.20.1-150600.11.19.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6254-1.html">SUSE-SU-2026:6254-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
 </table>
 
 </div>
@@ -7686,7 +7894,7 @@ components and their vulnerabilities.</li>
 <details class="component-section">
 <summary>Neuvector
 <span class="component-count component-critical">0 critical</span>
-<span class="component-count component-high">29 high</span></summary>
+<span class="component-count component-high">21 high</span></summary>
 <div class="component-body">
 <div class="image-index" data-images="rancher/neuvector-compliance-config:1.0.20 rancher/neuvector-controller:5.7.0 rancher/neuvector-enforcer:5.7.0 rancher/neuvector-manager:5.7.0 rancher/neuvector-registry-adapter:0.2.14 rancher/neuvector-scanner:6 rancher/neuvector-updater:0.0.18"></div>
 <table class="cves_table">
@@ -7819,19 +8027,6 @@ components and their vulnerabilities.</li>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>gobinary</td>
-</tr>
-<tr class="issue">
-<td>rancher/neuvector-controller:5.7.0</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>glibc</td>
-<td>glibc@2.38-150600.14.61.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
 </tr>
 <tr class="issue">
 <td>rancher/neuvector-enforcer:5.7.0</td>
@@ -7977,71 +8172,6 @@ components and their vulnerabilities.</li>
 <td>gobinary</td>
 </tr>
 <tr class="issue">
-<td>rancher/neuvector-enforcer:5.7.0</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>libsubid5</td>
-<td>libsubid5@4.17.2-150600.17.24.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/neuvector-enforcer:5.7.0</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>login_defs</td>
-<td>login_defs@4.17.2-150600.17.24.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/neuvector-enforcer:5.7.0</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>shadow</td>
-<td>shadow@4.17.2-150600.17.24.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/neuvector-enforcer:5.7.0</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>glibc</td>
-<td>glibc@2.38-150600.14.61.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/neuvector-manager:5.7.0</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>glibc</td>
-<td>glibc@2.38-150600.14.61.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
 <td>rancher/neuvector-registry-adapter:0.2.14</td>
 <td>false</td>
 <td>Rancher v2.17-head</td>
@@ -8053,32 +8183,6 @@ components and their vulnerabilities.</li>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>gobinary</td>
-</tr>
-<tr class="issue">
-<td>rancher/neuvector-registry-adapter:0.2.14</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>glibc</td>
-<td>glibc@2.38-150600.14.61.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/neuvector-updater:0.0.18</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>glibc</td>
-<td>glibc@2.38-150600.14.61.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
 </tr>
 <tr class="issue not_affected">
 <td>rancher/neuvector-compliance-config:1.0.20</td>
@@ -8266,10 +8370,36 @@ components and their vulnerabilities.</li>
 <td>rancher/neuvector-controller:5.7.0</td>
 <td>false</td>
 <td>Rancher v2.17-head</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.61.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code cannot be controlled by adversary</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/neuvector-controller:5.7.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
 <td>glibc-devel</td>
 <td>glibc-devel@2.38-150600.14.61.1</td>
 <td></td>
 <td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code cannot be controlled by adversary</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/neuvector-controller:5.7.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>krb5</td>
+<td>krb5@1.20.1-150600.11.19.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6254-1.html">SUSE-SU-2026:6254-1</a></td>
 <td><span class="sev sev-NONE">none</span></td>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code not in execute path</td>
@@ -8630,10 +8760,75 @@ components and their vulnerabilities.</li>
 <td>rancher/neuvector-enforcer:5.7.0</td>
 <td>false</td>
 <td>Rancher v2.17-head</td>
+<td>libsubid5</td>
+<td>libsubid5@4.17.2-150600.17.24.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/neuvector-enforcer:5.7.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>login_defs</td>
+<td>login_defs@4.17.2-150600.17.24.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/neuvector-enforcer:5.7.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>shadow</td>
+<td>shadow@4.17.2-150600.17.24.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/neuvector-enforcer:5.7.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.61.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code cannot be controlled by adversary</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/neuvector-enforcer:5.7.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
 <td>glibc-devel</td>
 <td>glibc-devel@2.38-150600.14.61.1</td>
 <td></td>
 <td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code cannot be controlled by adversary</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/neuvector-enforcer:5.7.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>krb5</td>
+<td>krb5@1.20.1-150600.11.19.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6254-1.html">SUSE-SU-2026:6254-1</a></td>
 <td><span class="sev sev-NONE">none</span></td>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code not in execute path</td>
@@ -8835,6 +9030,32 @@ components and their vulnerabilities.</li>
 <td>sles</td>
 </tr>
 <tr class="issue not_affected">
+<td>rancher/neuvector-manager:5.7.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.61.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code cannot be controlled by adversary</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/neuvector-manager:5.7.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>krb5</td>
+<td>krb5@1.20.1-150600.11.19.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6254-1.html">SUSE-SU-2026:6254-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
 <td>rancher/neuvector-registry-adapter:0.2.14</td>
 <td>false</td>
 <td>Rancher v2.17-head</td>
@@ -8881,6 +9102,19 @@ components and their vulnerabilities.</li>
 <td>glibc@2.38-150600.14.61.1</td>
 <td></td>
 <td><a href="cve-SUSE-SU-2026_5830-1.html">SUSE-SU-2026:5830-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code cannot be controlled by adversary</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/neuvector-registry-adapter:0.2.14</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.61.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
 <td><span class="sev sev-NONE">none</span></td>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code cannot be controlled by adversary</td>
@@ -8977,6 +9211,32 @@ components and their vulnerabilities.</li>
 <td>vulnerable code not in execute path</td>
 <td>sles</td>
 </tr>
+<tr class="issue not_affected">
+<td>rancher/neuvector-updater:0.0.18</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.61.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code cannot be controlled by adversary</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/neuvector-updater:0.0.18</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>krb5</td>
+<td>krb5@1.20.1-150600.11.19.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6254-1.html">SUSE-SU-2026:6254-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
 </table>
 
 </div>
@@ -8984,7 +9244,7 @@ components and their vulnerabilities.</li>
 <details class="component-section">
 <summary>Neuvector monitor
 <span class="component-count component-critical">0 critical</span>
-<span class="component-count component-high">0 high</span></summary>
+<span class="component-count component-high">2 high</span></summary>
 <div class="component-body">
 <div class="image-index" data-images="rancher/neuvector-prometheus-exporter:1.0.22"></div>
 <table class="cves_table">
@@ -9000,6 +9260,32 @@ components and their vulnerabilities.</li>
 <th>Status</th>
 <th class="col-justification">Justification (for status not affected)</th>
 <th>Type (language or OS)</th>
+</tr>
+<tr class="issue">
+<td>rancher/neuvector-prometheus-exporter:1.0.22</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>libopenssl3</td>
+<td>libopenssl3@3.5.0-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25710-1.html">SUSE-SU-2026:25710-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/neuvector-prometheus-exporter:1.0.22</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>libopenssl3</td>
+<td>libopenssl3@3.5.0-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25808-1.html">SUSE-SU-2026:25808-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
 </tr>
 <tr class="issue not_affected">
 <td>rancher/neuvector-prometheus-exporter:1.0.22</td>
@@ -9388,6 +9674,58 @@ components and their vulnerabilities.</li>
 <th>Type (language or OS)</th>
 </tr>
 <tr class="issue">
+<td>rancher/hardened-calico:v3.33.1-build20261209</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>libopenssl3</td>
+<td>libopenssl3@3.5.0-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25710-1.html">SUSE-SU-2026:25710-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/hardened-calico:v3.33.1-build20261209</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>rpm</td>
+<td>rpm@4.20.1-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25712-1.html">SUSE-SU-2026:25712-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/hardened-calico:v3.33.1-build20261209</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>libopenssl3</td>
+<td>libopenssl3@3.5.0-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25808-1.html">SUSE-SU-2026:25808-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/hardened-calico:v3.33.1-build20261209</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>rpm</td>
+<td>rpm@4.20.1-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25809-1.html">SUSE-SU-2026:25809-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
 <td>rancher/hardened-k8s-metrics-server:v0.9.1-build20261208</td>
 <td>false</td>
 <td>Rancher v2.17-head</td>
@@ -9750,45 +10088,6 @@ components and their vulnerabilities.</li>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>gobinary</td>
-</tr>
-<tr class="issue">
-<td>rancher/mirrored-calico-node:v3.33.1</td>
-<td>true</td>
-<td>Rancher v2.17-head</td>
-<td>glibc</td>
-<td>glibc@2.34-290.el9_9</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-CVE-2026-146838.html">CVE-2026-146838</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>redhat</td>
-</tr>
-<tr class="issue">
-<td>rancher/mirrored-calico-node:v3.33.1</td>
-<td>true</td>
-<td>Rancher v2.17-head</td>
-<td>glibc-common</td>
-<td>glibc-common@2.34-290.el9_9</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-CVE-2026-146838.html">CVE-2026-146838</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>redhat</td>
-</tr>
-<tr class="issue">
-<td>rancher/mirrored-calico-node:v3.33.1</td>
-<td>true</td>
-<td>Rancher v2.17-head</td>
-<td>glibc-minimal-langpack</td>
-<td>glibc-minimal-langpack@2.34-290.el9_9</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-CVE-2026-146838.html">CVE-2026-146838</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>redhat</td>
 </tr>
 <tr class="issue">
 <td>rancher/mirrored-cilium-cilium:v1.20.5</td>
@@ -13317,19 +13616,6 @@ components and their vulnerabilities.</li>
 <td>rancher/nginx-ingress-controller:v1.14.5-hardened2</td>
 <td>false</td>
 <td>Rancher v2.17-head</td>
-<td>glibc</td>
-<td>glibc@2.40-160000.3.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_23934-1.html">SUSE-SU-2026:23934-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/nginx-ingress-controller:v1.14.5-hardened2</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
 <td>libpcre2-8-0</td>
 <td>libpcre2-8-0@10.45-160000.2.2</td>
 <td><span class="fix-none">No fixed image available yet</span></td>
@@ -14023,6 +14309,45 @@ components and their vulnerabilities.</li>
 <td>glibc-minimal-langpack@2.34-290.el9_9</td>
 <td></td>
 <td><a href="cve-CVE-2026-136270.html">CVE-2026-136270</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>redhat</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-calico-node:v3.33.1</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
+<td>glibc</td>
+<td>glibc@2.34-290.el9_9</td>
+<td></td>
+<td><a href="cve-CVE-2026-146838.html">CVE-2026-146838</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>redhat</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-calico-node:v3.33.1</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
+<td>glibc-common</td>
+<td>glibc-common@2.34-290.el9_9</td>
+<td></td>
+<td><a href="cve-CVE-2026-146838.html">CVE-2026-146838</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>redhat</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/mirrored-calico-node:v3.33.1</td>
+<td>true</td>
+<td>Rancher v2.17-head</td>
+<td>glibc-minimal-langpack</td>
+<td>glibc-minimal-langpack@2.34-290.el9_9</td>
+<td></td>
+<td><a href="cve-CVE-2026-146838.html">CVE-2026-146838</a></td>
 <td><span class="sev sev-NONE">none</span></td>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code not in execute path</td>
@@ -17438,6 +17763,19 @@ components and their vulnerabilities.</li>
 <td>rancher/nginx-ingress-controller:v1.14.5-hardened2</td>
 <td>false</td>
 <td>Rancher v2.17-head</td>
+<td>glibc</td>
+<td>glibc@2.40-160000.3.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_23934-1.html">SUSE-SU-2026:23934-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/nginx-ingress-controller:v1.14.5-hardened2</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
 <td>glibc-devel</td>
 <td>glibc-devel@2.40-160000.3.1</td>
 <td></td>
@@ -18965,7 +19303,7 @@ components and their vulnerabilities.</li>
 <details class="component-section">
 <summary>Rancher logging
 <span class="component-count component-critical">3 critical</span>
-<span class="component-count component-high">52 high</span></summary>
+<span class="component-count component-high">40 high</span></summary>
 <div class="component-body">
 <div class="image-index" data-images="rancher/fluent-bit:v3.1.8_rancher.1 rancher/fluent-bit:v3.1.8_rancher.1_debug rancher/fluentd:v1.16-4.10_rancher.1 rancher/kube-logging-config-reloader:v0.0.6_rancher.1 rancher/kube-logging-logging-operator:v4.10.0_rancher.3"></div>
 <table class="cves_table">
@@ -18981,84 +19319,6 @@ components and their vulnerabilities.</li>
 <th>Status</th>
 <th class="col-justification">Justification (for status not affected)</th>
 <th>Type (language or OS)</th>
-</tr>
-<tr class="issue">
-<td>rancher/fluent-bit:v3.1.8_rancher.1_debug</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>libsubid5</td>
-<td>libsubid5@4.17.2-150600.17.24.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/fluent-bit:v3.1.8_rancher.1_debug</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>login_defs</td>
-<td>login_defs@4.17.2-150600.17.24.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/fluent-bit:v3.1.8_rancher.1_debug</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>shadow</td>
-<td>shadow@4.17.2-150600.17.24.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/fluent-bit:v3.1.8_rancher.1_debug</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>glibc</td>
-<td>glibc@2.38-150600.14.61.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/fluent-bit:v3.1.8_rancher.1_debug</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>glibc-locale</td>
-<td>glibc-locale@2.38-150600.14.61.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/fluent-bit:v3.1.8_rancher.1_debug</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>glibc-locale-base</td>
-<td>glibc-locale-base@2.38-150600.14.61.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
 </tr>
 <tr class="issue">
 <td>rancher/fluentd:v1.16-4.10_rancher.1</td>
@@ -19507,32 +19767,6 @@ components and their vulnerabilities.</li>
 <td>false</td>
 <td>Rancher v2.17-head</td>
 <td>Ruby</td>
-<td>rack@3.0.18</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-GHSA-5v64-555j-wjxm.html">GHSA-5v64-555j-wjxm</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>gemspec</td>
-</tr>
-<tr class="issue">
-<td>rancher/fluentd:v1.16-4.10_rancher.1</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>Ruby</td>
-<td>activesupport@7.1.6</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-GHSA-8474-xrp6-wh69.html">GHSA-8474-xrp6-wh69</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>gemspec</td>
-</tr>
-<tr class="issue">
-<td>rancher/fluentd:v1.16-4.10_rancher.1</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>Ruby</td>
 <td>fluentd@1.16.11</td>
 <td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-GHSA-g69w-f42r-xp35.html">GHSA-g69w-f42r-xp35</a></td>
@@ -19627,58 +19861,6 @@ components and their vulnerabilities.</li>
 <td>ruby2.5-stdlib@2.5.9-150700.24.11.1</td>
 <td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-SUSE-SU-2026_5417-1.html">SUSE-SU-2026:5417-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/fluentd:v1.16-4.10_rancher.1</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>libsubid5</td>
-<td>libsubid5@4.17.2-150600.17.24.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/fluentd:v1.16-4.10_rancher.1</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>login_defs</td>
-<td>login_defs@4.17.2-150600.17.24.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/fluentd:v1.16-4.10_rancher.1</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>shadow</td>
-<td>shadow@4.17.2-150600.17.24.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue">
-<td>rancher/fluentd:v1.16-4.10_rancher.1</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>glibc</td>
-<td>glibc@2.38-150600.14.61.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -20416,13 +20598,91 @@ components and their vulnerabilities.</li>
 <td>rancher/fluent-bit:v3.1.8_rancher.1_debug</td>
 <td>false</td>
 <td>Rancher v2.17-head</td>
+<td>libsubid5</td>
+<td>libsubid5@4.17.2-150600.17.24.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/fluent-bit:v3.1.8_rancher.1_debug</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>login_defs</td>
+<td>login_defs@4.17.2-150600.17.24.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/fluent-bit:v3.1.8_rancher.1_debug</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>shadow</td>
+<td>shadow@4.17.2-150600.17.24.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/fluent-bit:v3.1.8_rancher.1_debug</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.61.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code cannot be controlled by adversary</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/fluent-bit:v3.1.8_rancher.1_debug</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
 <td>glibc-devel</td>
 <td>glibc-devel@2.38-150600.14.61.1</td>
 <td></td>
 <td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
 <td><span class="sev sev-NONE">none</span></td>
 <td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
+<td>vulnerable code cannot be controlled by adversary</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/fluent-bit:v3.1.8_rancher.1_debug</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>glibc-locale</td>
+<td>glibc-locale@2.38-150600.14.61.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code cannot be controlled by adversary</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/fluent-bit:v3.1.8_rancher.1_debug</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>glibc-locale-base</td>
+<td>glibc-locale-base@2.38-150600.14.61.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code cannot be controlled by adversary</td>
 <td>sles</td>
 </tr>
 <tr class="issue not_affected">
@@ -20446,6 +20706,45 @@ components and their vulnerabilities.</li>
 <td>python3-base@3.6.15-150300.10.134.1</td>
 <td></td>
 <td><a href="cve-SUSE-SU-2026_6217-1.html">SUSE-SU-2026:6217-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/fluent-bit:v3.1.8_rancher.1_debug</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>perl-Error</td>
+<td>perl-Error@0.17025-1.20</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6240-1.html">SUSE-SU-2026:6240-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/fluent-bit:v3.1.8_rancher.1_debug</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>krb5</td>
+<td>krb5@1.20.1-150600.11.19.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6254-1.html">SUSE-SU-2026:6254-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/fluent-bit:v3.1.8_rancher.1_debug</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>krb5-devel</td>
+<td>krb5-devel@1.20.1-150600.11.19.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6254-1.html">SUSE-SU-2026:6254-1</a></td>
 <td><span class="sev sev-NONE">none</span></td>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code not in execute path</td>
@@ -21014,10 +21313,88 @@ components and their vulnerabilities.</li>
 <td>rancher/fluentd:v1.16-4.10_rancher.1</td>
 <td>false</td>
 <td>Rancher v2.17-head</td>
+<td>libsubid5</td>
+<td>libsubid5@4.17.2-150600.17.24.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/fluentd:v1.16-4.10_rancher.1</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>login_defs</td>
+<td>login_defs@4.17.2-150600.17.24.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/fluentd:v1.16-4.10_rancher.1</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>shadow</td>
+<td>shadow@4.17.2-150600.17.24.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6153-1.html">SUSE-SU-2026:6153-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/fluentd:v1.16-4.10_rancher.1</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>glibc</td>
+<td>glibc@2.38-150600.14.61.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code cannot be controlled by adversary</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/fluentd:v1.16-4.10_rancher.1</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
 <td>glibc-devel</td>
 <td>glibc-devel@2.38-150600.14.61.1</td>
 <td></td>
 <td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code cannot be controlled by adversary</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/fluentd:v1.16-4.10_rancher.1</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>perl-Error</td>
+<td>perl-Error@0.17025-1.20</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6240-1.html">SUSE-SU-2026:6240-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/fluentd:v1.16-4.10_rancher.1</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>krb5</td>
+<td>krb5@1.20.1-150600.11.19.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_6254-1.html">SUSE-SU-2026:6254-1</a></td>
 <td><span class="sev sev-NONE">none</span></td>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code not in execute path</td>
@@ -22794,7 +23171,7 @@ components and their vulnerabilities.</li>
 <details class="component-section">
 <summary>Rancher supportability review
 <span class="component-count component-critical">0 critical</span>
-<span class="component-count component-high">16 high</span></summary>
+<span class="component-count component-high">27 high</span></summary>
 <div class="component-body">
 <div class="image-index" data-images="rancher/supportability-review-app-frontend:v0.28.0-rc.1 rancher/supportability-review-internal:v0.210.0 rancher/supportability-review-operator:v0.28.0-rc.1 rancher/supportability-review:v0.210.0"></div>
 <table class="cves_table">
@@ -22893,10 +23270,10 @@ components and their vulnerabilities.</li>
 <td>rancher/supportability-review-internal:v0.210.0</td>
 <td>false</td>
 <td>Rancher v2.17-head</td>
-<td>libsqlite3-0</td>
-<td>libsqlite3-0@3.53.2-160100.2.1</td>
+<td>libgpgme11</td>
+<td>libgpgme11@1.24.3-160100.2.1</td>
 <td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_25275-1.html">SUSE-SU-2026:25275-1</a></td>
+<td><a href="cve-SUSE-SU-2026_25683-1.html">SUSE-SU-2026:25683-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -22906,10 +23283,10 @@ components and their vulnerabilities.</li>
 <td>rancher/supportability-review-internal:v0.210.0</td>
 <td>false</td>
 <td>Rancher v2.17-head</td>
-<td>libexpat1</td>
-<td>libexpat1@2.10.0-160100.1.1</td>
+<td>libopenssl-3-fips-provider</td>
+<td>libopenssl-3-fips-provider@3.5.0-160100.3.2</td>
 <td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_25727-1.html">SUSE-SU-2026:25727-1</a></td>
+<td><a href="cve-SUSE-SU-2026_25710-1.html">SUSE-SU-2026:25710-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -22919,10 +23296,101 @@ components and their vulnerabilities.</li>
 <td>rancher/supportability-review-internal:v0.210.0</td>
 <td>false</td>
 <td>Rancher v2.17-head</td>
-<td>libexpat1</td>
-<td>libexpat1@2.10.0-160100.1.1</td>
+<td>libopenssl3</td>
+<td>libopenssl3@3.5.0-160100.3.2</td>
 <td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_25824-1.html">SUSE-SU-2026:25824-1</a></td>
+<td><a href="cve-SUSE-SU-2026_25710-1.html">SUSE-SU-2026:25710-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/supportability-review-internal:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>openssl-3</td>
+<td>openssl-3@3.5.0-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25710-1.html">SUSE-SU-2026:25710-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/supportability-review-internal:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>rpm</td>
+<td>rpm@4.20.1-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25712-1.html">SUSE-SU-2026:25712-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/supportability-review-internal:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>libgpgme11</td>
+<td>libgpgme11@1.24.3-160100.2.1</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25781-1.html">SUSE-SU-2026:25781-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/supportability-review-internal:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>libopenssl-3-fips-provider</td>
+<td>libopenssl-3-fips-provider@3.5.0-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25808-1.html">SUSE-SU-2026:25808-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/supportability-review-internal:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>libopenssl3</td>
+<td>libopenssl3@3.5.0-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25808-1.html">SUSE-SU-2026:25808-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/supportability-review-internal:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>openssl-3</td>
+<td>openssl-3@3.5.0-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25808-1.html">SUSE-SU-2026:25808-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/supportability-review-internal:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>rpm</td>
+<td>rpm@4.20.1-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25809-1.html">SUSE-SU-2026:25809-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
@@ -22945,281 +23413,450 @@ components and their vulnerabilities.</li>
 <td>rancher/supportability-review:v0.210.0</td>
 <td>false</td>
 <td>Rancher v2.17-head</td>
-<td>libsqlite3-0</td>
-<td>libsqlite3-0@3.53.2-160100.2.1</td>
+<td>libgpgme11</td>
+<td>libgpgme11@1.24.3-160100.2.1</td>
 <td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_25275-1.html">SUSE-SU-2026:25275-1</a></td>
+<td><a href="cve-SUSE-SU-2026_25683-1.html">SUSE-SU-2026:25683-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>sles</td>
 </tr>
 <tr class="issue">
+<td>rancher/supportability-review:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>libopenssl-3-fips-provider</td>
+<td>libopenssl-3-fips-provider@3.5.0-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25710-1.html">SUSE-SU-2026:25710-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/supportability-review:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>libopenssl3</td>
+<td>libopenssl3@3.5.0-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25710-1.html">SUSE-SU-2026:25710-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/supportability-review:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>openssl-3</td>
+<td>openssl-3@3.5.0-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25710-1.html">SUSE-SU-2026:25710-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/supportability-review:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>rpm</td>
+<td>rpm@4.20.1-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25712-1.html">SUSE-SU-2026:25712-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/supportability-review:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>libgpgme11</td>
+<td>libgpgme11@1.24.3-160100.2.1</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25781-1.html">SUSE-SU-2026:25781-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/supportability-review:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>libopenssl-3-fips-provider</td>
+<td>libopenssl-3-fips-provider@3.5.0-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25808-1.html">SUSE-SU-2026:25808-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/supportability-review:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>libopenssl3</td>
+<td>libopenssl3@3.5.0-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25808-1.html">SUSE-SU-2026:25808-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/supportability-review:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>openssl-3</td>
+<td>openssl-3@3.5.0-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25808-1.html">SUSE-SU-2026:25808-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/supportability-review:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>rpm</td>
+<td>rpm@4.20.1-160100.3.2</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_25809-1.html">SUSE-SU-2026:25809-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/supportability-review-internal:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>libsqlite3-0</td>
+<td>libsqlite3-0@3.53.2-160100.2.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25275-1.html">SUSE-SU-2026:25275-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/supportability-review-internal:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>krb5</td>
+<td>krb5@1.22.2-160100.2.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25281-1.html">SUSE-SU-2026:25281-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/supportability-review-internal:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>libexpat1</td>
+<td>libexpat1@2.10.0-160100.1.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25727-1.html">SUSE-SU-2026:25727-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/supportability-review-internal:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>cpp15</td>
+<td>cpp15@15.3.0+git11272-160100.2.2</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25747-1.html">SUSE-SU-2026:25747-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/supportability-review-internal:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>gcc15</td>
+<td>gcc15@15.3.0+git11272-160100.2.2</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25747-1.html">SUSE-SU-2026:25747-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/supportability-review-internal:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>gcc15-c++</td>
+<td>gcc15-c++@15.3.0+git11272-160100.2.2</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25747-1.html">SUSE-SU-2026:25747-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/supportability-review-internal:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>libstdc++6-devel-gcc15</td>
+<td>libstdc++6-devel-gcc15@15.3.0+git11272-160100.2.2</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25747-1.html">SUSE-SU-2026:25747-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/supportability-review-internal:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>libexpat1</td>
+<td>libexpat1@2.10.0-160100.1.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25824-1.html">SUSE-SU-2026:25824-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/supportability-review-internal:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>cpp15</td>
+<td>cpp15@15.3.0+git11272-160100.2.2</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25844-1.html">SUSE-SU-2026:25844-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/supportability-review-internal:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>gcc15</td>
+<td>gcc15@15.3.0+git11272-160100.2.2</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25844-1.html">SUSE-SU-2026:25844-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/supportability-review-internal:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>gcc15-c++</td>
+<td>gcc15-c++@15.3.0+git11272-160100.2.2</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25844-1.html">SUSE-SU-2026:25844-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/supportability-review-internal:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>libstdc++6-devel-gcc15</td>
+<td>libstdc++6-devel-gcc15@15.3.0+git11272-160100.2.2</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25844-1.html">SUSE-SU-2026:25844-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/supportability-review:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>libsqlite3-0</td>
+<td>libsqlite3-0@3.53.2-160100.2.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25275-1.html">SUSE-SU-2026:25275-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
 <td>rancher/supportability-review:v0.210.0</td>
 <td>false</td>
 <td>Rancher v2.17-head</td>
 <td>libgnutls30</td>
 <td>libgnutls30@3.8.10-160100.2.8</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_25276-1.html">SUSE-SU-2026:25276-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
 <td>sles</td>
 </tr>
-<tr class="issue">
+<tr class="issue not_affected">
+<td>rancher/supportability-review:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>krb5</td>
+<td>krb5@1.22.2-160100.2.1</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25281-1.html">SUSE-SU-2026:25281-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
 <td>rancher/supportability-review:v0.210.0</td>
 <td>false</td>
 <td>Rancher v2.17-head</td>
 <td>libexpat1</td>
 <td>libexpat1@2.10.0-160100.1.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_25727-1.html">SUSE-SU-2026:25727-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
 <td>sles</td>
 </tr>
-<tr class="issue">
+<tr class="issue not_affected">
+<td>rancher/supportability-review:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>cpp15</td>
+<td>cpp15@15.3.0+git11272-160100.2.2</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25747-1.html">SUSE-SU-2026:25747-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/supportability-review:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>gcc15</td>
+<td>gcc15@15.3.0+git11272-160100.2.2</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25747-1.html">SUSE-SU-2026:25747-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/supportability-review:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>gcc15-c++</td>
+<td>gcc15-c++@15.3.0+git11272-160100.2.2</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25747-1.html">SUSE-SU-2026:25747-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
 <td>rancher/supportability-review:v0.210.0</td>
 <td>false</td>
 <td>Rancher v2.17-head</td>
 <td>libstdc++6-devel-gcc15</td>
 <td>libstdc++6-devel-gcc15@15.3.0+git11272-160100.2.2</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_25747-1.html">SUSE-SU-2026:25747-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
 <td></td>
+<td><a href="cve-SUSE-SU-2026_25747-1.html">SUSE-SU-2026:25747-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
 <td>sles</td>
 </tr>
-<tr class="issue">
+<tr class="issue not_affected">
 <td>rancher/supportability-review:v0.210.0</td>
 <td>false</td>
 <td>Rancher v2.17-head</td>
 <td>libexpat1</td>
 <td>libexpat1@2.10.0-160100.1.1</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td></td>
 <td><a href="cve-SUSE-SU-2026_25824-1.html">SUSE-SU-2026:25824-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
 <td>sles</td>
 </tr>
-<tr class="issue">
+<tr class="issue not_affected">
+<td>rancher/supportability-review:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>cpp15</td>
+<td>cpp15@15.3.0+git11272-160100.2.2</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25844-1.html">SUSE-SU-2026:25844-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/supportability-review:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>gcc15</td>
+<td>gcc15@15.3.0+git11272-160100.2.2</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25844-1.html">SUSE-SU-2026:25844-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
+<td>rancher/supportability-review:v0.210.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>gcc15-c++</td>
+<td>gcc15-c++@15.3.0+git11272-160100.2.2</td>
+<td></td>
+<td><a href="cve-SUSE-SU-2026_25844-1.html">SUSE-SU-2026:25844-1</a></td>
+<td><span class="sev sev-NONE">none</span></td>
+<td><span class="status status-clear">not affected</span></td>
+<td>vulnerable code not in execute path</td>
+<td>sles</td>
+</tr>
+<tr class="issue not_affected">
 <td>rancher/supportability-review:v0.210.0</td>
 <td>false</td>
 <td>Rancher v2.17-head</td>
 <td>libstdc++6-devel-gcc15</td>
 <td>libstdc++6-devel-gcc15@15.3.0+git11272-160100.2.2</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
-<td><a href="cve-SUSE-SU-2026_25844-1.html">SUSE-SU-2026:25844-1</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-affected">affected</span></td>
-<td></td>
-<td>sles</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/supportability-review-internal:v0.210.0</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>krb5</td>
-<td>krb5@1.22.2-160100.2.1</td>
-<td></td>
-<td><a href="cve-SUSE-SU-2026_25281-1.html">SUSE-SU-2026:25281-1</a></td>
-<td><span class="sev sev-NONE">none</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
-<td>sles</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/supportability-review-internal:v0.210.0</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>cpp15</td>
-<td>cpp15@15.3.0+git11272-160100.2.2</td>
-<td></td>
-<td><a href="cve-SUSE-SU-2026_25747-1.html">SUSE-SU-2026:25747-1</a></td>
-<td><span class="sev sev-NONE">none</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
-<td>sles</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/supportability-review-internal:v0.210.0</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>gcc15</td>
-<td>gcc15@15.3.0+git11272-160100.2.2</td>
-<td></td>
-<td><a href="cve-SUSE-SU-2026_25747-1.html">SUSE-SU-2026:25747-1</a></td>
-<td><span class="sev sev-NONE">none</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
-<td>sles</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/supportability-review-internal:v0.210.0</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>gcc15-c++</td>
-<td>gcc15-c++@15.3.0+git11272-160100.2.2</td>
-<td></td>
-<td><a href="cve-SUSE-SU-2026_25747-1.html">SUSE-SU-2026:25747-1</a></td>
-<td><span class="sev sev-NONE">none</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
-<td>sles</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/supportability-review-internal:v0.210.0</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>libstdc++6-devel-gcc15</td>
-<td>libstdc++6-devel-gcc15@15.3.0+git11272-160100.2.2</td>
-<td></td>
-<td><a href="cve-SUSE-SU-2026_25747-1.html">SUSE-SU-2026:25747-1</a></td>
-<td><span class="sev sev-NONE">none</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
-<td>sles</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/supportability-review-internal:v0.210.0</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>cpp15</td>
-<td>cpp15@15.3.0+git11272-160100.2.2</td>
-<td></td>
-<td><a href="cve-SUSE-SU-2026_25844-1.html">SUSE-SU-2026:25844-1</a></td>
-<td><span class="sev sev-NONE">none</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
-<td>sles</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/supportability-review-internal:v0.210.0</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>gcc15</td>
-<td>gcc15@15.3.0+git11272-160100.2.2</td>
-<td></td>
-<td><a href="cve-SUSE-SU-2026_25844-1.html">SUSE-SU-2026:25844-1</a></td>
-<td><span class="sev sev-NONE">none</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
-<td>sles</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/supportability-review-internal:v0.210.0</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>gcc15-c++</td>
-<td>gcc15-c++@15.3.0+git11272-160100.2.2</td>
-<td></td>
-<td><a href="cve-SUSE-SU-2026_25844-1.html">SUSE-SU-2026:25844-1</a></td>
-<td><span class="sev sev-NONE">none</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
-<td>sles</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/supportability-review-internal:v0.210.0</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>libstdc++6-devel-gcc15</td>
-<td>libstdc++6-devel-gcc15@15.3.0+git11272-160100.2.2</td>
-<td></td>
-<td><a href="cve-SUSE-SU-2026_25844-1.html">SUSE-SU-2026:25844-1</a></td>
-<td><span class="sev sev-NONE">none</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
-<td>sles</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/supportability-review:v0.210.0</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>krb5</td>
-<td>krb5@1.22.2-160100.2.1</td>
-<td></td>
-<td><a href="cve-SUSE-SU-2026_25281-1.html">SUSE-SU-2026:25281-1</a></td>
-<td><span class="sev sev-NONE">none</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
-<td>sles</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/supportability-review:v0.210.0</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>cpp15</td>
-<td>cpp15@15.3.0+git11272-160100.2.2</td>
-<td></td>
-<td><a href="cve-SUSE-SU-2026_25747-1.html">SUSE-SU-2026:25747-1</a></td>
-<td><span class="sev sev-NONE">none</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
-<td>sles</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/supportability-review:v0.210.0</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>gcc15</td>
-<td>gcc15@15.3.0+git11272-160100.2.2</td>
-<td></td>
-<td><a href="cve-SUSE-SU-2026_25747-1.html">SUSE-SU-2026:25747-1</a></td>
-<td><span class="sev sev-NONE">none</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
-<td>sles</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/supportability-review:v0.210.0</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>gcc15-c++</td>
-<td>gcc15-c++@15.3.0+git11272-160100.2.2</td>
-<td></td>
-<td><a href="cve-SUSE-SU-2026_25747-1.html">SUSE-SU-2026:25747-1</a></td>
-<td><span class="sev sev-NONE">none</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
-<td>sles</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/supportability-review:v0.210.0</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>cpp15</td>
-<td>cpp15@15.3.0+git11272-160100.2.2</td>
-<td></td>
-<td><a href="cve-SUSE-SU-2026_25844-1.html">SUSE-SU-2026:25844-1</a></td>
-<td><span class="sev sev-NONE">none</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
-<td>sles</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/supportability-review:v0.210.0</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>gcc15</td>
-<td>gcc15@15.3.0+git11272-160100.2.2</td>
-<td></td>
-<td><a href="cve-SUSE-SU-2026_25844-1.html">SUSE-SU-2026:25844-1</a></td>
-<td><span class="sev sev-NONE">none</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not in execute path</td>
-<td>sles</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/supportability-review:v0.210.0</td>
-<td>false</td>
-<td>Rancher v2.17-head</td>
-<td>gcc15-c++</td>
-<td>gcc15-c++@15.3.0+git11272-160100.2.2</td>
 <td></td>
 <td><a href="cve-SUSE-SU-2026_25844-1.html">SUSE-SU-2026:25844-1</a></td>
 <td><span class="sev sev-NONE">none</span></td>
@@ -23484,7 +24121,7 @@ components and their vulnerabilities.</li>
 <details class="component-section">
 <summary>Ui extension
 <span class="component-count component-critical">0 critical</span>
-<span class="component-count component-high">4 high</span></summary>
+<span class="component-count component-high">5 high</span></summary>
 <div class="component-body">
 <div class="image-index" data-images="rancher/ui-plugin-catalog:4.67.0"></div>
 <table class="cves_table">
@@ -23548,6 +24185,19 @@ components and their vulnerabilities.</li>
 <td>glibc@2.38-150600.14.64.1</td>
 <td><span class="fix-none">No fixed image available yet</span></td>
 <td><a href="cve-SUSE-SU-2026_6190-1.html">SUSE-SU-2026:6190-1</a></td>
+<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="status status-affected">affected</span></td>
+<td></td>
+<td>sles</td>
+</tr>
+<tr class="issue">
+<td>rancher/ui-plugin-catalog:4.67.0</td>
+<td>false</td>
+<td>Rancher v2.17-head</td>
+<td>krb5</td>
+<td>krb5@1.20.1-150600.11.26.1</td>
+<td><span class="fix-none">No fixed image available yet</span></td>
+<td><a href="cve-SUSE-SU-2026_6254-1.html">SUSE-SU-2026:6254-1</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
