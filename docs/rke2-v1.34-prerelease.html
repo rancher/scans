@@ -17,7 +17,7 @@ Images CVE Scans
 <button type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode"><span class="theme-icon-light" aria-hidden="true">&#127769;</span><span class="theme-icon-dark" aria-hidden="true">&#9728;</span></button>
 </header>
 <main class="page-content">
-<h1>SUSE Cloud Native - RKE2 v1.34 pre-release version - CVE Scans - 2026-12-29</h1>
+<h1>SUSE Cloud Native - RKE2 v1.34 pre-release version - CVE Scans - 2026-12-30</h1>
 
 <section class="callout callout-collapsible">
 <h3>How to use this page</h3>
@@ -160,7 +160,7 @@ severities).</li>
 <td>RKE2 v1.34 pre-release</td>
 <td>metrics-server</td>
 <td>github.com/go-openapi/swag/yamlutils@v0.26.0</td>
-<td><span class="fix-none">No fixed image available yet</span></td>
+<td><div class="fix fix-available"><strong>RKE2 <a href="./rke2-v1.37-prerelease.html">v1.37 pre-release (upcoming)</a>:</strong> <a href="./rke2-v1.37-prerelease.html">rancher/hardened-k8s-metrics-server:v0.9.2-build20261218</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-85280.html">CVE-2026-85280</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-affected">affected</span></td>
@@ -812,7 +812,7 @@ severities).</li>
 <td>golang.org/x/crypto@v0.54.0</td>
 <td><div class="fix"><strong>RKE2 <a href="./rke2-v1.35.12.html">v1.35.12</a>, <a href="./rke2-v1.36.8.html">v1.36.8</a>, <a href="./rke2-v1.37.4.html">v1.37.4</a>:</strong> <span class="fix-not-shipped" title="This release ships neither this image nor a renamed one: the component was removed or replaced. Check the release notes.">image not shipped (removed or replaced)</span> <span class="fix-kind fix-kind-minor">minor upgrade</span></div></td>
 <td><a href="cve-CVE-2026-56854.html">CVE-2026-56854</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>gobinary</td>
@@ -4296,7 +4296,7 @@ severities).</li>
 <td>golang.org/x/crypto@v0.47.0</td>
 <td><div class="fix fix-available"><strong>RKE2 <a href="./rke2-v1.35.12.html">v1.35.12</a>:</strong> <a href="./rke2-v1.35.12.html">rancher/rke2-cloud-provider:v1.35-r3-build20261210</a> <span class="fix-kind fix-kind-minor">minor upgrade</span><details class="fix-more"><summary>2 more release lines</summary><strong>RKE2 <a href="./rke2-v1.36.8.html">v1.36.8</a>:</strong> <a href="./rke2-v1.36.8.html">rancher/rke2-cloud-provider:v1.36-r3-build20261210</a> <span class="fix-kind fix-kind-minor">minor upgrade</span><br><strong>RKE2 <a href="./rke2-v1.37.4.html">v1.37.4</a>:</strong> <a href="./rke2-v1.37.4.html">rancher/rke2-cloud-provider:v1.37-r3-build20261210</a> <span class="fix-kind fix-kind-minor">minor upgrade</span></details></div></td>
 <td><a href="cve-CVE-2026-56854.html">CVE-2026-56854</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
+<td><span class="sev sev-HIGH cve_sev">HIGH*<span class="cve_sev_note">Severity modified</span></span></td>
 <td><span class="status status-affected">affected</span></td>
 <td></td>
 <td>gobinary</td>
@@ -9181,19 +9181,6 @@ severities).</li>
 <td>true</td>
 <td>RKE2 v1.34 pre-release</td>
 <td>csi-attacher</td>
-<td>golang.org/x/crypto@v0.46.0</td>
-<td></td>
-<td><a href="cve-CVE-2026-56854.html">CVE-2026-56854</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not present</td>
-<td>gobinary</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/mirrored-longhornio-csi-attacher:v4.11.0-20260428</td>
-<td>true</td>
-<td>RKE2 v1.34 pre-release</td>
-<td>csi-attacher</td>
 <td>stdlib@v1.25.9</td>
 <td></td>
 <td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
@@ -9792,19 +9779,6 @@ severities).</li>
 <td>true</td>
 <td>RKE2 v1.34 pre-release</td>
 <td>csi-resizer</td>
-<td>golang.org/x/crypto@v0.46.0</td>
-<td></td>
-<td><a href="cve-CVE-2026-56854.html">CVE-2026-56854</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not present</td>
-<td>gobinary</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/mirrored-longhornio-csi-resizer:v2.1.0-20260428</td>
-<td>true</td>
-<td>RKE2 v1.34 pre-release</td>
-<td>csi-resizer</td>
 <td>stdlib@v1.25.9</td>
 <td></td>
 <td><a href="cve-CVE-2026-78667.html">CVE-2026-78667</a></td>
@@ -10042,19 +10016,6 @@ severities).</li>
 <td>golang.org/x/text@v0.33.0</td>
 <td></td>
 <td><a href="cve-CVE-2026-56851.html">CVE-2026-56851</a></td>
-<td><span class="sev sev-HIGH">HIGH</span></td>
-<td><span class="status status-clear">not affected</span></td>
-<td>vulnerable code not present</td>
-<td>gobinary</td>
-</tr>
-<tr class="issue not_affected">
-<td>rancher/mirrored-longhornio-csi-snapshotter:v8.5.0-20260428</td>
-<td>true</td>
-<td>RKE2 v1.34 pre-release</td>
-<td>csi-snapshotter</td>
-<td>golang.org/x/crypto@v0.47.0</td>
-<td></td>
-<td><a href="cve-CVE-2026-56854.html">CVE-2026-56854</a></td>
 <td><span class="sev sev-HIGH">HIGH</span></td>
 <td><span class="status status-clear">not affected</span></td>
 <td>vulnerable code not present</td>

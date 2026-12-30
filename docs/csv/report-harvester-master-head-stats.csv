@@ -1,7 +1,7 @@
 image,critical,high,total
 kubeovn/kube-ovn:v1.17.0,0,0,0
 kubeovn/vpc-nat-gateway:v1.17.0,0,0,0
-longhornio/backing-image-manager:master-head,0,0,0
+longhornio/backing-image-manager:master-head,0,4,4
 longhornio/csi-attacher:v4.13.0,0,10,10
 longhornio/csi-node-driver-registrar:v2.18.0,0,10,10
 longhornio/csi-provisioner:v6.3.0,0,20,20
@@ -9,7 +9,7 @@ longhornio/csi-resizer:v2.3.0,0,10,10
 longhornio/csi-snapshotter:v8.7.0,0,4,4
 longhornio/livenessprobe:v2.20.0,0,10,10
 longhornio/longhorn-cli:master-head,0,0,0
-longhornio/longhorn-engine:master-head,0,0,0
+longhornio/longhorn-engine:master-head,0,4,4
 longhornio/longhorn-instance-manager:master-head,0,0,0
 longhornio/longhorn-manager:master-head,0,0,0
 longhornio/longhorn-share-manager:master-head,0,0,0
@@ -89,6 +89,6 @@ registry.suse.com/suse/sles/16.0/libguestfs-tools:1.9.0-2.14,0,14,14
 registry.suse.com/suse/sles/16.0/virt-api:1.9.0-2.14,0,0,0
 registry.suse.com/suse/sles/16.0/virt-controller:1.9.0-2.14,0,0,0
 registry.suse.com/suse/sles/16.0/virt-handler:1.9.0-2.14,0,3,3
-registry.suse.com/suse/sles/16.0/virt-launcher:1.9.0-2.14,0,5,5
+registry.suse.com/suse/sles/16.0/virt-launcher:1.9.0-2.14,0,4,4
 registry.suse.com/suse/sles/16.0/virt-operator:1.9.0-2.14,0,0,0
 registry.suse.com/suse/vmdp/vmdp:2.5.5,0,0,0
